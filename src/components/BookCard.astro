@@ -18,8 +18,13 @@ const {
   tldr,
   cover,
   coverColor = '#3f4e4f',
+  isbn,
   tags,
 } = book.data;
+
+const resolvedCover =
+  cover ||
+  (isbn ? `https://covers.openlibrary.org/b/isbn/${encodeURIComponent(isbn)}-L.jpg?default=false` : '');
 
 const statusLabels: Record<string, string> = {
   reading: 'Reading',
@@ -41,16 +46,21 @@ const hasHalf = rating ? rating - fullStars >= 0.5 : false;
 >
   <a href={`/${book.id}/`} class="card-link" aria-label={`${title} by ${author}`}>
     <div class="cover-stage">
-      {cover ? (
-        <img src={cover} alt={`Cover of ${title}`} class="cover-image" loading="lazy" />
-      ) : (
-        <div class="cover-cloth" style={`--cloth-color: ${coverColor};`}>
-          <span class="cloth-spine" aria-hidden="true"></span>
-          <div class="cloth-inner">
-            <span class="cloth-author">{author}</span>
-            <span class="cloth-title">{title}</span>
-          </div>
+      <div class="cover-cloth" style={`--cloth-color: ${coverColor};`}>
+        <span class="cloth-spine" aria-hidden="true"></span>
+        <div class="cloth-inner">
+          <span class="cloth-author">{author}</span>
+          <span class="cloth-title">{title}</span>
         </div>
+      </div>
+      {resolvedCover && (
+        <img
+          src={resolvedCover}
+          alt={`Cover of ${title}`}
+          class="cover-image"
+          loading="lazy"
+          onerror="this.remove()"
+        />
       )}
       {favorite && (
         <span class="favorite-ribbon" title="Favorite book" aria-label="Favorite book">
@@ -155,6 +165,8 @@ const hasHalf = rating ? rating - fullStars >= 0.5 : false;
   }
 
   .cover-image {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -198,37 +210,51 @@ const hasHalf = rating ? rating - fullStars >= 0.5 : false;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 0.4rem;
     border: 1px solid rgba(250, 246, 240, 0.24);
-    padding: 0.65rem;
+    padding: 0.55rem;
     width: 100%;
+    overflow: hidden;
   }
 
   .book-card--compact .cloth-inner {
-    padding: 0.35rem;
+    padding: 0.3rem;
+    gap: 0.2rem;
   }
 
   .cloth-author {
     font-family: var(--font-sans);
-    font-size: 0.65rem;
+    font-size: 0.56rem;
     text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.06em;
     opacity: 0.82;
-    line-height: 1.25;
+    line-height: 1.2;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 
   .book-card--compact .cloth-author {
-    font-size: 0.5rem;
+    font-size: 0.42rem;
   }
 
   .cloth-title {
     font-family: var(--font-heading);
-    font-size: 0.98rem;
+    font-size: 0.78rem;
     font-weight: 600;
-    line-height: 1.2;
+    line-height: 1.22;
+    overflow-wrap: break-word;
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 
   .book-card--compact .cloth-title {
-    font-size: 0.68rem;
+    font-size: 0.54rem;
+    line-height: 1.18;
+    -webkit-line-clamp: 4;
   }
 
   .favorite-ribbon {
