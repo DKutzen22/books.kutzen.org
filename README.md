@@ -5,7 +5,7 @@ Personal bookshelf, reading log, and evergreen book notes built with **Astro** a
 ## Features
 
 - **Bookshelf & Filtering:** Showcases *Currently Reading*, *Favorites*, and the *Full Shelf* with client-side filtering by status, minimum rating, favorites, and tags.
-- **Book Covers:** Supports explicit `cover` paths/URLs, automatically implies Open Library covers from `isbn` when `cover` is omitted, and falls back to a cloth-bound typographic cover tinted with `coverColor`.
+- **Book Covers & ISBN Metadata:** Supports explicit `cover` and bibliographic overrides, or automatically implies `cover`, `title`, `subtitle`, `author`, `publisher`, `year`, and `pages` from `isbn` at build time (`scripts/fetch-covers.mjs` + `scripts/fetch-metadata.mjs`). Missing covers fall back to a cloth-bound cover tinted with `coverColor`.
 - **Digital-Garden Growth Stages:** Optional `growth` indicator (`seedling`, `budding`, `evergreen`) to track how developed each book's notes are.
 - **Syndication:** Generates `/rss.xml` for finished books and `sitemap-index.xml`.
 
@@ -30,10 +30,10 @@ npm run preview
 
 Create a `.md` or `.mdx` file in `src/content/books/` (see `templates/obsidian-book-template.md` for an Obsidian-compatible template). Frontmatter is validated by `src/content.config.ts`:
 
-- **Required:** `title`, `author`
-- **Reading status:** `status` (`reading` | `finished` | `want-to-read` | `abandoned`), `rating` (`1`–`5`), `favorite` (`true` | `false`), `growth` (`seedling` | `budding` | `evergreen`)
+- **Required:** Either `isbn`, or both `title` and `author`
+- **Reading status:** `status` (`reading` | `finished` | `want-to-read` | `abandoned`), `rating` (`1`–`5`, decimals supported), `favorite` (`true` | `false`), `growth` (`seedling` | `budding` | `evergreen`)
 - **Dates & notes:** `dateStarted`, `dateFinished`, `tldr`, `tags`
-- **Metadata & cover:** `cover`, `coverColor`, `isbn`, `publisher`, `year`, `pages`
+- **Metadata & cover (auto-implied from `isbn` if omitted):** `title`, `subtitle`, `author`, `cover`, `coverColor`, `publisher`, `year`, `pages`
 
 ## Deployment
 

@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "fetch-covers": "node scripts/fetch-covers.mjs",
-    "prebuild": "npm run fetch-covers",
+    "fetch-metadata": "node scripts/fetch-metadata.mjs",
+    "prebuild": "npm run fetch-covers && npm run fetch-metadata",
     "dev": "astro dev",
     "start": "astro dev",
     "build": "astro build",

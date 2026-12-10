@@ -1,5 +1,6 @@
 import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
+import { resolveBookMeta } from '../utils/bookMeta';
 
 export async function GET(context) {
   const books = await getCollection('books', ({ data }) => data.status === 'finished');
@@ -14,15 +15,18 @@ export async function GET(context) {
     title: 'books.kutzen.org — Finished Book Reviews',
     description: 'Reviews, highlights, and evergreen notes on finished books.',
     site: context.site,
-    items: sorted.map((book) => ({
-      title: `${book.data.title} — ${book.data.author}`,
-      pubDate: book.data.dateFinished ?? book.data.dateStarted ?? new Date(),
-      description:
-        book.data.tldr ??
-        `Reading notes and review for ${book.data.title} by ${book.data.author}.`,
-      link: `/${book.id}/`,
-      categories: book.data.tags,
-    })),
+    items: sorted.map((book) => {
+      const { title, author } = resolveBookMeta(book);
+      return {
+        title: `${title} — ${author}`,
+        pubDate: book.data.dateFinished ?? book.data.dateStarted ?? new Date(),
+        description:
+          book.data.tldr ??
+          `Reading notes and review for ${title} by ${author}.`,
+        link: `/${book.id}/`,
+        categories: book.data.tags,
+      };
+    }),
     customData: '<language>en-us</language>',
   });
 }

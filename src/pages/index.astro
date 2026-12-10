@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import BookCard from '../components/BookCard.astro';
 import FilterBar from '../components/FilterBar.astro';
+import { resolveBookMeta } from '../utils/bookMeta';
 
 const allBooks = await getCollection('books');
 
@@ -15,7 +16,7 @@ const sortByRating = (a: typeof allBooks[number], b: typeof allBooks[number]) =>
   const dateB = (b.data.dateFinished ?? b.data.dateStarted ?? new Date(0)).getTime();
   if (dateB !== dateA) return dateB - dateA;
 
-  return a.data.title.localeCompare(b.data.title);
+  return resolveBookMeta(a).title.localeCompare(resolveBookMeta(b).title);
 };
 
 const sortedBooks = [...allBooks].sort(sortByRating);

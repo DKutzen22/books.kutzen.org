@@ -2,6 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import GrowthBadge from './GrowthBadge.astro';
 import { resolveBookCover } from '../utils/covers';
+import { resolveBookMeta } from '../utils/bookMeta';
 
 export interface Props {
   book: CollectionEntry<'books'>;
@@ -10,8 +11,6 @@ export interface Props {
 
 const { book, compact = false } = Astro.props;
 const {
-  title,
-  author,
   status,
   rating,
   favorite,
@@ -22,6 +21,8 @@ const {
   isbn,
   tags,
 } = book.data;
+
+const { title, author } = resolveBookMeta(book);
 
 const resolvedCover = resolveBookCover(cover, isbn);
 
@@ -45,17 +46,18 @@ const hasHalf = rating ? rating - fullStars >= 0.5 : false;
 >
   <a href={`/${book.id}/`} class="card-link" aria-label={`${title} by ${author}`}>
     <div class="cover-stage">
-      <div class="cover-cloth" style={`--cloth-color: ${coverColor};`} aria-hidden="true">
-        <span class="cloth-spine"></span>
-        <div class="cloth-inner"></div>
-      </div>
-      {resolvedCover && (
+      {resolvedCover ? (
         <img
           src={resolvedCover}
           alt={`Cover of ${title}`}
           class="cover-image"
           loading="lazy"
         />
+      ) : (
+        <div class="cover-cloth" style={`--cloth-color: ${coverColor};`} aria-hidden="true">
+          <span class="cloth-spine"></span>
+          <div class="cloth-inner"></div>
+        </div>
       )}
       {favorite && (
         <span class="favorite-ribbon" title="Favorite book" aria-label="Favorite book">
@@ -137,15 +139,13 @@ const hasHalf = rating ? rating - fullStars >= 0.5 : false;
 
   .cover-stage {
     position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: 100%;
-    aspect-ratio: 2 / 3;
-    max-height: 250px;
-    border-radius: var(--radius-sm);
-    overflow: hidden;
-    box-shadow: var(--shadow-cover);
-    background-color: var(--bg-muted);
+    height: 240px;
+    max-width: 180px;
     align-self: center;
-    max-width: 170px;
     transition: transform var(--transition-tactile);
   }
 
@@ -156,20 +156,27 @@ const hasHalf = rating ? rating - fullStars >= 0.5 : false;
   .book-card--compact .cover-stage {
     width: 78px;
     min-width: 78px;
-    max-height: 117px;
+    height: 117px;
   }
 
   .cover-image {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: center;
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-cover);
   }
 
   .cover-cloth {
-    width: 100%;
+    aspect-ratio: 2 / 3;
     height: 100%;
+    max-width: 100%;
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-cover);
+    overflow: hidden;
     background: linear-gradient(
       145deg,
       color-mix(in srgb, var(--cloth-color) 90%, #ffffff 10%) 0%,
