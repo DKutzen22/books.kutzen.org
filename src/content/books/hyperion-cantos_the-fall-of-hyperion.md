@@ -14,15 +14,3 @@ year: 1990
 pages: 676
 isbn: "9781455802562"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

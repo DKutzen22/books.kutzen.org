@@ -15,15 +15,3 @@ year: 2019
 pages: 336
 isbn: "9780190673062"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

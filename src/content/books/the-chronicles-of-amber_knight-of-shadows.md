@@ -15,15 +15,3 @@ year: 1989
 pages: 251
 isbn: "9780380755011"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

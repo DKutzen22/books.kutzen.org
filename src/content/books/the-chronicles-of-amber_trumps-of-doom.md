@@ -15,15 +15,3 @@ year: 1985
 pages: 184
 isbn: "9781531821869"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

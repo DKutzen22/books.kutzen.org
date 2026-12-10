@@ -15,15 +15,3 @@ year: 2017
 pages: 412
 isbn: "9781775172918"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

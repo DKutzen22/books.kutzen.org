@@ -14,15 +14,3 @@ year: 1950
 pages: 206
 isbn: "9781647983789"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

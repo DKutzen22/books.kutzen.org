@@ -14,15 +14,3 @@ year: 2014
 pages: 462
 isbn: "9780399163555"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

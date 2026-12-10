@@ -14,15 +14,3 @@ year: 2018
 pages: 416
 isbn: "9781629724867"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

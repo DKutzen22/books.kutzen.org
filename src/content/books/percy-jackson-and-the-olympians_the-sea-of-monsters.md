@@ -15,15 +15,3 @@ year: 2006
 pages: 279
 isbn: "9780120000319"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

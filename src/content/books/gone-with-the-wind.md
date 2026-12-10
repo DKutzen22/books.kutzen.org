@@ -14,15 +14,3 @@ year: 1936
 pages: 1037
 isbn: "9780446365383"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

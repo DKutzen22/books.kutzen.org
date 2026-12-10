@@ -14,15 +14,3 @@ year: 2020
 pages: 370
 isbn: "9781524761332"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

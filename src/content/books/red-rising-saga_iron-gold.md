@@ -14,15 +14,3 @@ year: 2018
 pages: 602
 isbn: "9781473646575"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

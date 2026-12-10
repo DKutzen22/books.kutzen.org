@@ -15,15 +15,3 @@ year: 1995
 pages: 435
 isbn: "9780553573398"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

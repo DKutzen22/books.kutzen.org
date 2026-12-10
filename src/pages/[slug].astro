@@ -164,11 +164,15 @@ const resolvedCover = resolveBookCover(cover, isbn);
       </div>
     </header>
 
-    <hr class="section-divider" />
+    {book.body?.trim() && (
+      <>
+        <hr class="section-divider" />
 
-    <div class="prose book-notes">
-      <Content />
-    </div>
+        <div class="prose book-notes">
+          <Content />
+        </div>
+      </>
+    )}
   </article>
 </BaseLayout>
 

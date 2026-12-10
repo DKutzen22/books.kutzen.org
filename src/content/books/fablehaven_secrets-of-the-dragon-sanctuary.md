@@ -14,15 +14,3 @@ year: 2009
 pages: 535
 isbn: "9781606410424"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2019
 pages: 404
 isbn: "9781250170996"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

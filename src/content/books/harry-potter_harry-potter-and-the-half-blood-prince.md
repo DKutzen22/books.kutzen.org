@@ -14,15 +14,3 @@ year: 2005
 pages: 652
 isbn: "9780786277452"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

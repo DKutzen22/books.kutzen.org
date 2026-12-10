@@ -15,15 +15,3 @@ year: 2011
 pages: 325
 isbn: "9780765330420"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

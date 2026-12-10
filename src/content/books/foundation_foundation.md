@@ -14,15 +14,3 @@ year: 1951
 pages: 244
 isbn: "9780553803716"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2017
 pages: 688
 isbn: "9781639731046"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -15,15 +15,3 @@ year: 1991
 pages: 241
 isbn: "9781588071354"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -15,15 +15,3 @@ year: 2007
 pages: 759
 isbn: "9788000022482"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2024
 pages: 244
 isbn: "9781760148409"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

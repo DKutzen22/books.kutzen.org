@@ -14,15 +14,3 @@ year: 2006
 pages: 294
 isbn: "9780399244575"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

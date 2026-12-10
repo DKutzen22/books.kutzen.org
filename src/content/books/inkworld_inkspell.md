@@ -14,15 +14,3 @@ year: 2005
 pages: 635
 isbn: "9780439554008"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

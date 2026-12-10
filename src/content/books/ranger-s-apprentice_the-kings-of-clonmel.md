@@ -14,15 +14,3 @@ year: 2008
 pages: 320
 isbn: "9781741663013"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

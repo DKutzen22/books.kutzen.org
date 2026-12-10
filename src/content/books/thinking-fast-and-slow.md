@@ -14,15 +14,3 @@ year: 2011
 pages: 499
 isbn: "9780374275631"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

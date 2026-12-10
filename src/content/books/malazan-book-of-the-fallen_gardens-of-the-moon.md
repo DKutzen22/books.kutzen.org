@@ -14,15 +14,3 @@ year: 1999
 pages: 666
 isbn: "9780765348784"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

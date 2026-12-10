@@ -15,15 +15,3 @@ year: 2017
 pages: 1248
 isbn: "9783453320901"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

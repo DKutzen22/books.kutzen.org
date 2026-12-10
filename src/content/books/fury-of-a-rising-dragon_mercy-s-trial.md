@@ -15,15 +15,3 @@ year: 2019
 pages: 658
 isbn: "9781775172956"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

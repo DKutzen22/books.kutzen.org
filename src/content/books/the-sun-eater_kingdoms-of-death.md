@@ -15,15 +15,3 @@ year: 2022
 pages: 912
 isbn: "9780756413118"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

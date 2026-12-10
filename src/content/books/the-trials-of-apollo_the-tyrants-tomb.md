@@ -14,15 +14,3 @@ year: 2019
 pages: 439
 isbn: "9781368001441"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

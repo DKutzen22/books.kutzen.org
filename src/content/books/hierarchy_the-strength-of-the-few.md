@@ -15,15 +15,3 @@ year: 2025
 pages: 736
 isbn: "9781982141257"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

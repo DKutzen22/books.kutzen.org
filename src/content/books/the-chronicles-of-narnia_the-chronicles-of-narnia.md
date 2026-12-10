@@ -14,15 +14,3 @@ year: 1956
 pages: 767
 isbn: "9780066238500"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

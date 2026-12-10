@@ -14,15 +14,3 @@ year: 1987
 pages: 182
 isbn: "9780345419583"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -15,15 +15,3 @@ year: 2009
 pages: 688
 isbn: "9781429967945"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

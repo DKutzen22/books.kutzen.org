@@ -15,15 +15,3 @@ year: 2015
 pages: 446
 isbn: "9781595148049"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

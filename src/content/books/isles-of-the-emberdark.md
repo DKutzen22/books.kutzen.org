@@ -14,15 +14,3 @@ year: 2025
 pages: 465
 isbn: "9781938570506"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

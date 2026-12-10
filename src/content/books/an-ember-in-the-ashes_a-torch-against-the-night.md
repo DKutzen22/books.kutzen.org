@@ -15,15 +15,3 @@ year: 2016
 pages: 460
 isbn: "110199889X"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

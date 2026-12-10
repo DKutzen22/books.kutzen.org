@@ -15,15 +15,3 @@ year: 2009
 pages: 381
 isbn: "9781423101475"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

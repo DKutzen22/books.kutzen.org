@@ -14,15 +14,3 @@ year: 2021
 pages: 229
 isbn: "9780593566626"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

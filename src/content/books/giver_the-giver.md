@@ -14,15 +14,3 @@ year: 1993
 pages: 208
 isbn: "9780385732550"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

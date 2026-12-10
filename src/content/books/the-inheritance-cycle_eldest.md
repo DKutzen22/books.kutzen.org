@@ -15,15 +15,3 @@ year: 2005
 pages: 704
 isbn: "9780375840401"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

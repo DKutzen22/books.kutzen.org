@@ -13,15 +13,3 @@ tags: []
 year: 2015
 isbn: "9780993767623"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

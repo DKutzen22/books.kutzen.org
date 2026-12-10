@@ -14,15 +14,3 @@ year: 2018
 pages: 434
 isbn: "9781442497122"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

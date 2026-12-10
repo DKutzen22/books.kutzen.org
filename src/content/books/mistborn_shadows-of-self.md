@@ -15,15 +15,3 @@ year: 2015
 pages: 376
 isbn: "9780765378552"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

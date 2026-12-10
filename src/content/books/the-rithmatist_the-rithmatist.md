@@ -14,15 +14,3 @@ year: 2013
 pages: 386
 isbn: "9781743532805"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ publisher: "Harper Perennial"
 year: 1976
 pages: 336
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

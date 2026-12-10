@@ -15,15 +15,3 @@ year: 1976
 pages: 188
 isbn: "9780571111695"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

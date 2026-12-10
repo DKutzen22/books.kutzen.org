@@ -15,15 +15,3 @@ year: 1984
 pages: 669
 isbn: "9780593098264"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -15,15 +15,3 @@ year: 2014
 pages: 304
 isbn: "9781322446653"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

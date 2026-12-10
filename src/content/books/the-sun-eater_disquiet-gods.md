@@ -15,15 +15,3 @@ year: 2024
 pages: 704
 isbn: "9781982193324"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

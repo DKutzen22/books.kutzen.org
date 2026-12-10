@@ -15,15 +15,3 @@ year: 2013
 pages: 50
 isbn: "9781978604735"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

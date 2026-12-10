@@ -14,15 +14,3 @@ year: 2014
 pages: 706
 isbn: "9780553392432"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

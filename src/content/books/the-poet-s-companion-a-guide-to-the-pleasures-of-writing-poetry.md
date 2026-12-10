@@ -15,15 +15,3 @@ year: 1997
 pages: 284
 isbn: "9780393316544"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

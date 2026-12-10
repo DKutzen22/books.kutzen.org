@@ -15,15 +15,3 @@ year: 2011
 pages: 521
 isbn: "9781423140597"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

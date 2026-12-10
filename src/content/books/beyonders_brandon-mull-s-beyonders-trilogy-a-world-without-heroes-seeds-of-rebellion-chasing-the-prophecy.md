@@ -14,15 +14,3 @@ year: 2013
 pages: 1456
 isbn: "9781442482388"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

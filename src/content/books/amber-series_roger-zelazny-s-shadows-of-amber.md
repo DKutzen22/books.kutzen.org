@@ -13,15 +13,3 @@ publisher: "ibooks"
 year: 2001
 pages: 219
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

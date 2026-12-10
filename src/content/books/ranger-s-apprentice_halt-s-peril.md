@@ -14,15 +14,3 @@ year: 2009
 pages: 441
 isbn: "9781741663020"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

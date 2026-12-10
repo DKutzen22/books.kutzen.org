@@ -15,15 +15,3 @@ year: 1982
 pages: 485
 isbn: "9780553564945"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

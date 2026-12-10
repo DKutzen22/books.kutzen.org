@@ -15,15 +15,3 @@ year: 2013
 pages: 432
 isbn: "9781784970116"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -15,15 +15,3 @@ year: 1907
 pages: 109
 isbn: "9781445507828"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

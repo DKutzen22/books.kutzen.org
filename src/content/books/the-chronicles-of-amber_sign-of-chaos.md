@@ -15,15 +15,3 @@ year: 1987
 pages: 217
 isbn: "9780380896370"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

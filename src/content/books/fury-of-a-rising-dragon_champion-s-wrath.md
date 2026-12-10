@@ -15,15 +15,3 @@ year: 2020
 pages: 738
 isbn: "9781775172970"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

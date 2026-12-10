@@ -14,15 +14,3 @@ year: 1623
 pages: 214
 isbn: "9780998809106"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

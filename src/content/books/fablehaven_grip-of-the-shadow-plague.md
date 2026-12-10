@@ -14,15 +14,3 @@ year: 2008
 pages: 477
 isbn: "9781590388983"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

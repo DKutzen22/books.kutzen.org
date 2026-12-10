@@ -14,15 +14,3 @@ year: 1868
 pages: 449
 isbn: "9798500433633"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

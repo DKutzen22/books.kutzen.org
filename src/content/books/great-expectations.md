@@ -14,15 +14,3 @@ year: 1861
 pages: 544
 isbn: "9780192833594"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

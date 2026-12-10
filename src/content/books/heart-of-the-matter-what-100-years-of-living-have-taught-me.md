@@ -14,15 +14,3 @@ year: 2023
 pages: 240
 isbn: "9781639932566"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

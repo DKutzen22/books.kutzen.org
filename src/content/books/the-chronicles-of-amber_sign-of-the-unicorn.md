@@ -15,15 +15,3 @@ year: 1975
 pages: 192
 isbn: "9780380008315"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

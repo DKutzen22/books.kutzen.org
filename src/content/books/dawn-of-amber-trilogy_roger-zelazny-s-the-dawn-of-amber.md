@@ -14,15 +14,3 @@ year: 2002
 pages: 238
 isbn: "9781876963439"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

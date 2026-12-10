@@ -13,15 +13,3 @@ publisher: "Shadow Mountain"
 year: 2019
 isbn: "9781629726168"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

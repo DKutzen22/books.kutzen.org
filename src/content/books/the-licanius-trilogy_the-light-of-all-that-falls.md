@@ -15,15 +15,3 @@ year: 2019
 pages: 864
 isbn: "9780356507835"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

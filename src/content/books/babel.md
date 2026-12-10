@@ -14,15 +14,3 @@ year: 2022
 pages: 544
 isbn: "9780063021426"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

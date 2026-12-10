@@ -12,15 +12,3 @@ tags: []
 year: 2013
 pages: 560
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

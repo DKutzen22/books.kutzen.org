@@ -14,15 +14,3 @@ year: 1590
 pages: 281
 isbn: "9780743477116"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

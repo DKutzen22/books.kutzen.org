@@ -14,15 +14,3 @@ year: 2009
 pages: 299
 isbn: "9780439925556"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

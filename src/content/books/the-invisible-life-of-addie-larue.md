@@ -15,15 +15,3 @@ year: 2020
 pages: 444
 isbn: "9780765387561"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

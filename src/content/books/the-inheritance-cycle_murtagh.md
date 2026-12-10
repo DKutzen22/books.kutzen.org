@@ -15,15 +15,3 @@ year: 2023
 pages: 703
 isbn: "9781774882993"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -15,15 +15,3 @@ year: 2010
 pages: 528
 isbn: "9781423113386"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

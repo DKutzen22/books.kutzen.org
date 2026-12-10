@@ -15,15 +15,3 @@ year: 2007
 pages: 308
 isbn: "9780439925501"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2001
 pages: 456
 isbn: "9780345434692"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

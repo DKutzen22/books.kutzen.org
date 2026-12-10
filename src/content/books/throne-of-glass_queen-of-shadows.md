@@ -15,15 +15,3 @@ year: 2015
 pages: 576
 isbn: "9781619636057"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

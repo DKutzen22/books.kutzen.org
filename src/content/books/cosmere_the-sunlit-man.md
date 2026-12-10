@@ -14,15 +14,3 @@ year: 2023
 pages: 447
 isbn: "9781938570391"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2012
 pages: 175
 isbn: "9781616960926"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

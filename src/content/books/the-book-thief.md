@@ -14,15 +14,3 @@ year: 2005
 pages: 592
 isbn: "9788310126450"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

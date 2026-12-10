@@ -14,15 +14,3 @@ year: 2014
 pages: 448
 isbn: "9781442497023"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

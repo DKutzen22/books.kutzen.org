@@ -15,15 +15,3 @@ year: 1902
 pages: 160
 isbn: "9781103966943"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

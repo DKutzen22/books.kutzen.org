@@ -14,15 +14,3 @@ year: 1991
 pages: 592
 isbn: "9780312861872"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

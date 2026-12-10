@@ -15,15 +15,3 @@ year: 2001
 pages: 128
 isbn: "9780439321600"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

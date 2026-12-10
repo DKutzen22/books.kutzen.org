@@ -15,15 +15,3 @@ year: 1942
 pages: 222
 isbn: "9780061949050"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

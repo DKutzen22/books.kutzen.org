@@ -14,15 +14,3 @@ year: 2006
 pages: 320
 isbn: "9781741661347"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

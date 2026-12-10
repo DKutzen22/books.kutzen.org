@@ -15,15 +15,3 @@ year: 2024
 pages: 645
 isbn: "9781990624056"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

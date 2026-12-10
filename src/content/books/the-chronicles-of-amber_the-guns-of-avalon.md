@@ -15,15 +15,3 @@ year: 1972
 pages: 223
 isbn: "9780722194409"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

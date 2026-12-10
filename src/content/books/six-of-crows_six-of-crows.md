@@ -14,15 +14,3 @@ year: 2015
 pages: 465
 isbn: "9781627792127"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

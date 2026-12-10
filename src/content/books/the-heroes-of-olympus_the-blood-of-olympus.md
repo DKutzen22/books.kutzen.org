@@ -15,15 +15,3 @@ year: 2014
 pages: 516
 isbn: "9781484721834"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

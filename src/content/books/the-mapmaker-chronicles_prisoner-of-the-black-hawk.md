@@ -14,15 +14,3 @@ year: 2015
 pages: 241
 isbn: "9780734415806"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -15,15 +15,3 @@ year: 2022
 pages: 192
 isbn: "9781781578346"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

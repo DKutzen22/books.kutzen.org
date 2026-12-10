@@ -15,15 +15,3 @@ year: 2023
 pages: 682
 isbn: "9781473646803"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

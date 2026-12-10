@@ -15,15 +15,3 @@ year: 2008
 pages: 361
 isbn: "9781423101499"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

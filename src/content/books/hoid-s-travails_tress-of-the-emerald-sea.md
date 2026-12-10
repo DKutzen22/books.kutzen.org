@@ -15,15 +15,3 @@ year: 2023
 pages: 443
 isbn: "9781938570322"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

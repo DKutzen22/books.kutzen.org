@@ -14,15 +14,3 @@ year: 2016
 pages: 155
 isbn: "9781938570124"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

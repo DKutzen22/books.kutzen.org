@@ -15,15 +15,3 @@ year: 2015
 pages: 491
 isbn: "9781423160915"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

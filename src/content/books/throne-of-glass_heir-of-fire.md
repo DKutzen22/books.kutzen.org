@@ -14,15 +14,3 @@ year: 2014
 pages: 576
 isbn: "9786050946864"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

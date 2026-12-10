@@ -14,15 +14,3 @@ year: 2013
 pages: 460
 isbn: "9781101638613"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

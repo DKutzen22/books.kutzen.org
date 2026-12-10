@@ -12,15 +12,3 @@ coverColor: "#2d4356"
 tags: []
 isbn: "9780993767661"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

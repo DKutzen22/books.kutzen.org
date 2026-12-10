@@ -14,15 +14,3 @@ year: 1996
 pages: 675
 isbn: "9780593722831"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

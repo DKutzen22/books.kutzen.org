@@ -15,15 +15,3 @@ year: 2013
 pages: 464
 isbn: "9781940026015"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

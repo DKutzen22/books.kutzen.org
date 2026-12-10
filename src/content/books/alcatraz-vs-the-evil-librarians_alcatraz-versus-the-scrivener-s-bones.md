@@ -14,15 +14,3 @@ year: 2008
 pages: 322
 isbn: "9780439925532"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

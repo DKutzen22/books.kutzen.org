@@ -14,15 +14,3 @@ year: 2019
 pages: 461
 isbn: "9781473217904"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

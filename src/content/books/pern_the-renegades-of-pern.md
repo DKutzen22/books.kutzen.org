@@ -14,15 +14,3 @@ year: 1989
 pages: 384
 isbn: "9780345419392"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

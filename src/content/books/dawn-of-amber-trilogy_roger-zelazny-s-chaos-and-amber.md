@@ -13,15 +13,3 @@ publisher: "iBooks"
 year: 2003
 pages: 271
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

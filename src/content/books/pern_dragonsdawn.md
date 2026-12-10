@@ -14,15 +14,3 @@ year: 1988
 pages: 384
 isbn: "9780893662134"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

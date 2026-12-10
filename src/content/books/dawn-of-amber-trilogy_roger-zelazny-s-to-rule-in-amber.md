@@ -13,15 +13,3 @@ publisher: "iBooks"
 year: 2004
 pages: 241
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

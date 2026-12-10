@@ -14,15 +14,3 @@ year: 2017
 pages: 266
 isbn: "9780734417749"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

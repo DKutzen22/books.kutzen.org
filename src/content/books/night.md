@@ -15,15 +15,3 @@ year: 2012
 pages: 120
 isbn: "9780374500016"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

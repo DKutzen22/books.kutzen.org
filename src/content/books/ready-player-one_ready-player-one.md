@@ -14,15 +14,3 @@ year: 2011
 pages: 480
 isbn: "9780307887436"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

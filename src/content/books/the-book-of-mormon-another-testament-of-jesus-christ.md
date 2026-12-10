@@ -14,15 +14,3 @@ year: 1830
 pages: 531
 isbn: "9780967686561"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

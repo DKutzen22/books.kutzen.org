@@ -14,15 +14,3 @@ year: 1985
 pages: 609
 isbn: "9780593098271"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

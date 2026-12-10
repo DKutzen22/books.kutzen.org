@@ -15,15 +15,3 @@ year: 2005
 pages: 638
 isbn: "9780765350374"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

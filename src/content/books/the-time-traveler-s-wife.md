@@ -14,15 +14,3 @@ year: 2003
 pages: 537
 isbn: "9781939126016"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

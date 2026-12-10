@@ -14,15 +14,3 @@ year: 2007
 pages: 304
 isbn: "9780345480309"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

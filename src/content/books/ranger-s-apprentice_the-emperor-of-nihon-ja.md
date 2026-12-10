@@ -14,15 +14,3 @@ year: 2011
 pages: 489
 isbn: "9781741664485"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

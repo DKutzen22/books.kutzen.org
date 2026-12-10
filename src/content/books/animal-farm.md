@@ -14,15 +14,3 @@ year: 1945
 pages: 141
 isbn: "9780451526342"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

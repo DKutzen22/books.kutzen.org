@@ -15,15 +15,3 @@ year: 2007
 pages: 592
 isbn: "9780765316882"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

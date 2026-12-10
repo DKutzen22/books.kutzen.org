@@ -14,15 +14,3 @@ year: 2012
 pages: 406
 isbn: "9781423140573"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

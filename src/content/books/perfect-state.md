@@ -14,15 +14,3 @@ year: 2015
 pages: 87
 isbn: "9781938570094"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

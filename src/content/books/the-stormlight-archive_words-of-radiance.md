@@ -15,15 +15,3 @@ year: 2014
 pages: 1088
 isbn: "9780765326362"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

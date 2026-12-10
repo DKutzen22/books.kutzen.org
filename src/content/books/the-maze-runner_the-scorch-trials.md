@@ -15,15 +15,3 @@ year: 2010
 pages: 362
 isbn: "9780385738750"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

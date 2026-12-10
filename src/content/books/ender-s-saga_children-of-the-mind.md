@@ -14,15 +14,3 @@ year: 1996
 pages: 370
 isbn: "9780765304742"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

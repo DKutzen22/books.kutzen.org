@@ -14,15 +14,3 @@ year: 2014
 pages: 159
 isbn: "9780756410438"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

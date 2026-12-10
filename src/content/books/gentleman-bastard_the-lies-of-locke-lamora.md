@@ -15,15 +15,3 @@ year: 2006
 pages: 752
 isbn: "9780553588941"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 1991
 pages: 404
 isbn: "9780345419354"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

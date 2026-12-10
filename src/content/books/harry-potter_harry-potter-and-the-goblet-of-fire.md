@@ -14,15 +14,3 @@ year: 2000
 pages: 734
 isbn: "9780439139595"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

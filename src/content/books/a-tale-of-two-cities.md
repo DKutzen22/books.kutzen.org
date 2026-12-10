@@ -14,15 +14,3 @@ year: 1859
 pages: 489
 isbn: "9780141439600"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2007
 pages: 699
 isbn: "9781905294718"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

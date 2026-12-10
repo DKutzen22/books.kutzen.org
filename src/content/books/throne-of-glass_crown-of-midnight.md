@@ -14,15 +14,3 @@ year: 2013
 pages: 420
 isbn: "9781639730964"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

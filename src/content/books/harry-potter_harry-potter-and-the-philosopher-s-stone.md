@@ -15,15 +15,3 @@ year: 1997
 pages: 333
 isbn: "9788884516107"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

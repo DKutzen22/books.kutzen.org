@@ -14,15 +14,3 @@ year: 1939
 pages: 264
 isbn: "9780312330873"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -15,15 +15,3 @@ year: 2024
 pages: 298
 isbn: "9798987518267"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2016
 pages: 524
 isbn: "9780345539861"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

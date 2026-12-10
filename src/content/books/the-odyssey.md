@@ -14,15 +14,3 @@ year: -800
 pages: 541
 isbn: "9780143039952"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2015
 pages: 497
 isbn: "9781442497085"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

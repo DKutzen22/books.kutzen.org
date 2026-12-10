@@ -15,15 +15,3 @@ year: 2014
 pages: 595
 isbn: "9780992580209"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

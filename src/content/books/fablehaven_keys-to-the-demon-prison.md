@@ -14,15 +14,3 @@ year: 2010
 pages: 593
 isbn: "9781606412381"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

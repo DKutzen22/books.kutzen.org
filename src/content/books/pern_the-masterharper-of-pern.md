@@ -14,15 +14,3 @@ year: 1998
 pages: 463
 isbn: "9780552142748"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

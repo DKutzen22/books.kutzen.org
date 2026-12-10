@@ -14,15 +14,3 @@ year: 2020
 pages: 171
 isbn: "193857026X"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

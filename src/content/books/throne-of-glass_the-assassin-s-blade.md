@@ -14,15 +14,3 @@ year: 2014
 pages: 451
 isbn: "9781619632219"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

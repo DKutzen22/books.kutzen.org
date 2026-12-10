@@ -15,15 +15,3 @@ year: 2018
 pages: 458
 isbn: "9780448494517"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

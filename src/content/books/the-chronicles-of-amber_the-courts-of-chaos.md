@@ -15,15 +15,3 @@ year: 1978
 pages: 189
 isbn: "9789993911555"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

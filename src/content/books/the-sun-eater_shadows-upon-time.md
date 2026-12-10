@@ -15,15 +15,3 @@ year: 2025
 pages: 1383
 isbn: "9780756420017"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

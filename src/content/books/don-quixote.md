@@ -14,15 +14,3 @@ year: 1605
 pages: 1023
 isbn: "9798529939277"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

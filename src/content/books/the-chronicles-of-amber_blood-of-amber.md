@@ -15,15 +15,3 @@ year: 1986
 pages: 215
 isbn: "9780887330582"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

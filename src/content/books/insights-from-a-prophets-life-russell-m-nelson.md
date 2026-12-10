@@ -14,15 +14,3 @@ year: 2019
 pages: 504
 isbn: "9781629737997"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

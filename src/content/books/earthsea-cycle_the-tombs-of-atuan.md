@@ -14,15 +14,3 @@ year: 1970
 pages: 180
 isbn: "9780689845369"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

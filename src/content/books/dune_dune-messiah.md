@@ -15,15 +15,3 @@ year: 1969
 pages: 336
 isbn: "9780593098233"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

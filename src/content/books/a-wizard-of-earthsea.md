@@ -13,15 +13,3 @@ year: 1968
 pages: 183
 isbn: "9781664429765"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

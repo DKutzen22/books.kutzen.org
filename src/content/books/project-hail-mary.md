@@ -14,15 +14,3 @@ year: 2021
 pages: 476
 isbn: "9780593135204"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

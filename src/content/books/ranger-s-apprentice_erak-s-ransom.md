@@ -14,15 +14,3 @@ year: 2007
 pages: 441
 isbn: "9781741662092"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

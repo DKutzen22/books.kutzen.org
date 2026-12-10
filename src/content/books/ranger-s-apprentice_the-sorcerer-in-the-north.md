@@ -14,15 +14,3 @@ year: 2006
 pages: 304
 isbn: "9781741661286"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

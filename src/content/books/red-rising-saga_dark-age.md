@@ -15,15 +15,3 @@ year: 2019
 pages: 704
 isbn: "9780425285954"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

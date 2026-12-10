@@ -15,15 +15,3 @@ year: 2008
 pages: 572
 isbn: "9780765316899"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

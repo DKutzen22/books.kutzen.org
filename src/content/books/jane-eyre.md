@@ -14,15 +14,3 @@ year: 1847
 pages: 532
 isbn: "9780142437209"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

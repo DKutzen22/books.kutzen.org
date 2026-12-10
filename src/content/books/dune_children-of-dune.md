@@ -15,15 +15,3 @@ year: 1976
 pages: 609
 isbn: "9780593098240"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

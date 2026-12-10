@@ -14,15 +14,3 @@ year: 2006
 pages: 472
 isbn: "9781784971588"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

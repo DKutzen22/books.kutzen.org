@@ -14,15 +14,3 @@ year: 2016
 pages: 11
 isbn: "9780451485823"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

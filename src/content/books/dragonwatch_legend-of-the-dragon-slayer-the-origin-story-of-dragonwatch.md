@@ -14,15 +14,3 @@ year: 2021
 pages: 64
 isbn: "9781629728490"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

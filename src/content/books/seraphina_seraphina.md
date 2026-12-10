@@ -14,15 +14,3 @@ year: 2012
 pages: 499
 isbn: "9780375866227"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

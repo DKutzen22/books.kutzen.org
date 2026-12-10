@@ -14,15 +14,3 @@ year: 1813
 pages: 279
 isbn: "9781441341709"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

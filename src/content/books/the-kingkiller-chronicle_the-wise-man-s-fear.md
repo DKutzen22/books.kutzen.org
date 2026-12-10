@@ -15,15 +15,3 @@ year: 2011
 pages: 994
 isbn: "9780756404734"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

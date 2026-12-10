@@ -15,15 +15,3 @@ year: 2003
 pages: 896
 isbn: "9783551313157"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

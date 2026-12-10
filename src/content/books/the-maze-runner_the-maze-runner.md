@@ -15,15 +15,3 @@ year: 2009
 pages: 384
 isbn: "9780385737944"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

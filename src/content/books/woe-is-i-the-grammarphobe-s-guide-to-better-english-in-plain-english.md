@@ -15,15 +15,3 @@ year: 1996
 pages: 265
 isbn: "9781573223317"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2005
 pages: 528
 isbn: "9781423103998"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

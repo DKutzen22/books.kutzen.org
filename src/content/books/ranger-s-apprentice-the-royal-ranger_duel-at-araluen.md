@@ -14,15 +14,3 @@ year: 2018
 pages: 311
 isbn: "9780143785934"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

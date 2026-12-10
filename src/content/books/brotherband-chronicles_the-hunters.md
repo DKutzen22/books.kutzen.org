@@ -14,15 +14,3 @@ year: 2012
 pages: 403
 isbn: "9780399256219"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

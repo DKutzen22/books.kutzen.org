@@ -14,15 +14,3 @@ year: 1963
 pages: 249
 isbn: "9785699108190"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

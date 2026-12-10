@@ -14,15 +14,3 @@ year: 2016
 pages: 529
 isbn: "9781442497115"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

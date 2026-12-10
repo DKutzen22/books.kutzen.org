@@ -14,15 +14,3 @@ year: 2014
 pages: 480
 isbn: "9780440870814"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

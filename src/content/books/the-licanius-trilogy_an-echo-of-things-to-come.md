@@ -15,15 +15,3 @@ year: 2017
 pages: 752
 isbn: "9780316274111"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

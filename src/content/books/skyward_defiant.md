@@ -15,15 +15,3 @@ year: 2023
 pages: 420
 isbn: "9780593309711"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

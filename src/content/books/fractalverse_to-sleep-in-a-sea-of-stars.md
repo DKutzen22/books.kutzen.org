@@ -15,15 +15,3 @@ year: 2020
 pages: 880
 isbn: "9781250762849"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

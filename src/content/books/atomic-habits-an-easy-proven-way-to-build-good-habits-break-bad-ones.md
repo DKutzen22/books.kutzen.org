@@ -13,15 +13,3 @@ publisher: "Avery"
 year: 2018
 pages: 319
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

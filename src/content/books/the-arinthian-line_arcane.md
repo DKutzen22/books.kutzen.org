@@ -14,15 +14,3 @@ publisher: "Sever Bronny LTD."
 year: 2014
 isbn: "9781504650274"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

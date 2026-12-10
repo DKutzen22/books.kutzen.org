@@ -14,15 +14,3 @@ year: 2003
 pages: 329
 isbn: "9780141321318"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

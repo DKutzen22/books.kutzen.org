@@ -15,15 +15,3 @@ year: 2011
 pages: 860
 isbn: "9780375856112"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

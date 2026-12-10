@@ -15,15 +15,3 @@ year: 2013
 pages: 597
 isbn: "9781423146728"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

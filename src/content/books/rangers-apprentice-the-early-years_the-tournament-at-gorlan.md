@@ -14,15 +14,3 @@ year: 2015
 pages: 364
 isbn: "9780399163616"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

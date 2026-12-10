@@ -14,15 +14,3 @@ year: 1994
 pages: 352
 isbn: "9780345419385"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

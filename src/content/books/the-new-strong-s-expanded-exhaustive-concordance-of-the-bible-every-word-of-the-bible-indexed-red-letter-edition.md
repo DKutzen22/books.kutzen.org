@@ -15,15 +15,3 @@ year: 1890
 pages: 1968
 isbn: "9781418541682"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

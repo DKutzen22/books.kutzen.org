@@ -14,15 +14,3 @@ year: 2001
 pages: 396
 isbn: "9781368036979"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

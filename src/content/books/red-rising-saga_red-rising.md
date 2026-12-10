@@ -14,15 +14,3 @@ year: 2014
 pages: 382
 isbn: "9788525058225"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 1989
 pages: 482
 isbn: "9780553283686"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

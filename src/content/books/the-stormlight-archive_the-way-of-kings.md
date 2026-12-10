@@ -15,15 +15,3 @@ year: 2010
 pages: 1007
 isbn: "9786589132684"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

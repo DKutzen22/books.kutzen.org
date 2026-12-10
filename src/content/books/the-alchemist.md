@@ -14,15 +14,3 @@ year: 1988
 pages: 197
 isbn: "9780061122415"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -15,15 +15,3 @@ year: 2006
 pages: 351
 isbn: "9781590385814"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

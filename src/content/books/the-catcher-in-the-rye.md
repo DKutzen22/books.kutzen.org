@@ -14,15 +14,3 @@ year: 1951
 pages: 277
 isbn: "9780316769174"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2021
 pages: 260
 isbn: "9781760890476"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

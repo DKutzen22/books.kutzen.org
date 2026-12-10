@@ -14,15 +14,3 @@ year: 2010
 pages: 294
 isbn: "9780765379009"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

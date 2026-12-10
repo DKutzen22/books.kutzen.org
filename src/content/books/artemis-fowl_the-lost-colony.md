@@ -14,15 +14,3 @@ year: 2006
 pages: 385
 isbn: "9781432875633"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

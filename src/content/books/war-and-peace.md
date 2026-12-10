@@ -14,15 +14,3 @@ year: 1868
 pages: 1392
 isbn: "9780192833983"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

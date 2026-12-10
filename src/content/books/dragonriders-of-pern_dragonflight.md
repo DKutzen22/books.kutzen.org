@@ -15,15 +15,3 @@ year: 1968
 pages: 299
 isbn: "9780345484260"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

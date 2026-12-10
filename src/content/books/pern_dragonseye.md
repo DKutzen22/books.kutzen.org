@@ -14,15 +14,3 @@ year: 1996
 pages: 353
 isbn: "9780517287774"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

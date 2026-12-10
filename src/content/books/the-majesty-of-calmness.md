@@ -16,15 +16,3 @@ year: 1900
 pages: 47
 isbn: "9781599869216"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

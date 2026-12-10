@@ -14,15 +14,3 @@ year: 2011
 pages: 422
 isbn: "9780399256189"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

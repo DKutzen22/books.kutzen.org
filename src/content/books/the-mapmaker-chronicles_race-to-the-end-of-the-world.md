@@ -14,15 +14,3 @@ year: 2014
 pages: 239
 isbn: "9780734415776"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

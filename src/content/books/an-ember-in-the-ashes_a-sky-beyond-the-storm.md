@@ -15,15 +15,3 @@ year: 2020
 pages: 516
 isbn: "9780448494548"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

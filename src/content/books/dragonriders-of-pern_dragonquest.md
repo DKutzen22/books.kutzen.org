@@ -14,15 +14,3 @@ year: 1971
 pages: 350
 isbn: "9781561005123"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

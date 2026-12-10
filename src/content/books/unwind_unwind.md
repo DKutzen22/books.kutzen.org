@@ -14,15 +14,3 @@ year: 2007
 pages: 337
 isbn: "9781536411140"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2006
 pages: 25
 isbn: "9781645419112"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

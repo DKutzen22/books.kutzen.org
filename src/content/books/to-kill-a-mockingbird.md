@@ -14,15 +14,3 @@ year: 1960
 pages: 323
 isbn: "9780060935467"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

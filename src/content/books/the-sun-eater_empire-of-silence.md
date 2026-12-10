@@ -15,15 +15,3 @@ year: 2018
 pages: 753
 isbn: "9780756413026"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

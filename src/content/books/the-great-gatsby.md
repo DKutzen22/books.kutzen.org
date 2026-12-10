@@ -14,15 +14,3 @@ year: 1925
 pages: 180
 isbn: "9780743273565"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

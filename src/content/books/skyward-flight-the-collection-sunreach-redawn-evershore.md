@@ -14,15 +14,3 @@ year: 2022
 pages: 623
 isbn: "9781399602136"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

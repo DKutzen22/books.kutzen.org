@@ -16,15 +16,3 @@ year: 2023
 pages: 640
 isbn: "9781982141196"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

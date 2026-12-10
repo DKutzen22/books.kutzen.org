@@ -15,15 +15,3 @@ year: 2008
 pages: 763
 isbn: "9780375826726"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

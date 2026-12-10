@@ -14,15 +14,3 @@ year: 2016
 pages: 459
 isbn: "9781423160922"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

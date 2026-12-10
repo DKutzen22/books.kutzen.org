@@ -14,15 +14,3 @@ year: 1965
 pages: 658
 isbn: "9780593099322"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

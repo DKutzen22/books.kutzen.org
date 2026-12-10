@@ -14,15 +14,3 @@ year: 2018
 pages: 448
 isbn: "9781368024129"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

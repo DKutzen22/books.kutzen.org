@@ -15,15 +15,3 @@ year: 1999
 pages: 547
 isbn: "9780439655484"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

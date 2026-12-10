@@ -14,15 +14,3 @@ year: 1897
 pages: 488
 isbn: "9780393970128"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

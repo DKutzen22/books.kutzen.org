@@ -14,15 +14,3 @@ year: 2013
 pages: 308
 isbn: "9780385741392"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

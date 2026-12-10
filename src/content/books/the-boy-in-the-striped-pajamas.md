@@ -14,15 +14,3 @@ year: 2006
 pages: 224
 isbn: "9780385751070"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

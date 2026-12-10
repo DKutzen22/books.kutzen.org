@@ -15,15 +15,3 @@ year: 2000
 pages: 400
 isbn: "9780393321784"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 1776
 pages: 112
 isbn: "9780553214826"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

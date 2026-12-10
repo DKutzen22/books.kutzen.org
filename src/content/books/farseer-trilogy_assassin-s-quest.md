@@ -14,15 +14,3 @@ year: 1997
 pages: 757
 isbn: "9780553106404"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

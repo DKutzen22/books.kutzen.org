@@ -14,15 +14,3 @@ year: 2011
 pages: 434
 isbn: "9780399256196"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2020
 pages: 304
 isbn: "9781760890469"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

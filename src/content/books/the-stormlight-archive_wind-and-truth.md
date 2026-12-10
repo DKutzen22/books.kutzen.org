@@ -14,15 +14,3 @@ year: 2024
 pages: 1344
 isbn: "9781250319180"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

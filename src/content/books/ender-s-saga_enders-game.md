@@ -14,15 +14,3 @@ year: 1985
 pages: 324
 isbn: "9780812550702"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

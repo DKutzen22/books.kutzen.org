@@ -13,15 +13,3 @@ tags: []
 year: 2015
 isbn: "9781982591649"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

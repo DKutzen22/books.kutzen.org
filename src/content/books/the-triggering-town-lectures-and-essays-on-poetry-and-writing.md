@@ -14,15 +14,3 @@ year: 1978
 pages: 128
 isbn: "9780393338720"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

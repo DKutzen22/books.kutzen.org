@@ -14,15 +14,3 @@ year: 2007
 pages: 456
 isbn: "9781590387429"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

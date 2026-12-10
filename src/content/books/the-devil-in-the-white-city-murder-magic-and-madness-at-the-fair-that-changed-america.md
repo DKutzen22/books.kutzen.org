@@ -15,15 +15,3 @@ year: 2003
 pages: 464
 isbn: "9780609608449"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

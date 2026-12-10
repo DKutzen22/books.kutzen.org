@@ -15,15 +15,3 @@ year: 2002
 pages: 503
 isbn: "9780375826696"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

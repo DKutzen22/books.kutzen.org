@@ -15,15 +15,3 @@ year: 2007
 pages: 352
 isbn: "9780606265010"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

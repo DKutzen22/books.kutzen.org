@@ -15,15 +15,3 @@ year: 1981
 pages: 587
 isbn: "9780593098257"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2008
 pages: 512
 isbn: "9781784971588"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

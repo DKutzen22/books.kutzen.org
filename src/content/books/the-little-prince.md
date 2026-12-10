@@ -14,15 +14,3 @@ year: 1943
 pages: 96
 isbn: "9780152023980"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2011
 pages: 457
 isbn: "9781416997986"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

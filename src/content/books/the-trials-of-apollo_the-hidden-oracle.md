@@ -14,15 +14,3 @@ year: 2016
 pages: 376
 isbn: "9781484732748"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

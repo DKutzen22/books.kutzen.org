@@ -14,15 +14,3 @@ year: 2016
 pages: 347
 isbn: "9780553513097"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

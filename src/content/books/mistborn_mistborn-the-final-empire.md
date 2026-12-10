@@ -15,15 +15,3 @@ year: 2006
 pages: 541
 isbn: "9780765311788"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

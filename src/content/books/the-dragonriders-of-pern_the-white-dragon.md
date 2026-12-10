@@ -14,15 +14,3 @@ year: 1978
 pages: 468
 isbn: "9780345341679"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

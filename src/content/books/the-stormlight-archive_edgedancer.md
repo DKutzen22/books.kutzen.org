@@ -15,15 +15,3 @@ year: 2016
 pages: 272
 isbn: "9781250166548"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

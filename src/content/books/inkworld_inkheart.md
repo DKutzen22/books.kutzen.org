@@ -14,15 +14,3 @@ year: 2003
 pages: 576
 isbn: "9781915947598"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

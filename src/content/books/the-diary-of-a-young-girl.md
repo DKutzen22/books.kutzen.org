@@ -14,15 +14,3 @@ year: 1947
 pages: 340
 isbn: "9789352782772"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

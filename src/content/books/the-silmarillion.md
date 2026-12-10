@@ -14,15 +14,3 @@ year: 1977
 pages: 386
 isbn: "9780618391110"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

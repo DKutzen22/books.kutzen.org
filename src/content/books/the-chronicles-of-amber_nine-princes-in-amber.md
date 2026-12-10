@@ -14,15 +14,3 @@ publisher: "Avon"
 year: 1970
 isbn: "9780380014309"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

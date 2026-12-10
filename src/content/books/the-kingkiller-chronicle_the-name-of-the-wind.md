@@ -15,15 +15,3 @@ year: 2007
 pages: 662
 isbn: "9780756404079"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

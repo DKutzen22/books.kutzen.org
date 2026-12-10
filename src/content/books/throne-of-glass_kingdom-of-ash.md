@@ -14,15 +14,3 @@ year: 2018
 pages: 984
 isbn: "9781639731060"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2017
 pages: 535
 isbn: "9780316489768"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

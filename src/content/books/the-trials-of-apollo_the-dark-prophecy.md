@@ -14,15 +14,3 @@ year: 2017
 pages: 432
 isbn: "9781484746424"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

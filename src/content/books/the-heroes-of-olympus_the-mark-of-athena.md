@@ -15,15 +15,3 @@ year: 2012
 pages: 586
 isbn: "9781423140603"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

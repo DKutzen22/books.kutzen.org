@@ -14,15 +14,3 @@ year: 2018
 pages: 352
 isbn: "9781524741389"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 1954
 pages: 182
 isbn: "9780140283334"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

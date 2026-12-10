@@ -14,15 +14,3 @@ year: 1984
 pages: 286
 isbn: "9780345419576"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 1988
 pages: 672
 isbn: "9780756402693"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 1986
 pages: 382
 isbn: "9780812550757"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

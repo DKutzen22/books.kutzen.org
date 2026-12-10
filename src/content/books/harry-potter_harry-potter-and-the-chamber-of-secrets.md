@@ -14,15 +14,3 @@ year: 1998
 pages: 341
 isbn: "9789667047344"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

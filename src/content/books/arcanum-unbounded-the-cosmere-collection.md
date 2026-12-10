@@ -15,15 +15,3 @@ year: 2016
 pages: 672
 isbn: "9780765391162"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

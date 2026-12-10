@@ -14,15 +14,3 @@ year: 1990
 pages: 800
 isbn: "9780812511819"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

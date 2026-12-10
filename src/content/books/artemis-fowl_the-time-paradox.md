@@ -14,15 +14,3 @@ year: 2008
 pages: 391
 isbn: "9780140926842"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

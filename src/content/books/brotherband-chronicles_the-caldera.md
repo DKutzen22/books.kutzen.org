@@ -14,15 +14,3 @@ year: 2017
 pages: 12
 isbn: "9780525494058"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

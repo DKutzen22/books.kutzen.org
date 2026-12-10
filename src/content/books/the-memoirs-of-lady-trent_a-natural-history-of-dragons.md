@@ -14,15 +14,3 @@ year: 2013
 pages: 334
 isbn: "9780765331960"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

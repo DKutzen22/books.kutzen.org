@@ -14,15 +14,3 @@ year: 2018
 pages: 544
 isbn: "9781250170972"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

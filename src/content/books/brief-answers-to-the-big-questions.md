@@ -14,15 +14,3 @@ year: 2018
 pages: 256
 isbn: "9781984819192"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2011
 pages: 592
 isbn: "9780670022410"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

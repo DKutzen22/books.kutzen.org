@@ -14,15 +14,3 @@ year: 2017
 pages: 410
 isbn: "9781423160939"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

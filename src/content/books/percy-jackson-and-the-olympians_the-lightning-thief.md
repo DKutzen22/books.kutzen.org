@@ -15,15 +15,3 @@ year: 2005
 pages: 416
 isbn: "9781368098168"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

@@ -14,15 +14,3 @@ year: 2016
 pages: 368
 isbn: "9781448195695"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

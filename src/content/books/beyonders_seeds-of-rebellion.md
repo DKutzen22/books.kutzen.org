@@ -14,15 +14,3 @@ year: 2012
 pages: 483
 isbn: "9781416997948"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections

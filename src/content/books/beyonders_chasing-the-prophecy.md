@@ -14,15 +14,3 @@ year: 2013
 pages: 512
 isbn: "9781416997962"
 ---
-
-## Initial Impressions
-
-## Key Takeaways
-
-- 
-
-## Favorite Quotes
-
-> ""
-
-## Reflections
