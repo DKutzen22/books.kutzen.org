@@ -4,6 +4,7 @@ subtitle: ""
 author: "Founding Fathers"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

@@ -4,6 +4,7 @@ subtitle: ""
 author: "Antoine de Saint-Exup\u00e9ry"
 status: "want-to-read"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

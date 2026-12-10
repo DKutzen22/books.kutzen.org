@@ -4,6 +4,7 @@ subtitle: ""
 author: "Harper Lee"
 status: "want-to-read"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

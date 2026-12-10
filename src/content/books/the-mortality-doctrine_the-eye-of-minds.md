@@ -4,6 +4,7 @@ subtitle: ""
 author: "James Dashner"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

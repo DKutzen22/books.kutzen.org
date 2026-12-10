@@ -4,6 +4,7 @@ subtitle: ""
 author: "William George Jordan"
 status: "want-to-read"
 favorite: false
+publish: false
 growth: "seedling"
 dateStarted: 2025-03-11
 tldr: ""

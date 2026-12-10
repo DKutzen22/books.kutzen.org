@@ -4,6 +4,7 @@ subtitle: ""
 author: "Patrick Rothfuss"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

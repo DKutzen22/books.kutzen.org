@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import { resolveBookMeta } from '../utils/bookMeta';
 
 export async function GET(context) {
-  const books = await getCollection('books', ({ data }) => data.status === 'finished');
+  const books = await getCollection('books', ({ data }) => data.publish && data.status === 'finished');
 
   const sorted = books.sort((a, b) => {
     const dateA = (a.data.dateFinished ?? a.data.dateStarted ?? new Date(0)).getTime();

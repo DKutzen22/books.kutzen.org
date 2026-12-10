@@ -12,6 +12,7 @@ const books = defineCollection({
       status: z.enum(['reading', 'finished', 'want-to-read', 'abandoned']).default('finished'),
       rating: z.number().min(1).max(5).optional(),
       favorite: z.boolean().default(false),
+      publish: z.boolean().default(false),
       growth: z.enum(['seedling', 'budding', 'evergreen']).default('seedling'),
       dateStarted: z.coerce.date().optional(),
       dateFinished: z.coerce.date().optional(),

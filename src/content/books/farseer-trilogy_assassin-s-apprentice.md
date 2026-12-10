@@ -5,6 +5,7 @@ author: "Robin Hobb"
 status: "finished"
 rating: 4
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

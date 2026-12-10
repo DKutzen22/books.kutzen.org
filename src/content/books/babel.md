@@ -4,6 +4,7 @@ subtitle: ""
 author: "R.F. Kuang"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

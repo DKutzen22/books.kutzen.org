@@ -4,6 +4,7 @@ subtitle: ""
 author: "Richard Hugo"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

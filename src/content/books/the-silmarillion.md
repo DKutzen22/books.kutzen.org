@@ -4,6 +4,7 @@ subtitle: ""
 author: "J.R.R. Tolkien"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

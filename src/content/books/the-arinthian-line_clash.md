@@ -5,6 +5,7 @@ author: "Sever Bronny"
 status: "finished"
 rating: 4
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

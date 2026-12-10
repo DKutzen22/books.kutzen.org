@@ -4,6 +4,7 @@ subtitle: ""
 author: "Robert I. Eaton"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

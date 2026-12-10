@@ -4,6 +4,7 @@ subtitle: ""
 author: "Sarah J. Maas"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

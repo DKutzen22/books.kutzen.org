@@ -4,6 +4,7 @@ subtitle: ""
 author: "Joseph Smith Jr."
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

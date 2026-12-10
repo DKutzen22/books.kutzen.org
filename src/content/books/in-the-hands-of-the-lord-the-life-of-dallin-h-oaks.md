@@ -4,6 +4,7 @@ subtitle: ""
 author: "Richard E. Turley Jr."
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

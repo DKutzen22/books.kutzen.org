@@ -4,6 +4,7 @@ subtitle: ""
 author: "Patricia T. O'Conner"
 status: "want-to-read"
 favorite: false
+publish: false
 growth: "seedling"
 dateStarted: 2025-12-04
 tldr: ""

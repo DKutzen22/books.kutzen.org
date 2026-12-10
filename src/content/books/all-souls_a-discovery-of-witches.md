@@ -4,6 +4,7 @@ subtitle: ""
 author: "Deborah Harkness"
 status: "want-to-read"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

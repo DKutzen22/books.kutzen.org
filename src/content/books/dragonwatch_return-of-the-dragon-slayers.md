@@ -5,6 +5,7 @@ author: "Brandon Mull"
 status: "finished"
 rating: 5
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

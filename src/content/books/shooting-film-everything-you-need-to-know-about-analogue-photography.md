@@ -4,6 +4,7 @@ subtitle: ""
 author: "Ben Hawkins"
 status: "want-to-read"
 favorite: false
+publish: false
 growth: "seedling"
 dateStarted: 2025-12-04
 tldr: ""

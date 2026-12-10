@@ -5,7 +5,7 @@ import BookCard from '../components/BookCard.astro';
 import FilterBar from '../components/FilterBar.astro';
 import { resolveBookMeta } from '../utils/bookMeta';
 
-const allBooks = await getCollection('books');
+const allBooks = await getCollection('books', ({ data }) => data.publish);
 
 const sortByRating = (a: typeof allBooks[number], b: typeof allBooks[number]) => {
   const ratingA = a.data.rating ?? 0;

@@ -31,7 +31,7 @@ npm run preview
 Create a `.md` or `.mdx` file in `src/content/books/` (see `templates/obsidian-book-template.md` for an Obsidian-compatible template). Frontmatter is validated by `src/content.config.ts`:
 
 - **Required:** Either `isbn`, or both `title` and `author`
-- **Reading status:** `status` (`reading` | `finished` | `want-to-read` | `abandoned`), `rating` (`1`–`5`, decimals supported), `favorite` (`true` | `false`), `growth` (`seedling` | `budding` | `evergreen`)
+- **Reading status:** `status` (`reading` | `finished` | `want-to-read` | `abandoned`), `rating` (`1`–`5`, decimals supported), `favorite` (`true` | `false`), `publish` (`true` | `false`, defaults to `false`; must be `true` to appear on the site), `growth` (`seedling` | `budding` | `evergreen`)
 - **Dates & notes:** `dateStarted`, `dateFinished`, `tldr`, `tags`
 - **Metadata & cover (auto-implied from `isbn` if omitted):** `title`, `subtitle`, `author`, `cover`, `coverColor`, `publisher`, `year`, `pages`
 

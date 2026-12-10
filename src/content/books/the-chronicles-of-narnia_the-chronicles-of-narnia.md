@@ -4,6 +4,7 @@ subtitle: ""
 author: "C.S. Lewis"
 status: "want-to-read"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

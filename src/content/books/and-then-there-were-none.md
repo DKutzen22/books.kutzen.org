@@ -4,6 +4,7 @@ subtitle: ""
 author: "Agatha Christie"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

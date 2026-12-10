@@ -5,6 +5,7 @@ author: "Christopher Paolini"
 status: "finished"
 rating: 4
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

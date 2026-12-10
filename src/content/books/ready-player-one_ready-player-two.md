@@ -4,6 +4,7 @@ subtitle: ""
 author: "Ernest Cline"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

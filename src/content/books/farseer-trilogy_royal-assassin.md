@@ -4,6 +4,7 @@ subtitle: ""
 author: "Robin Hobb"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

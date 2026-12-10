@@ -4,6 +4,7 @@ subtitle: ""
 author: "Steve Kowit"
 status: "want-to-read"
 favorite: false
+publish: false
 growth: "seedling"
 dateStarted: 2026-06-13
 tldr: ""

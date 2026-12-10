@@ -4,6 +4,7 @@ subtitle: ""
 author: "Cornelia Funke"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

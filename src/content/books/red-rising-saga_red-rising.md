@@ -4,6 +4,7 @@ subtitle: ""
 author: "Pierce Brown"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

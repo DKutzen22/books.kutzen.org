@@ -5,6 +5,7 @@ author: "Newt Scamander"
 status: "finished"
 rating: 1
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

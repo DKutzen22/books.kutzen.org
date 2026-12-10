@@ -4,6 +4,7 @@ subtitle: ""
 author: "Liu Cixin"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

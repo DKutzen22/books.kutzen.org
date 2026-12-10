@@ -5,6 +5,7 @@ author: "William George Jordan"
 status: "finished"
 rating: 5
 favorite: false
+publish: false
 growth: "seedling"
 dateFinished: 2025-05-06
 tldr: ""

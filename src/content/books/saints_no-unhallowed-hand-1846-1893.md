@@ -4,6 +4,7 @@ subtitle: ""
 author: "The Church of Jesus Christ of Latter-day Saints"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

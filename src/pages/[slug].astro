@@ -6,7 +6,7 @@ import { resolveBookCover } from '../utils/covers';
 import { resolveBookMeta } from '../utils/bookMeta';
 
 export async function getStaticPaths() {
-  const books = await getCollection('books');
+  const books = await getCollection('books', ({ data }) => data.publish);
   return books.map((book) => ({
     params: { slug: book.id },
     props: { book },

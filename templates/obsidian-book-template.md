@@ -6,6 +6,7 @@ author: "" # Optional when isbn is set
 status: "reading" # reading | finished | want-to-read | abandoned
 rating: 5 # 1-5 (decimals like 4.5 supported; optional while reading)
 favorite: false
+publish: false # Set to true to include this book on the site
 growth: "seedling" # seedling | budding | evergreen
 dateStarted: {{date:YYYY-MM-DD}}
 dateFinished:

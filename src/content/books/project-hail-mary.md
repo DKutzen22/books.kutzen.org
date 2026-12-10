@@ -4,6 +4,7 @@ subtitle: ""
 author: "Andy Weir"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

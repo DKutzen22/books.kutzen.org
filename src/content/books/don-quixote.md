@@ -4,6 +4,7 @@ subtitle: ""
 author: "Miguel de Cervantes Saavedra"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

@@ -4,6 +4,7 @@ subtitle: ""
 author: "Frank Herbert"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

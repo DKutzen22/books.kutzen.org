@@ -4,6 +4,7 @@ subtitle: ""
 author: "Suzanne Collins"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 dateFinished: 2025-07-25
 tldr: ""

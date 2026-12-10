@@ -4,6 +4,7 @@ subtitle: ""
 author: "Rachel Hartman"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

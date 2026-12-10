@@ -4,6 +4,7 @@ subtitle: ""
 author: "Homer"
 status: "want-to-read"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

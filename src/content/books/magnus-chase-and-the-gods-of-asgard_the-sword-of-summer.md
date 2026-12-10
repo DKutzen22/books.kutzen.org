@@ -5,6 +5,7 @@ author: "Rick Riordan"
 status: "finished"
 rating: 3
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

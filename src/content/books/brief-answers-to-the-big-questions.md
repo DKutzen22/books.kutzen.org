@@ -4,6 +4,7 @@ subtitle: ""
 author: "Stephen W. Hawking"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

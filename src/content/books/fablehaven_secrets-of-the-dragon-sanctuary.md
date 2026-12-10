@@ -4,6 +4,7 @@ subtitle: ""
 author: "Brandon Mull"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

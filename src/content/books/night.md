@@ -5,6 +5,7 @@ author: "Elie Wiesel"
 status: "finished"
 rating: 5
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

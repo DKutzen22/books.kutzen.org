@@ -5,6 +5,7 @@ author: "James Islington"
 status: "finished"
 rating: 5
 favorite: false
+publish: false
 growth: "seedling"
 dateFinished: 2025-02-08
 tldr: ""

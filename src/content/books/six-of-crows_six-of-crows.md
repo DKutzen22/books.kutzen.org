@@ -4,6 +4,7 @@ subtitle: ""
 author: "Leigh Bardugo"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

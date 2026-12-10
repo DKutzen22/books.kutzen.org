@@ -4,6 +4,7 @@ subtitle: ""
 author: "Charlotte Bront\u00eb"
 status: "want-to-read"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

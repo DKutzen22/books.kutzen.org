@@ -4,6 +4,7 @@ subtitle: ""
 author: "Brandon Sanderson"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""

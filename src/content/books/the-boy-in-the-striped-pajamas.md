@@ -4,6 +4,7 @@ subtitle: ""
 author: "John Boyne"
 status: "finished"
 favorite: false
+publish: false
 growth: "seedling"
 tldr: ""
 cover: ""
