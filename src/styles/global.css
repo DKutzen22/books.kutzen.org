@@ -108,6 +108,7 @@
   /* Shape & Rhythm (exact kutzen.org Bootstrap radius scale) */
   --container-wide: 1140px;
   --container-prose: 72ch;
+  --navbar-height: 3.75rem;
   --radius-sm: 0.2em;
   --radius-md: 0.25rem;
   --radius-lg: 0.5rem;

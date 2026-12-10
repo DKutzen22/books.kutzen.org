@@ -78,7 +78,7 @@ const currentYear = new Date().getFullYear();
   </head>
   <body>
     <header class="site-header">
-      <nav class="navbar container" aria-label="Site navigation">
+      <nav class="navbar navbar-container" aria-label="Site navigation">
         <div class="navbar-brand-group">
           <a href="https://kutzen.org" class="navbar-brand" aria-label="Dalton Kutzen home">
             <img src="/logo-light.svg" alt="" class="navbar-logo logo-light" width="28" height="20" />
@@ -251,13 +251,18 @@ const currentYear = new Date().getFullYear();
     top: 0;
     z-index: 40;
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+    min-height: var(--navbar-height); /* 60px — standard Quarto/Bootstrap navbar height */
+    padding-block: 0.5rem;
+    display: flex;
+    align-items: center;
   }
 
   .navbar {
+    width: 100%;
+    padding-inline: 1rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    min-height: 3.9rem;
     gap: 1rem;
     font-family: var(--font-sans);
   }
@@ -269,25 +274,35 @@ const currentYear = new Date().getFullYear();
     min-width: 0;
   }
 
-  .navbar-brand {
+  .navbar-brand,
+  .site-brand {
     display: inline-flex;
     align-items: center;
     gap: 0.55rem;
-    color: var(--navbar-active);
+    color: var(--navbar-text);
     text-decoration: none;
     font-family: var(--font-heading);
-    font-size: 1.15rem;
-    font-weight: 600;
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.5;
+    padding-block: 0.3125rem;
+    white-space: nowrap;
     letter-spacing: -0.01em;
   }
 
-  .navbar-brand:hover {
+  .site-nav a {
+    padding: 0.5rem 0.75rem;
+    line-height: 1.5;
+  }
+
+  .navbar-brand:hover,
+  .site-brand:hover {
     color: var(--navbar-hover);
     text-decoration: none;
   }
 
   .navbar-logo {
-    height: 20px;
+    max-height: 28px;
     width: auto;
   }
 
@@ -435,7 +450,16 @@ const currentYear = new Date().getFullYear();
     text-decoration: none;
   }
 
-  @media (max-width: 820px) {
+  @media (max-width: 767.98px) {
+    .site-header {
+      padding-block: 0.5rem;
+    }
+
+    .navbar {
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+    }
+
     .nav-footer {
       flex-direction: column;
       text-align: center;
