@@ -1,5 +1,5 @@
 ---
-title: "The Assassin's Blade (Throne of Glass, #0.1-0.5)"
+title: "The Assassin's Blade (Throne of Glass, #0.5)"
 subtitle: ""
 author: "Sarah J. Maas"
 status: "want-to-read"

@@ -12,6 +12,7 @@ tags: []
 publisher: "The Church of Jesus Christ of Latter-day Saints"
 year: 2020
 pages: 675
+isbn: "9781629726489"
 ---
 
 ## Initial Impressions
