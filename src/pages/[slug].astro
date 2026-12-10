@@ -1,0 +1,440 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GrowthBadge from '../components/GrowthBadge.astro';
+
+export async function getStaticPaths() {
+  const books = await getCollection('books');
+  return books.map((book) => ({
+    params: { slug: book.id },
+    props: { book },
+  }));
+}
+
+export interface Props {
+  book: CollectionEntry<'books'>;
+}
+
+const { book } = Astro.props;
+const { Content } = await render(book);
+
+const {
+  title,
+  subtitle,
+  author,
+  status,
+  rating,
+  favorite,
+  growth,
+  dateStarted,
+  dateFinished,
+  tldr,
+  cover,
+  coverColor = '#3f4e4f',
+  tags,
+  isbn,
+  publisher,
+  year,
+  pages,
+} = book.data;
+
+const formatDate = (d?: Date) =>
+  d
+    ? d.toLocaleDateString('en-US', {
+        year: 'numeric',
+        month: 'short',
+        day: 'numeric',
+        timeZone: 'UTC',
+      })
+    : null;
+
+const statusLabels: Record<string, string> = {
+  reading: 'Currently Reading',
+  finished: 'Finished',
+  'want-to-read': 'Want to Read',
+  abandoned: 'Abandoned',
+};
+---
+
+<BaseLayout
+  title={`${title} by ${author} — books.kutzen.org`}
+  description={tldr ?? `Reading notes and review for ${title} by ${author}.`}
+  ogImage={cover}
+  ogType="article"
+>
+  <article class="container book-page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/" class="back-link">← Back to Bookshelf</a>
+    </nav>
+
+    <header class="book-header">
+      <div class="cover-column">
+        <div class="cover-frame">
+          {cover ? (
+            <img src={cover} alt={`Cover of ${title}`} class="cover-image" />
+          ) : (
+            <div class="cover-cloth" style={`--cloth-color: ${coverColor};`}>
+              <span class="cloth-spine" aria-hidden="true"></span>
+              <div class="cloth-inner">
+                <span class="cloth-author">{author}</span>
+                <span class="cloth-title">{title}</span>
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+
+      <div class="meta-column">
+        <div class="badges-row">
+          <span class={`status-pill status-${status}`}>{statusLabels[status] ?? status}</span>
+          {growth && <GrowthBadge stage={growth} />}
+          {favorite && <span class="fav-pill">★ Favorite</span>}
+        </div>
+
+        <h1 class="book-title">{title}</h1>
+        {subtitle && <p class="book-subtitle">{subtitle}</p>}
+        <p class="book-author">by <span>{author}</span></p>
+
+        {rating !== undefined && (
+          <div class="rating-row" aria-label={`Rated ${rating} out of 5`}>
+            <span class="rating-stars" aria-hidden="true">
+              {'★'.repeat(Math.floor(rating))}
+              {'☆'.repeat(5 - Math.floor(rating))}
+            </span>
+            <span class="rating-value">{rating} / 5</span>
+          </div>
+        )}
+
+        {tldr && (
+          <aside class="tldr-box">
+            <span class="tldr-label">TL;DR</span>
+            <p class="tldr-text">{tldr}</p>
+          </aside>
+        )}
+
+        <dl class="book-details">
+          {dateStarted && (
+            <div class="detail-item">
+              <dt>Started</dt>
+              <dd>{formatDate(dateStarted)}</dd>
+            </div>
+          )}
+          {dateFinished && (
+            <div class="detail-item">
+              <dt>Finished</dt>
+              <dd>{formatDate(dateFinished)}</dd>
+            </div>
+          )}
+          {publisher && (
+            <div class="detail-item">
+              <dt>Publisher</dt>
+              <dd>{publisher}</dd>
+            </div>
+          )}
+          {year && (
+            <div class="detail-item">
+              <dt>Published</dt>
+              <dd>{year}</dd>
+            </div>
+          )}
+          {pages && (
+            <div class="detail-item">
+              <dt>Pages</dt>
+              <dd>{pages}</dd>
+            </div>
+          )}
+          {isbn && (
+            <div class="detail-item">
+              <dt>ISBN</dt>
+              <dd>{isbn}</dd>
+            </div>
+          )}
+        </dl>
+
+        {tags.length > 0 && (
+          <ul class="tag-list" aria-label="Topics">
+            {tags.map((tag) => (
+              <li class="tag-chip">#{tag}</li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </header>
+
+    <hr class="section-divider" />
+
+    <div class="prose book-notes">
+      <Content />
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .book-page {
+    max-width: 920px;
+  }
+
+  .breadcrumb {
+    margin-bottom: 2rem;
+  }
+
+  .back-link {
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--text-secondary);
+    text-decoration: none;
+  }
+
+  .back-link:hover {
+    color: var(--accent-hover);
+  }
+
+  .book-header {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 2.5rem;
+    align-items: start;
+  }
+
+  .cover-frame {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-cover);
+    background-color: var(--bg-muted);
+  }
+
+  .cover-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .cover-cloth {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      145deg,
+      color-mix(in srgb, var(--cloth-color) 90%, #ffffff 10%) 0%,
+      var(--cloth-color) 55%,
+      color-mix(in srgb, var(--cloth-color) 80%, #000000 20%) 100%
+    );
+    color: #faf6f0;
+    position: relative;
+    display: flex;
+    padding: 1.35rem 1.15rem 1.35rem 1.65rem;
+  }
+
+  .cloth-spine {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 12px;
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.16) 0%,
+      rgba(0, 0, 0, 0.28) 65%,
+      rgba(255, 255, 255, 0.08) 100%
+    );
+  }
+
+  .cloth-inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid rgba(250, 246, 240, 0.24);
+    padding: 0.85rem;
+    width: 100%;
+  }
+
+  .cloth-author {
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    opacity: 0.85;
+  }
+
+  .cloth-title {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .badges-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .status-pill,
+  .fav-pill {
+    font-family: var(--font-sans);
+    font-size: var(--text-xs);
+    font-weight: 600;
+    padding: 0.22rem 0.65rem;
+    border-radius: var(--radius-pill);
+  }
+
+  .status-pill {
+    background-color: var(--bg-muted);
+    color: var(--text-secondary);
+  }
+
+  .status-reading {
+    background-color: var(--accent-soft);
+    color: var(--accent-text);
+  }
+
+  .fav-pill {
+    background-color: var(--accent-ochre-soft);
+    color: var(--accent-ochre-text);
+  }
+
+  .book-title {
+    font-family: var(--font-heading);
+    font-size: var(--text-3xl);
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin: 0;
+  }
+
+  .book-subtitle {
+    font-family: var(--font-body);
+    font-size: var(--text-lg);
+    font-style: italic;
+    color: var(--text-secondary);
+    margin: 0.4rem 0 0;
+  }
+
+  .book-author {
+    font-family: var(--font-sans);
+    font-size: var(--text-base);
+    color: var(--text-secondary);
+    margin: 0.65rem 0 0;
+  }
+
+  .book-author span {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+
+  .rating-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.85rem;
+    font-family: var(--font-sans);
+  }
+
+  .rating-stars {
+    color: var(--accent-ochre);
+    font-size: 1.1rem;
+    letter-spacing: 0.06em;
+  }
+
+  .rating-value {
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .tldr-box {
+    margin-top: 1.25rem;
+    padding: 1rem 1.2rem;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  }
+
+  .tldr-label {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-text);
+    margin-bottom: 0.3rem;
+  }
+
+  .tldr-text {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: 1.02rem;
+    line-height: 1.55;
+    color: var(--text-primary);
+  }
+
+  .book-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 0.85rem 1.25rem;
+    margin: 1.35rem 0 0;
+    padding-top: 1.15rem;
+    border-top: 1px solid var(--border-subtle);
+    font-family: var(--font-sans);
+  }
+
+  .detail-item dt {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+  }
+
+  .detail-item dd {
+    margin: 0.15rem 0 0;
+    font-size: var(--text-sm);
+    color: var(--text-primary);
+    font-weight: 500;
+  }
+
+  .tag-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.25rem 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .tag-chip {
+    font-family: var(--font-sans);
+    font-size: var(--text-xs);
+    color: var(--text-secondary);
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    padding: 0.22rem 0.65rem;
+    border-radius: var(--radius-pill);
+  }
+
+  .section-divider {
+    border: 0;
+    border-top: 1px solid var(--border-subtle);
+    margin: 2.75rem 0;
+  }
+
+  .book-notes {
+    margin-inline: auto;
+  }
+
+  @media (max-width: 720px) {
+    .book-header {
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+
+    .cover-column {
+      max-width: 190px;
+    }
+  }
+</style>

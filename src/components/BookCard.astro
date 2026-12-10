@@ -1,0 +1,367 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import GrowthBadge from './GrowthBadge.astro';
+
+export interface Props {
+  book: CollectionEntry<'books'>;
+  compact?: boolean;
+}
+
+const { book, compact = false } = Astro.props;
+const {
+  title,
+  author,
+  status,
+  rating,
+  favorite,
+  growth,
+  tldr,
+  cover,
+  coverColor = '#3f4e4f',
+  tags,
+} = book.data;
+
+const statusLabels: Record<string, string> = {
+  reading: 'Reading',
+  finished: 'Finished',
+  'want-to-read': 'Want to Read',
+  abandoned: 'Abandoned',
+};
+
+const fullStars = rating ? Math.floor(rating) : 0;
+const hasHalf = rating ? rating - fullStars >= 0.5 : false;
+---
+
+<article
+  class:list={['book-card', { 'book-card--compact': compact }]}
+  data-status={status}
+  data-rating={rating ?? 0}
+  data-favorite={favorite ? 'true' : 'false'}
+  data-tags={tags.join(',')}
+>
+  <a href={`/${book.id}/`} class="card-link" aria-label={`${title} by ${author}`}>
+    <div class="cover-stage">
+      {cover ? (
+        <img src={cover} alt={`Cover of ${title}`} class="cover-image" loading="lazy" />
+      ) : (
+        <div class="cover-cloth" style={`--cloth-color: ${coverColor};`}>
+          <span class="cloth-spine" aria-hidden="true"></span>
+          <div class="cloth-inner">
+            <span class="cloth-author">{author}</span>
+            <span class="cloth-title">{title}</span>
+          </div>
+        </div>
+      )}
+      {favorite && (
+        <span class="favorite-ribbon" title="Favorite book" aria-label="Favorite book">
+          ★
+        </span>
+      )}
+    </div>
+
+    <div class="card-body">
+      <div class="card-meta-top">
+        <span class={`status-pill status-${status}`}>{statusLabels[status] ?? status}</span>
+        {growth && <GrowthBadge stage={growth} />}
+      </div>
+
+      <h3 class="card-title">{title}</h3>
+      <p class="card-author">{author}</p>
+
+      {rating !== undefined && (
+        <div class="card-rating" aria-label={`Rated ${rating} out of 5`}>
+          <span class="stars" aria-hidden="true">
+            {Array.from({ length: 5 }).map((_, i) => {
+              if (i < fullStars) return <span class="star filled">★</span>;
+              if (i === fullStars && hasHalf) return <span class="star half">★</span>;
+              return <span class="star empty">★</span>;
+            })}
+          </span>
+          <span class="rating-num">{rating}/5</span>
+        </div>
+      )}
+
+      {tldr && !compact && <p class="card-tldr">{tldr}</p>}
+
+      {tags.length > 0 && !compact && (
+        <ul class="card-tags" aria-label="Tags">
+          {tags.slice(0, 3).map((tag) => (
+            <li class="tag-chip">#{tag}</li>
+          ))}
+        </ul>
+      )}
+    </div>
+  </a>
+</article>
+
+<style>
+  .book-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+    transition:
+      transform var(--transition-tactile),
+      box-shadow var(--transition-tactile),
+      border-color var(--transition-tactile);
+    overflow: hidden;
+    display: flex;
+  }
+
+  .book-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-card-hover);
+    border-color: var(--border-strong);
+  }
+
+  .card-link {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    text-decoration: none;
+    color: inherit;
+    padding: 1.15rem;
+    gap: 1rem;
+  }
+
+  .book-card--compact .card-link {
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 1rem;
+  }
+
+  .cover-stage {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    max-height: 250px;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    box-shadow: var(--shadow-cover);
+    background-color: var(--bg-muted);
+    align-self: center;
+    max-width: 170px;
+    transition: transform var(--transition-tactile);
+  }
+
+  .book-card:hover .cover-stage {
+    transform: rotate(-1deg) scale(1.02);
+  }
+
+  .book-card--compact .cover-stage {
+    width: 78px;
+    min-width: 78px;
+    max-height: 117px;
+  }
+
+  .cover-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .cover-cloth {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      145deg,
+      color-mix(in srgb, var(--cloth-color) 90%, #ffffff 10%) 0%,
+      var(--cloth-color) 55%,
+      color-mix(in srgb, var(--cloth-color) 80%, #000000 20%) 100%
+    );
+    color: #faf6f0;
+    position: relative;
+    display: flex;
+    padding: 1.1rem 0.95rem 1.1rem 1.3rem;
+    text-align: left;
+  }
+
+  .book-card--compact .cover-cloth {
+    padding: 0.65rem 0.55rem 0.65rem 0.8rem;
+  }
+
+  .cloth-spine {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 10px;
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.16) 0%,
+      rgba(0, 0, 0, 0.25) 65%,
+      rgba(255, 255, 255, 0.08) 100%
+    );
+  }
+
+  .cloth-inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid rgba(250, 246, 240, 0.24);
+    padding: 0.65rem;
+    width: 100%;
+  }
+
+  .book-card--compact .cloth-inner {
+    padding: 0.35rem;
+  }
+
+  .cloth-author {
+    font-family: var(--font-sans);
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    opacity: 0.82;
+    line-height: 1.25;
+  }
+
+  .book-card--compact .cloth-author {
+    font-size: 0.5rem;
+  }
+
+  .cloth-title {
+    font-family: var(--font-heading);
+    font-size: 0.98rem;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .book-card--compact .cloth-title {
+    font-size: 0.68rem;
+  }
+
+  .favorite-ribbon {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    width: 1.55rem;
+    height: 1.55rem;
+    border-radius: 50%;
+    background-color: var(--bg-card);
+    color: var(--accent-ochre);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+  }
+
+  .card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 0.45rem;
+  }
+
+  .card-meta-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-bottom: 0.1rem;
+  }
+
+  .status-pill {
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.18rem 0.55rem;
+    border-radius: var(--radius-pill);
+    background-color: var(--bg-muted);
+    color: var(--text-secondary);
+  }
+
+  .status-reading {
+    background-color: var(--accent-soft);
+    color: var(--accent-text);
+  }
+
+  .status-finished {
+    background-color: var(--bg-muted);
+    color: var(--text-secondary);
+  }
+
+  .card-title {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: 1.18rem;
+    font-weight: 600;
+    line-height: 1.25;
+    color: var(--text-primary);
+    transition: color var(--transition-tactile);
+  }
+
+  .book-card:hover .card-title {
+    color: var(--accent-text);
+  }
+
+  .card-author {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+  }
+
+  .card-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--font-sans);
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+    margin-top: 0.1rem;
+  }
+
+  .stars {
+    display: inline-flex;
+    letter-spacing: 0.05em;
+  }
+
+  .star.filled {
+    color: var(--accent-ochre);
+  }
+
+  .star.half {
+    color: var(--accent-ochre);
+    opacity: 0.55;
+  }
+
+  .star.empty {
+    color: var(--border-strong);
+  }
+
+  .card-tldr {
+    margin: 0.25rem 0 0;
+    font-family: var(--font-body);
+    font-size: 0.94rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .card-tags {
+    list-style: none;
+    padding: 0;
+    margin: auto 0 0;
+    padding-top: 0.45rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .tag-chip {
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    padding: 0.12rem 0.48rem;
+    border-radius: var(--radius-pill);
+  }
+</style>

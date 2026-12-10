@@ -1,0 +1,563 @@
+---
+import '../styles/global.css';
+
+export interface Props {
+  title: string;
+  description?: string;
+  ogImage?: string;
+  ogType?: 'website' | 'article';
+}
+
+const {
+  title,
+  description = 'Bookshelf, reading log, and evergreen book notes by Dalton Kutzen.',
+  ogImage,
+  ogType = 'website',
+} = Astro.props;
+
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const resolvedOgImage = ogImage ? new URL(ogImage, Astro.site).toString() : undefined;
+const currentYear = new Date().getFullYear();
+---
+
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="theme-color" content="#2c3e50" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#375a7f" media="(prefers-color-scheme: dark)" />
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="books.kutzen.org — Finished Book Reviews"
+      href={new URL('rss.xml', Astro.site)}
+    />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <!-- OpenGraph & Twitter -->
+    <meta property="og:type" content={ogType} />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:site_name" content="books.kutzen.org" />
+    {resolvedOgImage && <meta property="og:image" content={resolvedOgImage} />}
+
+    <meta name="twitter:card" content={resolvedOgImage ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    {resolvedOgImage && <meta name="twitter:image" content={resolvedOgImage} />}
+
+    <!-- Prevent light/dark flash before paint -->
+    <script is:inline>
+      (() => {
+        try {
+          const saved = localStorage.getItem('theme');
+          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          const theme = saved === 'dark' || saved === 'light' ? saved : prefersDark ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch {
+          // Ignore storage errors
+        }
+      })();
+    </script>
+
+    <!-- Exact kutzen.org Typography: Raleway, Nunito, Lato, IBM Plex Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Lato:ital,wght@0,400;0,700;1,400&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Site navigation">
+        <div class="navbar-brand-group">
+          <a href="https://kutzen.org" class="navbar-brand" aria-label="Dalton Kutzen home">
+            <img src="/logo-light.svg" alt="" class="navbar-logo logo-light" width="28" height="20" />
+            <img src="/logo-dark.svg" alt="" class="navbar-logo logo-dark" width="28" height="20" />
+            <span class="navbar-title">Dalton Kutzen</span>
+          </a>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <a href="/" class="subdomain-pill" aria-current="page">books</a>
+        </div>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav-menu"
+          aria-label="Toggle navigation"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <div id="primary-nav-menu" class="navbar-collapse">
+          <ul class="navbar-nav">
+            <li><a href="https://kutzen.org" class="nav-link">Home</a></li>
+            <li><a href="https://kutzen.org/about.html" class="nav-link">About</a></li>
+            <li><a href="https://kutzen.org/projects/" class="nav-link">Projects</a></li>
+            <li><a href="https://kutzen.org/blog/" class="nav-link">Blog</a></li>
+            <li><a href="/" class="nav-link is-active">Books</a></li>
+          </ul>
+
+          <div class="navbar-tools">
+            <a href="/rss.xml" class="tool-btn" title="RSS Feed" aria-label="RSS Feed">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 11a9 9 0 0 1 9 9" />
+                <path d="M4 4a16 16 0 0 1 16 16" />
+                <circle cx="5" cy="19" r="1" />
+              </svg>
+            </a>
+            <a
+              href="https://github.com/DKutzen22/books.kutzen.org"
+              class="tool-btn"
+              title="Source Code"
+              aria-label="Source Code"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+              </svg>
+            </a>
+            <button
+              type="button"
+              id="theme-toggle"
+              class="tool-btn"
+              role="switch"
+              aria-checked="false"
+              title="Toggle dark mode"
+              aria-label="Toggle dark mode"
+            >
+              <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2" />
+                <path d="M12 20v2" />
+                <path d="m4.93 4.93 1.41 1.41" />
+                <path d="m17.66 17.66 1.41 1.41" />
+                <path d="M2 12h2" />
+                <path d="M20 12h2" />
+                <path d="m6.34 17.66-1.41 1.41" />
+                <path d="m19.07 4.93-1.41 1.41" />
+              </svg>
+              <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="site-main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container nav-footer">
+        <div class="nav-footer-left">
+          <p>© {currentYear} Dalton Kutzen ∙ Made with <a href="https://astro.build" target="_blank" rel="noopener">Astro</a></p>
+        </div>
+
+        <div class="nav-footer-center">
+          <a
+            class="footer-icon"
+            href="https://kutzen.org/accessibility.html"
+            title="Accessibility commitment"
+            aria-label="Accessibility commitment"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="5" r="2" />
+              <path d="m5 8 7 2 7-2" />
+              <path d="M12 10v5l-3 5" />
+              <path d="m12 15 3 5" />
+            </svg>
+          </a>
+          <a
+            class="footer-icon"
+            href="https://linkedin.com/in/daltonkutzen"
+            title="LinkedIn"
+            aria-label="LinkedIn"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+            </svg>
+          </a>
+          <a
+            class="footer-icon"
+            href="https://github.com/dkutzen22"
+            title="GitHub"
+            aria-label="GitHub"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+            </svg>
+          </a>
+          <a
+            class="footer-icon"
+            href="https://orcid.org/0009-0009-2643-8127"
+            title="ORCID"
+            aria-label="ORCID"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm-3.65 6.12a.95.95 0 1 1-.95.95.95.95 0 0 1 .95-.95ZM7.6 10.7h1.5v6.4H7.6Zm3.4 0h2.85c2.45 0 3.75 1.42 3.75 3.2 0 1.85-1.35 3.2-3.75 3.2H11Zm1.5 1.25v3.9h1.28c1.55 0 2.27-.8 2.27-1.95s-.72-1.95-2.27-1.95Z" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="nav-footer-right">
+          <ul class="footer-items">
+            <li><a href="https://kutzen.org/accessibility.html">Accessibility</a></li>
+            <li><a href="https://kutzen.org/contact.html">Contact</a></li>
+            <li><a href="https://kutzen.org/license.html">License</a></li>
+            <li>
+              <a href="/rss.xml" title="RSS Feed" aria-label="RSS Feed">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 11a9 9 0 0 1 9 9" />
+                  <path d="M4 4a16 16 0 0 1 16 16" />
+                  <circle cx="5" cy="19" r="1" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const toggleBtn = document.getElementById('theme-toggle');
+      const root = document.documentElement;
+
+      function syncToggleState(theme: string) {
+        toggleBtn?.setAttribute('aria-checked', String(theme === 'dark'));
+      }
+
+      syncToggleState(root.getAttribute('data-theme') ?? 'light');
+
+      toggleBtn?.addEventListener('click', () => {
+        const current = root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+        const next = current === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        syncToggleState(next);
+        try {
+          localStorage.setItem('theme', next);
+        } catch {
+          // Ignore storage errors
+        }
+      });
+
+      const navToggle = document.querySelector<HTMLButtonElement>('.nav-toggle');
+      const navMenu = document.getElementById('primary-nav-menu');
+      navToggle?.addEventListener('click', () => {
+        const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+        navToggle.setAttribute('aria-expanded', String(!expanded));
+        navMenu?.classList.toggle('is-open', !expanded);
+      });
+    </script>
+  </body>
+</html>
+
+<style>
+  .site-header {
+    background-color: var(--navbar-bg);
+    color: var(--navbar-text);
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+  }
+
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 3.9rem;
+    gap: 1rem;
+    font-family: var(--font-sans);
+  }
+
+  .navbar-brand-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+  }
+
+  .navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    color: var(--navbar-active);
+    text-decoration: none;
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .navbar-brand:hover {
+    color: var(--navbar-hover);
+    text-decoration: none;
+  }
+
+  .navbar-logo {
+    height: 20px;
+    width: auto;
+  }
+
+  :global([data-theme='light']) .logo-dark {
+    display: none;
+  }
+
+  :global([data-theme='dark']) .logo-light {
+    display: none;
+  }
+
+  .brand-sep {
+    color: var(--navbar-text);
+    opacity: 0.5;
+    font-size: 0.95rem;
+  }
+
+  .subdomain-pill {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--navbar-hover);
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 0.16rem 0.55rem;
+    border-radius: var(--radius-pill);
+    text-decoration: none;
+    transition: background-color var(--transition-tactile), color var(--transition-tactile);
+  }
+
+  .subdomain-pill:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: var(--navbar-active);
+    text-decoration: none;
+  }
+
+  .nav-toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: var(--radius-md);
+    color: var(--navbar-active);
+    padding: 0.35rem 0.5rem;
+    cursor: pointer;
+  }
+
+  .navbar-collapse {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .navbar-nav {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 1.15rem;
+  }
+
+  .nav-link {
+    color: var(--navbar-text);
+    text-decoration: none;
+    font-size: 0.94rem;
+    font-weight: 400;
+    padding-block: 0.35rem;
+    border-bottom: 2px solid transparent;
+    transition: color var(--transition-tactile), border-color var(--transition-tactile);
+  }
+
+  .nav-link:hover {
+    color: var(--navbar-hover);
+    text-decoration: none;
+  }
+
+  .nav-link.is-active {
+    color: var(--navbar-active);
+    font-weight: 600;
+    border-bottom-color: var(--accent);
+  }
+
+  .navbar-tools {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding-left: 0.75rem;
+    border-left: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .tool-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    background: transparent;
+    border: none;
+    border-radius: var(--radius-md);
+    color: var(--navbar-text);
+    cursor: pointer;
+    text-decoration: none;
+    transition: color var(--transition-tactile), background-color var(--transition-tactile);
+  }
+
+  .tool-btn:hover {
+    color: var(--navbar-hover);
+    background-color: rgba(255, 255, 255, 0.08);
+  }
+
+  :global([data-theme='light']) .icon-sun {
+    display: none;
+  }
+
+  :global([data-theme='dark']) .icon-moon {
+    display: none;
+  }
+
+  .site-main {
+    flex: 1;
+    padding-block: clamp(1.75rem, 4vw, 3rem);
+  }
+
+  /* Footer aligned with kutzen.org .nav-footer */
+  .site-footer {
+    background-color: var(--footer-bg);
+    border-top: 1px solid var(--border-subtle);
+    color: var(--footer-text);
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    margin-top: 3rem;
+  }
+
+  .nav-footer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    min-height: 3.75rem;
+    padding-block: 1rem;
+  }
+
+  .nav-footer-left p {
+    margin: 0;
+  }
+
+  .nav-footer-left a {
+    color: var(--accent-text);
+  }
+
+  .nav-footer-center {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .footer-icon {
+    color: var(--footer-icon);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.35rem;
+    text-decoration: none;
+    border-radius: var(--radius-md);
+    transition: color var(--transition-tactile);
+  }
+
+  .footer-icon:hover {
+    color: var(--footer-icon-hover);
+    text-decoration: none;
+  }
+
+  .footer-items {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 1rem;
+  }
+
+  .footer-items a {
+    color: var(--footer-text);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .footer-items a:hover {
+    color: var(--footer-icon-hover);
+    text-decoration: none;
+  }
+
+  @media (max-width: 820px) {
+    .navbar {
+      flex-wrap: wrap;
+      padding-block: 0.55rem;
+    }
+
+    .nav-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .navbar-collapse {
+      display: none;
+      width: 100%;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding-top: 0.75rem;
+      padding-bottom: 0.4rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .navbar-collapse.is-open {
+      display: flex;
+    }
+
+    .navbar-nav {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.5rem;
+      width: 100%;
+    }
+
+    .navbar-tools {
+      padding-left: 0;
+      border-left: none;
+      padding-top: 0.25rem;
+    }
+
+    .nav-footer {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+</style>
