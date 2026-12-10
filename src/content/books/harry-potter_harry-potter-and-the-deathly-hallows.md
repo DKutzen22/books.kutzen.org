@@ -7,7 +7,7 @@ rating: 5
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/15158660-L.jpg"
+cover: ""
 coverColor: "#3e5641"
 tags: []
 publisher: "Arthur A. Levine Books"

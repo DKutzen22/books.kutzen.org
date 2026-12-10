@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9781639731060-L.jpg?default=false"
+cover: ""
 coverColor: "#4a4e69"
 tags: []
 publisher: "Bloomsbury Publishing"

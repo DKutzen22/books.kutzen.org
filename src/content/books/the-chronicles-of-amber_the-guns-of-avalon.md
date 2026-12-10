@@ -7,7 +7,7 @@ rating: 4
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/6462929-L.jpg"
+cover: ""
 coverColor: "#2d4356"
 tags: []
 publisher: "Avon Books"

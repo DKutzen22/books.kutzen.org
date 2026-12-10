@@ -2,12 +2,12 @@
 title: "The Screwtape Letters (Screwtape, #1)"
 subtitle: ""
 author: "C.S. Lewis"
-status: "reading"
+status: "want-to-read"
 favorite: false
 growth: "seedling"
 dateStarted: 2025-03-11
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/9779-L.jpg"
+cover: ""
 coverColor: "#6b4c3b"
 tags: []
 publisher: "HarperCollins e-books"

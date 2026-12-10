@@ -9,7 +9,7 @@ growth: "seedling" # seedling | budding | evergreen
 dateStarted: {{date:YYYY-MM-DD}}
 dateFinished:
 tldr: ""
-cover: ""
+cover: "" # Optional: only needed to override the automatic ISBN cover
 coverColor: "#3e5641"
 tags: []
 publisher: ""

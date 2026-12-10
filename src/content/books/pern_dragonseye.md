@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780517287774-L.jpg?default=false"
+cover: ""
 coverColor: "#2c3e50"
 tags: []
 publisher: "Random House Value Publishing"

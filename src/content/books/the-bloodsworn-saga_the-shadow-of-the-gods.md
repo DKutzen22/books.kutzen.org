@@ -6,7 +6,7 @@ status: "want-to-read"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780356514185-L.jpg?default=false"
+cover: ""
 coverColor: "#2c3e50"
 tags: []
 publisher: "Orbit"

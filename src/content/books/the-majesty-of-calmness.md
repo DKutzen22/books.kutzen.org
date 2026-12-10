@@ -8,7 +8,7 @@ favorite: false
 growth: "seedling"
 dateFinished: 2025-05-06
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9781599869216-L.jpg?default=false"
+cover: ""
 coverColor: "#4a4e69"
 tags: []
 publisher: "Fq Classics"

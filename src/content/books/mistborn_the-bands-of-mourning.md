@@ -7,7 +7,7 @@ rating: 5
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9781466862678-L.jpg?default=false"
+cover: ""
 coverColor: "#375a7f"
 tags: []
 publisher: "Tor"

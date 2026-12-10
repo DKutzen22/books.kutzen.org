@@ -7,7 +7,7 @@ rating: 5
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/14658316-L.jpg"
+cover: ""
 coverColor: "#087c65"
 tags: []
 publisher: "Tor Books"

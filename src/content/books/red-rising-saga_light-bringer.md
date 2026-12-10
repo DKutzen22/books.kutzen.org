@@ -7,7 +7,7 @@ rating: 5
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9781473646803-L.jpg?default=false"
+cover: ""
 coverColor: "#5c4742"
 tags: []
 publisher: "Hodder & Stoughton"

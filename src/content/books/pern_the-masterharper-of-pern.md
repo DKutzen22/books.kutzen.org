@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/208173-L.jpg"
+cover: ""
 coverColor: "#6b4c3b"
 tags: []
 publisher: "Corgi"

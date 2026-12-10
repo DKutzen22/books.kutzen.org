@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/8788784-L.jpg"
+cover: ""
 coverColor: "#2c3e50"
 tags: []
 publisher: "Disney Hyperion"

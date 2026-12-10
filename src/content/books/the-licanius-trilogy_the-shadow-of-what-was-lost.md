@@ -7,7 +7,7 @@ rating: 5
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780992580209-L.jpg?default=false"
+cover: ""
 coverColor: "#375a7f"
 tags: []
 publisher: "Aslaradis Publishing"

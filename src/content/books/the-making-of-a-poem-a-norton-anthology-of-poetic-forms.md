@@ -2,12 +2,12 @@
 title: "The Making of a Poem: A Norton Anthology of Poetic Forms"
 subtitle: ""
 author: "Mark Strand"
-status: "reading"
+status: "want-to-read"
 favorite: false
 growth: "seedling"
 dateStarted: 2026-06-13
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780393321784-L.jpg?default=false"
+cover: ""
 coverColor: "#4a4e69"
 tags: []
 publisher: "W. W. Norton & Company"

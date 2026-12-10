@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/7429759-L.jpg"
+cover: ""
 coverColor: "#4a4e69"
 tags: []
 publisher: "Aladdin"

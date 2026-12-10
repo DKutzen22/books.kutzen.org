@@ -6,7 +6,7 @@ status: "want-to-read"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780143039952-L.jpg?default=false"
+cover: ""
 coverColor: "#6b4c3b"
 tags: []
 publisher: "Penguin Classics"

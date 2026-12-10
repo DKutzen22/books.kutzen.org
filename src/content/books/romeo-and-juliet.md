@@ -6,7 +6,7 @@ status: "want-to-read"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780743477116-L.jpg?default=false"
+cover: ""
 coverColor: "#4a4e69"
 tags: []
 publisher: "Washington Square Press"

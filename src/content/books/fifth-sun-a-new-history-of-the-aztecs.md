@@ -7,7 +7,7 @@ rating: 4
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780190673062-L.jpg?default=false"
+cover: ""
 coverColor: "#2c3e50"
 tags: []
 publisher: "Oxford University Press"

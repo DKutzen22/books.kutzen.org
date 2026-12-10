@@ -2,7 +2,7 @@
 title: "Woe is I: The Grammarphobe's Guide to Better English in Plain English"
 subtitle: ""
 author: "Patricia T. O'Conner"
-status: "reading"
+status: "want-to-read"
 favorite: false
 growth: "seedling"
 dateStarted: 2025-12-04

@@ -6,7 +6,7 @@ status: "want-to-read"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9781619632219-L.jpg?default=false"
+cover: ""
 coverColor: "#375a7f"
 tags: []
 publisher: "Bloomsbury Publishing"

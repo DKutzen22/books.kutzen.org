@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780765391193-L.jpg?default=false"
+cover: ""
 coverColor: "#5c4742"
 tags: []
 publisher: "Tor Books"

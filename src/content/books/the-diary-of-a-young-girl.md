@@ -6,7 +6,7 @@ status: "want-to-read"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/13526331-L.jpg"
+cover: ""
 coverColor: "#6b4c3b"
 tags: []
 publisher: "Bantam"

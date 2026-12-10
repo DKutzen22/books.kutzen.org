@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780593099322-L.jpg?default=false"
+cover: ""
 coverColor: "#6b4c3b"
 tags: []
 publisher: "Ace"

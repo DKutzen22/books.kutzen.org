@@ -2,7 +2,7 @@
 title: "The Power of Truth: Individual Problems and Possibilities"
 subtitle: ""
 author: "William George Jordan"
-status: "reading"
+status: "want-to-read"
 favorite: false
 growth: "seedling"
 dateStarted: 2025-03-11

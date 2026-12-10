@@ -7,7 +7,7 @@ rating: 5
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780375840401-L.jpg?default=false"
+cover: ""
 coverColor: "#4a4e69"
 tags: []
 publisher: "Knopf Books for Young Readers"

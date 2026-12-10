@@ -7,7 +7,7 @@ rating: 3
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9781423160915-L.jpg?default=false"
+cover: ""
 coverColor: "#375a7f"
 tags: []
 publisher: "Disney-Hyperion Books"

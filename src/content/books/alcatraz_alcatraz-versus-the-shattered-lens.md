@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/14658318-L.jpg"
+cover: ""
 coverColor: "#3e5641"
 tags: []
 publisher: "Scholastic Press"

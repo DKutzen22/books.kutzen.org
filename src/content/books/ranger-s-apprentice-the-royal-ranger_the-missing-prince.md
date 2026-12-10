@@ -6,7 +6,7 @@ status: "want-to-read"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/10546347-L.jpg"
+cover: ""
 coverColor: "#5c4742"
 tags: []
 publisher: "Penguin Books"

@@ -7,7 +7,7 @@ rating: 3
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/6307636-L.jpg"
+cover: ""
 coverColor: "#5c4742"
 tags: []
 publisher: "Spectra"

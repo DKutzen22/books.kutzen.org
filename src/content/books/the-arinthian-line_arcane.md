@@ -7,7 +7,7 @@ rating: 4
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/10329640-L.jpg"
+cover: ""
 coverColor: "#6b4c3b"
 tags: []
 publisher: "Sever Bronny LTD."

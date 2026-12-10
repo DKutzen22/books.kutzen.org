@@ -7,7 +7,7 @@ favorite: false
 growth: "seedling"
 dateFinished: 2025-07-25
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/12646537-L.jpg"
+cover: ""
 coverColor: "#375a7f"
 tags: []
 publisher: "Scholastic Press"

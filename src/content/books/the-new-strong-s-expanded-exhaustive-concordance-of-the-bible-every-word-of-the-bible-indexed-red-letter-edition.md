@@ -2,12 +2,12 @@
 title: "The New Strong's Expanded Exhaustive Concordance of the Bible: Every Word of the Bible Indexed, Red Letter Edition"
 subtitle: ""
 author: "James Strong"
-status: "reading"
+status: "want-to-read"
 favorite: false
 growth: "seedling"
 dateStarted: 2025-12-04
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9781418541682-L.jpg?default=false"
+cover: ""
 coverColor: "#6b4c3b"
 tags: []
 publisher: "Thomas Nelson"

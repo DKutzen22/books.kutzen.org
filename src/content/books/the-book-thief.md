@@ -6,7 +6,7 @@ status: "want-to-read"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/15267110-L.jpg"
+cover: ""
 coverColor: "#3e5641"
 tags: []
 publisher: "Alfred A. Knopf"

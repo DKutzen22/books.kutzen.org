@@ -2,7 +2,7 @@
 title: "On Writing Well: The Essential Guide to Mastering Nonfiction Writing and Effective Communication"
 subtitle: ""
 author: "William Zinsser"
-status: "reading"
+status: "want-to-read"
 favorite: false
 growth: "seedling"
 dateStarted: 2025-12-04

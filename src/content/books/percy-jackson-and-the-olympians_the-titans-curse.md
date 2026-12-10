@@ -7,7 +7,7 @@ rating: 5
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/14601475-L.jpg"
+cover: ""
 coverColor: "#5c4742"
 tags: []
 publisher: "Puffin Books"

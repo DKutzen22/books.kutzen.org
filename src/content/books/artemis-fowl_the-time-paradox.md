@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/9650739-L.jpg"
+cover: ""
 coverColor: "#3e5641"
 tags: []
 publisher: "Hyperion Books for Children/Disney Book Group"

@@ -7,7 +7,7 @@ rating: 5
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/9199712-L.jpg"
+cover: ""
 coverColor: "#6b4c3b"
 tags: []
 publisher: "Mighty Quill Publishing Ltd."

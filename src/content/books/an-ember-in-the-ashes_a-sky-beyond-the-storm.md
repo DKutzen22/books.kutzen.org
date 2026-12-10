@@ -7,7 +7,7 @@ rating: 4
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780448494548-L.jpg?default=false"
+cover: ""
 coverColor: "#4a4e69"
 tags: []
 publisher: "G.P. Putnam's Sons Books for Young Readers"

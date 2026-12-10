@@ -2,6 +2,7 @@
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GrowthBadge from '../components/GrowthBadge.astro';
+import { resolveBookCover } from '../utils/covers';
 
 export async function getStaticPaths() {
   const books = await getCollection('books');
@@ -54,15 +55,13 @@ const statusLabels: Record<string, string> = {
   'want-to-read': 'Want to Read',
   abandoned: 'Abandoned',
 };
-const resolvedCover =
-  cover ||
-  (isbn ? `https://covers.openlibrary.org/b/isbn/${encodeURIComponent(isbn)}-L.jpg?default=false` : '');
+const resolvedCover = resolveBookCover(cover, isbn);
 ---
 
 <BaseLayout
   title={`${title} by ${author} — books.kutzen.org`}
   description={tldr ?? `Reading notes and review for ${title} by ${author}.`}
-  ogImage={resolvedCover || undefined}
+  ogImage={resolvedCover}
   ogType="article"
 >
   <article class="container book-page">
@@ -85,7 +84,6 @@ const resolvedCover =
               src={resolvedCover}
               alt={`Cover of ${title}`}
               class="cover-image"
-              onerror="this.remove()"
             />
           )}
         </div>

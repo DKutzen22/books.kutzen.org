@@ -7,7 +7,7 @@ rating: 4
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/10077694-L.jpg"
+cover: ""
 coverColor: "#087c65"
 tags: []
 publisher: "Riddle Inc."

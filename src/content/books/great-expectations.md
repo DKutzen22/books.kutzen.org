@@ -6,7 +6,7 @@ status: "want-to-read"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780192833594-L.jpg?default=false"
+cover: ""
 coverColor: "#5c4742"
 tags: []
 publisher: "Oxford University Press"

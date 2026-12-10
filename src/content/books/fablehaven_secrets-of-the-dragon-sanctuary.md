@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9781606410424-L.jpg?default=false"
+cover: ""
 coverColor: "#3e5641"
 tags: []
 publisher: "Shadow Mountain"

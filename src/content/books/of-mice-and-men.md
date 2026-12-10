@@ -7,7 +7,7 @@ rating: 3
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780142000670-L.jpg?default=false"
+cover: ""
 coverColor: "#2d4356"
 tags: []
 publisher: "Penguin Books"

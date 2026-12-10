@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/15158664-L.jpg"
+cover: ""
 coverColor: "#3e5641"
 tags: []
 publisher: "Arthur A. Levine Books"

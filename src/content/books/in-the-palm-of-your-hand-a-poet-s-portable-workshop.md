@@ -2,7 +2,7 @@
 title: "In the Palm of Your Hand: A Poet's Portable Workshop"
 subtitle: ""
 author: "Steve Kowit"
-status: "reading"
+status: "want-to-read"
 favorite: false
 growth: "seedling"
 dateStarted: 2026-06-13

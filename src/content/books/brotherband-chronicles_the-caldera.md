@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/8173615-L.jpg"
+cover: ""
 coverColor: "#087c65"
 tags: []
 publisher: "Listening Library"

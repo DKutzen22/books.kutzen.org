@@ -7,7 +7,7 @@ rating: 5
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780374500016-L.jpg?default=false"
+cover: ""
 coverColor: "#2c3e50"
 tags: []
 publisher: "Hill & Wang"

@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9781629727882-L.jpg?default=false"
+cover: ""
 coverColor: "#087c65"
 tags: []
 publisher: "Shadow Mountain"

@@ -5,6 +5,8 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
+    "fetch-covers": "node scripts/fetch-covers.mjs",
+    "prebuild": "npm run fetch-covers",
     "dev": "astro dev",
     "start": "astro dev",
     "build": "astro build",

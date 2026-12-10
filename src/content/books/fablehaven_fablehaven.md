@@ -7,7 +7,7 @@ rating: 4
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9781590385814-L.jpg?default=false"
+cover: ""
 coverColor: "#5c4742"
 tags: []
 publisher: "Shadow Mountain"

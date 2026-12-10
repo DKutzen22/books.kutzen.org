@@ -8,7 +8,7 @@ favorite: false
 growth: "seedling"
 dateFinished: 2025-02-08
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9781982141196-L.jpg?default=false"
+cover: ""
 coverColor: "#087c65"
 tags: []
 publisher: "Gallery / Saga Press"

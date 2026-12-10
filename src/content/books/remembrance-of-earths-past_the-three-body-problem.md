@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/10526598-L.jpg"
+cover: ""
 coverColor: "#6b4c3b"
 tags: []
 publisher: "Tor Books"

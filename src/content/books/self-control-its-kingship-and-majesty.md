@@ -2,12 +2,12 @@
 title: "Self Control: Its Kingship and Majesty"
 subtitle: ""
 author: "William George Jordan"
-status: "reading"
+status: "want-to-read"
 favorite: false
 growth: "seedling"
 dateStarted: 2025-03-11
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/9179253-L.jpg"
+cover: ""
 coverColor: "#2d4356"
 tags: []
 publisher: "Light House"

@@ -6,7 +6,7 @@ status: "want-to-read"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/15264573-L.jpg"
+cover: ""
 coverColor: "#2c3e50"
 tags: []
 publisher: "PENGUIN EBOOK"

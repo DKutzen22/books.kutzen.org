@@ -7,7 +7,7 @@ rating: 4
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780593098264-L.jpg?default=false"
+cover: ""
 coverColor: "#375a7f"
 tags: []
 publisher: "Ace"

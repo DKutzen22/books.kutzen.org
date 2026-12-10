@@ -7,7 +7,7 @@ rating: 4
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9780765326386-L.jpg?default=false"
+cover: ""
 coverColor: "#2d4356"
 tags: []
 publisher: "Tor Books"

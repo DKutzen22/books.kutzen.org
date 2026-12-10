@@ -2,12 +2,12 @@
 title: "Shooting Film: Everything You Need to Know About Analogue Photography"
 subtitle: ""
 author: "Ben Hawkins"
-status: "reading"
+status: "want-to-read"
 favorite: false
 growth: "seedling"
 dateStarted: 2025-12-04
 tldr: ""
-cover: "https://covers.openlibrary.org/b/isbn/9781781578346-L.jpg?default=false"
+cover: ""
 coverColor: "#2d4356"
 tags: []
 publisher: "Ilex Press"

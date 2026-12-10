@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/13617691-L.jpg"
+cover: ""
 coverColor: "#2d4356"
 tags: []
 year: 1968

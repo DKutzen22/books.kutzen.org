@@ -6,13 +6,19 @@ import FilterBar from '../components/FilterBar.astro';
 
 const allBooks = await getCollection('books');
 
-const sortByDate = (a: typeof allBooks[number], b: typeof allBooks[number]) => {
+const sortByRating = (a: typeof allBooks[number], b: typeof allBooks[number]) => {
+  const ratingA = a.data.rating ?? 0;
+  const ratingB = b.data.rating ?? 0;
+  if (ratingB !== ratingA) return ratingB - ratingA;
+
   const dateA = (a.data.dateFinished ?? a.data.dateStarted ?? new Date(0)).getTime();
   const dateB = (b.data.dateFinished ?? b.data.dateStarted ?? new Date(0)).getTime();
-  return dateB - dateA;
+  if (dateB !== dateA) return dateB - dateA;
+
+  return a.data.title.localeCompare(b.data.title);
 };
 
-const sortedBooks = [...allBooks].sort(sortByDate);
+const sortedBooks = [...allBooks].sort(sortByRating);
 const currentlyReading = sortedBooks.filter((b) => b.data.status === 'reading');
 const favorites = sortedBooks.filter((b) => b.data.favorite);
 const finishedCount = sortedBooks.filter((b) => b.data.status === 'finished').length;

@@ -7,7 +7,7 @@ rating: 4
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/8769770-L.jpg"
+cover: ""
 coverColor: "#3e5641"
 tags: []
 year: 2008

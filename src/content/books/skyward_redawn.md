@@ -6,7 +6,7 @@ status: "finished"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/14372989-L.jpg"
+cover: ""
 coverColor: "#5c4742"
 tags: []
 publisher: "Delacorte Press"

@@ -2,7 +2,7 @@
 title: "America, the Owner's Manual: You Can Fight City Hall\u2014and Win"
 subtitle: ""
 author: "Bob Graham"
-status: "reading"
+status: "want-to-read"
 favorite: false
 growth: "seedling"
 dateStarted: 2025-03-11

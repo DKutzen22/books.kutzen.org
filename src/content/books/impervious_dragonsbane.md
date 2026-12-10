@@ -2,7 +2,7 @@
 title: "Dragonsbane (Impervious #1)"
 subtitle: ""
 author: "Brady Hunsaker"
-status: "reading"
+status: "want-to-read"
 favorite: false
 growth: "seedling"
 dateStarted: 2025-07-25

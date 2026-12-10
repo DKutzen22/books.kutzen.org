@@ -7,7 +7,7 @@ rating: 5
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/14559692-L.jpg"
+cover: ""
 coverColor: "#2c3e50"
 tags: []
 publisher: "G.P. Putnam\u2019s Sons Books for Young Readers"

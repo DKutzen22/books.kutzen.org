@@ -7,7 +7,7 @@ rating: 4
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/108909-L.jpg"
+cover: ""
 coverColor: "#4a4e69"
 tags: []
 publisher: "Disney-Hyperion"

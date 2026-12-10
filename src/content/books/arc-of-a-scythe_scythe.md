@@ -6,7 +6,7 @@ status: "want-to-read"
 favorite: false
 growth: "seedling"
 tldr: ""
-cover: "https://covers.openlibrary.org/b/id/8184999-L.jpg"
+cover: ""
 coverColor: "#4a4e69"
 tags: []
 publisher: "Simon & Schuster Books for Young Readers"
