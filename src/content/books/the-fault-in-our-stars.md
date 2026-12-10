@@ -12,6 +12,7 @@ tags: []
 publisher: "Dutton Books"
 year: 2012
 pages: 313
+isbn: "9781455869879"
 ---
 
 ## Initial Impressions

@@ -13,6 +13,7 @@ tags: []
 publisher: "Tor Books"
 year: 2013
 pages: 50
+isbn: "9781978604735"
 ---
 
 ## Initial Impressions

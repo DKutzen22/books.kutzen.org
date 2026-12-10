@@ -11,6 +11,7 @@ coverColor: "#2c3e50"
 tags: []
 year: 1611
 pages: 1590
+isbn: "9781985891906"
 ---
 
 ## Initial Impressions

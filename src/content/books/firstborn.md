@@ -13,6 +13,7 @@ tags: []
 publisher: "Tor Books"
 year: 2008
 pages: 43
+isbn: "9781938570179"
 ---
 
 ## Initial Impressions
