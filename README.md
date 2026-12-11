@@ -10,7 +10,7 @@
 
 ### How It Works
 
-- **Content-First Library (`src/content/books/`):** Each book is a `.md` or `.mdx` file validated by Zod in `src/content.config.ts`. Books are organized into *Currently Reading*, *Favorites*, and a *Full Shelf* auto-sorted by rating and date.
+- **Content-First Library (`src/content/books/`):** Each book is a `.md` or `.mdx` file validated by Zod in `src/content.config.ts`. Books are organized into *Currently Reading*, *Favorites*, and a *Full Shelf* auto-sorted by rating and date, with optional `series` / `seriesNumber` tracking and in-series navigation.
 - **Zero-Hotlink Cover & Metadata Pipeline (`scripts/`):**
   - `fetch-covers.mjs` scans every book's `isbn`, downloads covers at build time via a waterfall (**Google Books `zoom=0` → Open Library → Longitood → Google Books `zoom=1`**), and caches them locally in `public/covers/<isbn>.jpg`.
   - `fetch-metadata.mjs` fills in missing bibliographic fields (`title`, `subtitle`, `author`, `publisher`, `year`, `pages`) from `isbn` into `src/data/isbn-metadata.json`.
@@ -59,7 +59,9 @@ npm run preview
 | `npm run dev` | Start local dev server at `http://localhost:4321` |
 | `npm run fetch-covers` | Download missing ISBN covers into `public/covers/` |
 | `npm run fetch-metadata` | Cache missing ISBN metadata into `src/data/isbn-metadata.json` |
-| `npm run check` | Run `astro check` diagnostics and schema validation |
+| `npm run format-books` | Normalize YAML field order, missing keys, and inline comments across all books |
+| `npm run check-frontmatter` | Verify all book files match the canonical YAML order and comments |
+| `npm run check` | Run frontmatter checks, `astro check` diagnostics, and schema validation |
 | `npm run build` | Run `prebuild` fetchers and build static site to `dist/` |
 | `npm run preview` | Serve `dist/` locally to verify the production build |
 
@@ -67,9 +69,9 @@ npm run preview
 
 ## Adding a Book
 
-Create a `.md` or `.mdx` file in `src/content/books/` (use `templates/obsidian-book-template.md` for Obsidian). Series books follow the `series-slug_book-slug.md` naming convention.
+Create a `.md` or `.mdx` file in `src/content/books/` (use `templates/obsidian-book-template.md` for Obsidian). Series books follow the `series-slug_book-slug.md` naming convention and can set `series` and `seriesNumber` (supports decimals like `2.5`) to display series labels and previous/next series links.
 
-At minimum, set `publish: true` and provide **either** an `isbn` (and let `predev`/`prebuild` fetch title, author, publisher, year, pages, and cover) **or** both `title` and `author` (books with `publish: false` are kept as unpublished drafts):
+At minimum, set `publish: true` and provide **either** an `isbn` (and let `predev`/`prebuild` fetch title, author, publisher, year, pages, and cover) **or** both `title` and `author` (books with `publish: false` are kept as unpublished drafts). Run `npm run format-books` to populate any omitted canonical fields and inline comments automatically:
 
 ```yaml
 ---
@@ -99,7 +101,8 @@ Your reading notes, quotes, and reflections go here.
 ├── public/                        # Favicons, brand logos, cached covers/
 ├── scripts/
 │   ├── fetch-covers.mjs           # Waterfall ISBN cover downloader
-│   └── fetch-metadata.mjs         # Waterfall ISBN metadata cacher
+│   ├── fetch-metadata.mjs         # Waterfall ISBN metadata cacher
+│   └── format-frontmatter.mjs     # Canonical YAML field & comment formatter
 ├── src/
 │   ├── components/                # BookCard, FilterBar, GrowthBadge
 │   ├── content/books/             # Markdown/MDX book entries

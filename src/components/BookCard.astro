@@ -21,6 +21,8 @@ const {
   cover,
   coverColor = '#3f4e4f',
   isbn,
+  series,
+  seriesNumber,
   tags,
 } = book.data;
 
@@ -73,6 +75,11 @@ const hasHalf = rating ? rating - fullStars >= 0.5 : false;
         {growth && <GrowthBadge stage={growth} />}
       </div>
 
+      {series && (
+        <p class="card-series">
+          {series}{seriesNumber !== undefined ? ` · #${seriesNumber}` : ''}
+        </p>
+      )}
       <h3 class="card-title">{title}</h3>
       <p class="card-author">{author}</p>
 
@@ -266,6 +273,15 @@ const hasHalf = rating ? rating - fullStars >= 0.5 : false;
   .status-finished {
     background-color: var(--bg-muted);
     color: var(--text-secondary);
+  }
+
+  .card-series {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--accent-text);
   }
 
   .card-title {

@@ -9,13 +9,15 @@
   "scripts": {
     "fetch-covers": "node scripts/fetch-covers.mjs",
     "fetch-metadata": "node scripts/fetch-metadata.mjs",
+    "format-books": "node scripts/format-frontmatter.mjs",
+    "check-frontmatter": "node scripts/format-frontmatter.mjs --check",
     "predev": "npm run fetch-covers && npm run fetch-metadata",
     "prebuild": "npm run fetch-covers && npm run fetch-metadata",
     "dev": "astro dev",
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check",
+    "check": "npm run check-frontmatter && astro check",
     "astro": "astro"
   },
   "repository": {

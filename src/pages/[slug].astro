@@ -7,17 +7,51 @@ import { resolveBookMeta, STATUS_LABELS } from '../utils/bookMeta';
 
 export async function getStaticPaths() {
   const books = await getCollection('books', ({ data }) => data.publish);
-  return books.map((book) => ({
-    params: { slug: book.id },
-    props: { book },
-  }));
+  return books.map((book) => {
+    const seriesName = book.data.series?.trim();
+    const seriesPeers = seriesName
+      ? books
+          .filter((b) => b.data.series?.trim().toLowerCase() === seriesName.toLowerCase())
+          .sort((a, b) => {
+            const numA = a.data.seriesNumber ?? Number.MAX_SAFE_INTEGER;
+            const numB = b.data.seriesNumber ?? Number.MAX_SAFE_INTEGER;
+            if (numA !== numB) return numA - numB;
+            return resolveBookMeta(a).title.localeCompare(resolveBookMeta(b).title);
+          })
+      : [];
+
+    const idx = seriesPeers.findIndex((b) => b.id === book.id);
+    const prevBook = idx > 0 ? seriesPeers[idx - 1] : null;
+    const nextBook = idx >= 0 && idx < seriesPeers.length - 1 ? seriesPeers[idx + 1] : null;
+
+    return {
+      params: { slug: book.id },
+      props: {
+        book,
+        prevBook: prevBook
+          ? { id: prevBook.id, title: resolveBookMeta(prevBook).title, seriesNumber: prevBook.data.seriesNumber }
+          : null,
+        nextBook: nextBook
+          ? { id: nextBook.id, title: resolveBookMeta(nextBook).title, seriesNumber: nextBook.data.seriesNumber }
+          : null,
+      },
+    };
+  });
+}
+
+export interface SeriesNeighbor {
+  id: string;
+  title: string;
+  seriesNumber?: number;
 }
 
 export interface Props {
   book: CollectionEntry<'books'>;
+  prevBook: SeriesNeighbor | null;
+  nextBook: SeriesNeighbor | null;
 }
 
-const { book } = Astro.props;
+const { book, prevBook, nextBook } = Astro.props;
 const { Content } = await render(book);
 
 const {
@@ -32,6 +66,8 @@ const {
   coverColor = '#3f4e4f',
   tags,
   isbn,
+  series,
+  seriesNumber,
 } = book.data;
 
 const { title, subtitle, author, publisher, year, pages } = resolveBookMeta(book);
@@ -144,6 +180,12 @@ const pageDescription = cleanTldr || `Reading notes and review for ${title} by $
               <dd>{pages}</dd>
             </div>
           )}
+          {series && (
+            <div class="detail-item">
+              <dt>Series</dt>
+              <dd>{series}{seriesNumber !== undefined ? ` (#${seriesNumber})` : ''}</dd>
+            </div>
+          )}
           {isbn && (
             <div class="detail-item">
               <dt>ISBN</dt>
@@ -170,6 +212,31 @@ const pageDescription = cleanTldr || `Reading notes and review for ${title} by $
           <Content />
         </div>
       </>
+    )}
+    {(prevBook || nextBook) && (
+      <nav class="series-nav" aria-label="Series navigation">
+        <div class="series-nav-header">More in {series}</div>
+        <div class="series-nav-links">
+          {prevBook ? (
+            <a href={`/${prevBook.id}/`} class="series-nav-link series-prev">
+              <span class="series-nav-dir">
+                ← Previous{prevBook.seriesNumber !== undefined ? ` (#${prevBook.seriesNumber})` : ''}
+              </span>
+              <span class="series-nav-title">{prevBook.title}</span>
+            </a>
+          ) : (
+            <span />
+          )}
+          {nextBook && (
+            <a href={`/${nextBook.id}/`} class="series-nav-link series-next">
+              <span class="series-nav-dir">
+                Next{nextBook.seriesNumber !== undefined ? ` (#${nextBook.seriesNumber})` : ''} →
+              </span>
+              <span class="series-nav-title">{nextBook.title}</span>
+            </a>
+          )}
+        </div>
+      </nav>
     )}
   </article>
 </BaseLayout>
@@ -436,6 +503,77 @@ const pageDescription = cleanTldr || `Reading notes and review for ${title} by $
 
   .book-notes {
     margin-inline: auto;
+  }
+
+  .series-nav {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-subtle);
+    font-family: var(--font-sans);
+  }
+
+  .series-nav-header {
+    font-size: var(--text-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--text-muted);
+    margin-bottom: 0.85rem;
+  }
+
+  .series-nav-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .series-nav-link {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.85rem 1rem;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    transition: border-color var(--transition-tactile), box-shadow var(--transition-tactile);
+  }
+
+  .series-nav-link:hover {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-card);
+    text-decoration: none;
+  }
+
+  .series-next {
+    text-align: right;
+  }
+
+  .series-nav-dir {
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+
+  .series-nav-title {
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+
+  .series-nav-link:hover .series-nav-title {
+    color: var(--accent-text);
+  }
+
+  @media (max-width: 600px) {
+    .series-nav-links {
+      grid-template-columns: 1fr;
+    }
+
+    .series-next {
+      text-align: left;
+    }
   }
 
   @media (max-width: 720px) {

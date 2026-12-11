@@ -1,19 +1,24 @@
 ---
-title: "The Shadow of What Was Lost"
-author: "James Islington"
-status: "finished"
-growth: "budding"
-publish: true
-favorite: true
-rating: 4.8
-cover: "https://images.isbndb.com/covers/16223743482300.jpg"
-coverColor: "#375a7f"
-publisher: "Orbit"
-year: 2015
-pages: 693
-tldr: "A story about love and the inevitability of loss."
-tags: [epic-fantasy, hard-magic, free-will-vs-determinism, time-travel, political-intrigue, coming-of-age]
-isbn: "9780316274074"
+isbn: "9780316274074" # Required if title/author are omitted; auto-implies cover, title, author, publisher, year, pages
+title: "The Shadow of What Was Lost" # Optional when isbn is set
+subtitle: # Optional
+author: "James Islington" # Optional when isbn is set
+series: "The Licanius Trilogy" # Optional series name
+seriesNumber: 1 # Optional position in series (supports decimals like 2.5)
+publish: true # Set to true when ready to display on the site
+status: "finished" # reading | finished | want-to-read | abandoned
+rating: 4.8 # 1-5 (decimals like 4.5 supported)
+favorite: true # true | false
+growth: "budding" # seedling | budding | evergreen
+dateStarted: # YYYY-MM-DD
+dateFinished: # YYYY-MM-DD
+tldr: "A story about love and the inevitability of loss." # Short summary shown on the bookshelf card
+tags: [epic-fantasy, hard-magic, free-will-vs-determinism, time-travel, political-intrigue, coming-of-age] # e.g. ["sci-fi", "engineering"]
+cover: "https://images.isbndb.com/covers/16223743482300.jpg" # Optional: only needed to override the automatic ISBN cover
+coverColor: "#375a7f" # Hex color for cloth fallback cover
+publisher: "Orbit" # Optional when isbn is set
+year: 2015 # Optional when isbn is set
+pages: 693 # Optional when isbn is set
 ---
 
 ## Favorite Quotes

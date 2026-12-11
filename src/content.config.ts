@@ -16,6 +16,8 @@ const books = defineCollection({
       title: emptyToUndefined(z.string().optional()),
       subtitle: emptyToUndefined(z.string().optional()),
       author: emptyToUndefined(z.string().optional()),
+      series: emptyToUndefined(z.string().optional()),
+      seriesNumber: emptyToUndefined(z.number().optional()),
       status: z.enum(['reading', 'finished', 'want-to-read', 'abandoned']).default('finished'),
       rating: emptyToUndefined(z.number().min(1).max(5).optional()),
       favorite: z.boolean().default(false),
