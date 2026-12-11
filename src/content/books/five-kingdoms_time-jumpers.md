@@ -1,17 +1,5 @@
 ---
-title: "Time Jumpers (Five Kingdoms, #5)"
-subtitle: ""
-author: "Brandon Mull"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#6b4c3b"
-tags: []
-publisher: "Aladdin"
-year: 2018
-pages: 434
 isbn: "9781442497122"
 ---

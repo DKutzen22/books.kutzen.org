@@ -1,18 +1,6 @@
 ---
-title: "Rhythm of War (The Stormlight Archive, #4)"
-subtitle: ""
-author: "Brandon Sanderson"
 status: "finished"
 rating: 4
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2d4356"
-tags: []
-publisher: "Tor Books"
-year: 2020
-pages: 1232
 isbn: "9780765326386"
 ---

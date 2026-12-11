@@ -1,17 +1,5 @@
 ---
-title: "The Giver (Giver, #1)"
-subtitle: ""
-author: "Lois Lowry"
 status: "want-to-read"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#5c4742"
-tags: []
-publisher: "Ember"
-year: 1993
-pages: 208
 isbn: "9780385732550"
 ---

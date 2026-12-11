@@ -1,17 +1,5 @@
 ---
-title: "All the Weyrs of Pern (Pern, #11)"
-subtitle: ""
-author: "Anne McCaffrey"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2d4356"
-tags: []
-publisher: "Del Rey"
-year: 1991
-pages: 404
 isbn: "9780345419354"
 ---

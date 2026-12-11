@@ -1,18 +1,6 @@
 ---
-title: "Alcatraz Versus the Evil Librarians (Alcatraz, #1)"
-subtitle: ""
-author: "Brandon Sanderson"
 status: "finished"
 rating: 3
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#087c65"
-tags: []
-publisher: "Scholastic Press"
-year: 2007
-pages: 308
 isbn: "9780439925501"
 ---

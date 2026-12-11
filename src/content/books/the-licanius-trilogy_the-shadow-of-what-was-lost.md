@@ -1,18 +1,11 @@
 ---
-title: "The Shadow of What Was Lost (The Licanius Trilogy, #1)"
-subtitle: ""
+title: "The Shadow of What Was Lost"
 author: "James Islington"
 status: "finished"
-rating: 5
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
+publish: true
+favorite: true
+rating: 4.8
+cover: "https://images.isbndb.com/covers/16223743482300.jpg"
 coverColor: "#375a7f"
-tags: []
-publisher: "Aslaradis Publishing"
-year: 2014
-pages: 595
-isbn: "9780992580209"
+isbn: "9780316274074"
 ---

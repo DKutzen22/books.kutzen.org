@@ -1,18 +1,6 @@
 ---
-title: "Queen of Shadows (Throne of Glass, #4)"
-subtitle: ""
-author: "Sarah J. Maas"
 status: "finished"
 rating: 4
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#6b4c3b"
-tags: []
-publisher: "Bloomsbury"
-year: 2015
-pages: 576
 isbn: "9781619636057"
 ---

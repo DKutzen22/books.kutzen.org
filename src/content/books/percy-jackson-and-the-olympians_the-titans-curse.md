@@ -1,18 +1,6 @@
 ---
-title: "The Titan\u2019s Curse (Percy Jackson and the Olympians, #3)"
-subtitle: ""
-author: "Rick Riordan"
 status: "finished"
 rating: 5
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#5c4742"
-tags: []
-publisher: "Puffin Books"
-year: 2007
-pages: 352
 isbn: "9780606265010"
 ---

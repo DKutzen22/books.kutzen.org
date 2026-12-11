@@ -1,18 +1,6 @@
 ---
-title: "An Echo of Things to Come (The Licanius Trilogy, #2)"
-subtitle: ""
-author: "James Islington"
 status: "finished"
 rating: 5
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#5c4742"
-tags: []
-publisher: "Orbit"
-year: 2017
-pages: 752
 isbn: "9780316274111"
 ---

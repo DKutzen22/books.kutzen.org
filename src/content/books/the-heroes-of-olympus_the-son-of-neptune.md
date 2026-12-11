@@ -1,18 +1,6 @@
 ---
-title: "The Son of Neptune (The Heroes of Olympus, #2)"
-subtitle: ""
-author: "Rick Riordan"
 status: "finished"
 rating: 5
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2d4356"
-tags: []
-publisher: "Disney-Hyperion Books"
-year: 2011
-pages: 521
 isbn: "9781423140597"
 ---

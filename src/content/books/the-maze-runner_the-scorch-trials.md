@@ -1,18 +1,6 @@
 ---
-title: "The Scorch Trials (The Maze Runner, #2)"
-subtitle: ""
-author: "James Dashner"
 status: "finished"
 rating: 4
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#375a7f"
-tags: []
-publisher: "Delacorte Press"
-year: 2010
-pages: 362
 isbn: "9780385738750"
 ---

@@ -1,18 +1,6 @@
 ---
-title: "Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)"
-subtitle: ""
-author: "J.K. Rowling"
 status: "finished"
 rating: 4
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#5c4742"
-tags: []
-publisher: "Scholastic Inc."
-year: 1999
-pages: 547
 isbn: "9780439655484"
 ---

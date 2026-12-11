@@ -1,17 +1,5 @@
 ---
-title: "The Silmarillion"
-subtitle: ""
-author: "J.R.R. Tolkien"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#5c4742"
-tags: []
-publisher: "Houghton Mifflin Company"
-year: 1977
-pages: 386
 isbn: "9780618391110"
 ---

@@ -1,17 +1,5 @@
 ---
-title: "The Lost Colony (Artemis Fowl, #5)"
-subtitle: ""
-author: "Eoin Colfer"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#4a4e69"
-tags: []
-publisher: "Miramax Books/Hyperion Books for Children"
-year: 2006
-pages: 385
 isbn: "9781432875633"
 ---

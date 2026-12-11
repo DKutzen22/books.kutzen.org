@@ -1,18 +1,6 @@
 ---
-title: "The Lost Hero (The Heroes of Olympus, #1)"
-subtitle: ""
-author: "Rick Riordan"
 status: "finished"
 rating: 5
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#375a7f"
-tags: []
-publisher: "Disney-Hyperion Books"
-year: 2010
-pages: 557
 isbn: "9781423113393"
 ---

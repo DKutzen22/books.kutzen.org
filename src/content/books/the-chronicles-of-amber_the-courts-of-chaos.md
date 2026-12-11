@@ -1,18 +1,6 @@
 ---
-title: "The Courts of Chaos (The Chronicles of Amber, #5)"
-subtitle: ""
-author: "Roger Zelazny"
 status: "finished"
 rating: 3
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#375a7f"
-tags: []
-publisher: "Avon Books"
-year: 1978
-pages: 189
 isbn: "9789993911555"
 ---

@@ -1,17 +1,5 @@
 ---
-title: "Secret History (Mistborn, #3.5)"
-subtitle: ""
-author: "Brandon Sanderson"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#5c4742"
-tags: []
-publisher: "Dragonsteel, LLC"
-year: 2016
-pages: 155
 isbn: "9781938570124"
 ---

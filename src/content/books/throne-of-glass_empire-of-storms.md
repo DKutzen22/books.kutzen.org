@@ -1,17 +1,5 @@
 ---
-title: "Empire of Storms (Throne of Glass, #5)"
-subtitle: ""
-author: "Sarah J. Maas"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#087c65"
-tags: []
-publisher: "Bloomsbury Publishing"
-year: 2016
-pages: 733
 isbn: "9781639731022"
 ---

@@ -1,18 +1,6 @@
 ---
-title: "Of Mice and Men"
-subtitle: ""
-author: "John Steinbeck"
 status: "finished"
 rating: 3
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2d4356"
-tags: []
-publisher: "Penguin Books"
-year: 1937
-pages: 107
 isbn: "9780142000670"
 ---

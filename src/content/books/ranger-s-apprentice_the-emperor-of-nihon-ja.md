@@ -1,17 +1,5 @@
 ---
-title: "The Emperor of Nihon-Ja (Ranger's Apprentice, #10)"
-subtitle: ""
-author: "John Flanagan"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#375a7f"
-tags: []
-publisher: "Random House Australia"
-year: 2011
-pages: 489
 isbn: "9781741664485"
 ---

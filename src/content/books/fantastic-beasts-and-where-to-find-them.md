@@ -1,18 +1,6 @@
 ---
-title: "Fantastic Beasts and Where to Find Them"
-subtitle: ""
-author: "Newt Scamander"
 status: "finished"
 rating: 1
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2d4356"
-tags: []
-publisher: "Obscurous Books, Arthur A. Levine Books"
-year: 2001
-pages: 128
 isbn: "9780439321600"
 ---

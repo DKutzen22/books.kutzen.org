@@ -1,17 +1,5 @@
 ---
-title: "Ready Player One (Ready Player One, #1)"
-subtitle: ""
-author: "Ernest Cline"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#5c4742"
-tags: []
-publisher: "Crown Publishers"
-year: 2011
-pages: 480
 isbn: "9780307887436"
 ---

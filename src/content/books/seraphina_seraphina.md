@@ -1,17 +1,5 @@
 ---
-title: "Seraphina (Seraphina, #1)"
-subtitle: ""
-author: "Rachel Hartman"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2c3e50"
-tags: []
-publisher: "Random House Books for Young Readers"
-year: 2012
-pages: 499
 isbn: "9780375866227"
 ---

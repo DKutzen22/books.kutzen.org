@@ -1,18 +1,6 @@
 ---
-title: "Brisingr (The Inheritance Cycle, #3)"
-subtitle: ""
-author: "Christopher Paolini"
 status: "finished"
 rating: 5
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2d4356"
-tags: []
-publisher: "Alfred A. Knopf"
-year: 2008
-pages: 763
 isbn: "9780375826726"
 ---

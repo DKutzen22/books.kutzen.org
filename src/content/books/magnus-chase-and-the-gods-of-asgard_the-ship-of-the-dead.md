@@ -1,17 +1,5 @@
 ---
-title: "The Ship of the Dead (Magnus Chase and the Gods of Asgard, #3)"
-subtitle: ""
-author: "Rick Riordan"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#3e5641"
-tags: []
-publisher: "Disney-Hyperion Books"
-year: 2017
-pages: 410
 isbn: "9781423160939"
 ---

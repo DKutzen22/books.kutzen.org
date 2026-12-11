@@ -1,18 +1,6 @@
 ---
-title: "Sixth of the Dusk (The Cosmere)"
-subtitle: ""
-author: "Brandon Sanderson"
 status: "finished"
 rating: 5
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2c3e50"
-tags: []
-publisher: "Dragonsteel Entertainment"
-year: 2014
-pages: 66
 isbn: "9781938570070"
 ---

@@ -1,17 +1,5 @@
 ---
-title: "Seeds of Rebellion (Beyonders, #2)"
-subtitle: ""
-author: "Brandon Mull"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#375a7f"
-tags: []
-publisher: "Aladdin"
-year: 2012
-pages: 483
 isbn: "9781416997948"
 ---

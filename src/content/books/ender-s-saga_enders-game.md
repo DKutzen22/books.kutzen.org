@@ -1,17 +1,5 @@
 ---
-title: "Ender\u2019s Game (Ender's Saga, #1)"
-subtitle: ""
-author: "Orson Scott Card"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#375a7f"
-tags: []
-publisher: "Tor"
-year: 1985
-pages: 324
 isbn: "9780812550702"
 ---

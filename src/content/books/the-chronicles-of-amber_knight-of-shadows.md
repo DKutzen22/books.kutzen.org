@@ -1,18 +1,6 @@
 ---
-title: "Knight of Shadows (The Chronicles of Amber, #9)"
-subtitle: ""
-author: "Roger Zelazny"
 status: "finished"
 rating: 4
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#4a4e69"
-tags: []
-publisher: "AvoNova"
-year: 1989
-pages: 251
 isbn: "9780380755011"
 ---

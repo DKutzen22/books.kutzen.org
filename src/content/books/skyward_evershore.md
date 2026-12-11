@@ -1,17 +1,5 @@
 ---
-title: "Evershore (Skyward, #2.3)"
-subtitle: ""
-author: "Brandon Sanderson"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2c3e50"
-tags: []
-publisher: "Delacorte Press"
-year: 2021
-pages: 234
 isbn: "9780593566633"
 ---

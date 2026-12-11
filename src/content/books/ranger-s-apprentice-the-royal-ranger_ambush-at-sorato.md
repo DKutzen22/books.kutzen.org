@@ -1,17 +1,5 @@
 ---
-title: "Ambush at Sorato (Ranger's Apprentice: The Royal Ranger, #7)"
-subtitle: ""
-author: "John Flanagan"
 status: "want-to-read"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2c3e50"
-tags: []
-publisher: "PENGUIN EBOOK"
-year: 2024
-pages: 244
 isbn: "9781760148409"
 ---

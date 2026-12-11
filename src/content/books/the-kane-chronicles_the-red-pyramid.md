@@ -1,18 +1,6 @@
 ---
-title: "The Red Pyramid (The Kane Chronicles, #1)"
-subtitle: ""
-author: "Rick Riordan"
 status: "finished"
 rating: 4
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2c3e50"
-tags: []
-publisher: "Disney Hyperion"
-year: 2010
-pages: 528
 isbn: "9781423113386"
 ---

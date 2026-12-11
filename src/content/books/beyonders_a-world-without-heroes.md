@@ -1,17 +1,5 @@
 ---
-title: "A World Without Heroes (Beyonders, #1)"
-subtitle: ""
-author: "Brandon Mull"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#5c4742"
-tags: []
-publisher: "Aladdin"
-year: 2011
-pages: 457
 isbn: "9781416997986"
 ---

@@ -1,18 +1,6 @@
 ---
-title: "Harry Potter and the Deathly Hallows (Harry Potter, #7)"
-subtitle: ""
-author: "J.K. Rowling"
 status: "finished"
 rating: 5
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#3e5641"
-tags: []
-publisher: "Arthur A. Levine Books"
-year: 2007
-pages: 759
 isbn: "9788000022482"
 ---

@@ -1,17 +1,5 @@
 ---
-title: "Children of Virtue and Vengeance (Legacy of Or\u00efsha, #2)"
-subtitle: ""
-author: "Tomi Adeyemi"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#5c4742"
-tags: []
-publisher: "Henry Holt and Co. (BYR)"
-year: 2019
-pages: 404
 isbn: "9781250170996"
 ---

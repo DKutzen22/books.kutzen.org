@@ -1,17 +1,5 @@
 ---
-title: "The Caldera (Brotherband Chronicles, #7)"
-subtitle: ""
-author: "John Flanagan"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#087c65"
-tags: []
-publisher: "Listening Library"
-year: 2017
-pages: 12
 isbn: "9780525494058"
 ---

@@ -1,17 +1,5 @@
 ---
-title: "Shadow Scale (Seraphina, #2)"
-subtitle: ""
-author: "Rachel Hartman"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#087c65"
-tags: []
-publisher: "Random House Children's Books"
-year: 2015
-pages: 608
 isbn: "9780375866579"
 ---

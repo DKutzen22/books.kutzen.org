@@ -1,17 +1,5 @@
 ---
-title: "The Stern Chase (Brotherband Chronicles, #9)"
-subtitle: ""
-author: "John Flanagan"
 status: "want-to-read"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#6b4c3b"
-tags: []
-publisher: "Random House Australia"
-year: 2022
-pages: 264
 isbn: "9781761043079"
 ---

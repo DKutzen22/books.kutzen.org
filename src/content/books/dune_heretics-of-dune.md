@@ -1,18 +1,6 @@
 ---
-title: "Heretics of Dune (Dune, #5)"
-subtitle: ""
-author: "Frank Herbert"
 status: "finished"
 rating: 4
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#375a7f"
-tags: []
-publisher: "Ace"
-year: 1984
-pages: 669
 isbn: "9780593098264"
 ---

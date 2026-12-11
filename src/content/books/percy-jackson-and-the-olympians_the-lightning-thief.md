@@ -1,18 +1,6 @@
 ---
-title: "The Lightning Thief (Percy Jackson and the Olympians, #1)"
-subtitle: ""
-author: "Rick Riordan"
 status: "finished"
 rating: 5
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#3e5641"
-tags: []
-publisher: "Disney Hyperion"
-year: 2005
-pages: 416
 isbn: "9781368098168"
 ---

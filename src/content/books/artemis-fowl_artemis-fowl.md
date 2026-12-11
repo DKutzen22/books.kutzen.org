@@ -1,17 +1,5 @@
 ---
-title: "Artemis Fowl (Artemis Fowl, #1)"
-subtitle: ""
-author: "Eoin Colfer"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#375a7f"
-tags: []
-publisher: "Miramax"
-year: 2001
-pages: 396
 isbn: "9781368036979"
 ---

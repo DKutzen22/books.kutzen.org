@@ -1,17 +1,5 @@
 ---
-title: "Calamity (Reckoners, #3)"
-subtitle: ""
-author: "Brandon Sanderson"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2d4356"
-tags: []
-publisher: "Delacorte Press"
-year: 2016
-pages: 424
 isbn: "9780385743600"
 ---

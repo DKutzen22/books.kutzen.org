@@ -1,17 +1,6 @@
 ---
-title: "Roger Zelazny's The Dawn of Amber (Dawn of Amber Trilogy, #1)"
-subtitle: ""
-author: "John Gregory Betancourt"
 status: "finished"
 rating: 4
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#4a4e69"
-tags: []
-year: 2002
-pages: 238
 isbn: "9781876963439"
 ---

@@ -1,16 +1,5 @@
 ---
-title: "Master of the Phantom Isle (Dragonwatch, #3)"
-subtitle: ""
-author: "Brandon Mull"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2c3e50"
-tags: []
-publisher: "Shadow Mountain"
-year: 2019
 isbn: "9781629726168"
 ---

@@ -1,18 +1,6 @@
 ---
-title: "Empire of Silence (The Sun Eater, #1)"
-subtitle: ""
-author: "Christopher Ruocchio"
 status: "finished"
 rating: 4
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#3e5641"
-tags: []
-publisher: "DAW"
-year: 2018
-pages: 753
 isbn: "9780756413026"
 ---

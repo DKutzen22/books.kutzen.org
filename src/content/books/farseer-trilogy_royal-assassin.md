@@ -1,17 +1,5 @@
 ---
-title: "Royal Assassin (Farseer Trilogy, #2)"
-subtitle: ""
-author: "Robin Hobb"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#4a4e69"
-tags: []
-publisher: "Spectra"
-year: 1996
-pages: 675
 isbn: "9780593722831"
 ---

@@ -1,17 +1,5 @@
 ---
-title: "The Time Traveler's Wife"
-subtitle: ""
-author: "Audrey Niffenegger"
 status: "want-to-read"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#6b4c3b"
-tags: []
-publisher: "Zola Books"
-year: 2003
-pages: 537
 isbn: "9781939126016"
 ---

@@ -1,18 +1,6 @@
 ---
-title: "The Atlantis World (The Origin Mystery, #3)"
-subtitle: ""
-author: "A.G. Riddle"
 status: "finished"
 rating: 5
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#087c65"
-tags: []
-publisher: "Riddle Inc."
-year: 2014
-pages: 304
 isbn: "9781322446653"
 ---

@@ -1,17 +1,5 @@
 ---
-title: "Dune (Dune, #1)"
-subtitle: ""
-author: "Frank Herbert"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#6b4c3b"
-tags: []
-publisher: "Ace"
-year: 1965
-pages: 658
 isbn: "9780593099322"
 ---

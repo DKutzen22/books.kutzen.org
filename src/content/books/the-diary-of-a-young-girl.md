@@ -1,17 +1,5 @@
 ---
-title: "The Diary of a Young Girl"
-subtitle: ""
-author: "Anne Frank"
 status: "want-to-read"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#6b4c3b"
-tags: []
-publisher: "Bantam"
-year: 1947
-pages: 340
 isbn: "9789352782772"
 ---

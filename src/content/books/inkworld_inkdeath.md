@@ -1,17 +1,5 @@
 ---
-title: "Inkdeath (Inkworld, #3)"
-subtitle: ""
-author: "Cornelia Funke"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#5c4742"
-tags: []
-publisher: "Chicken House"
-year: 2007
-pages: 699
 isbn: "9781905294718"
 ---

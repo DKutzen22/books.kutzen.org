@@ -1,17 +1,5 @@
 ---
-title: "The Time Paradox (Artemis Fowl, #6)"
-subtitle: ""
-author: "Eoin Colfer"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#3e5641"
-tags: []
-publisher: "Hyperion Books for Children/Disney Book Group"
-year: 2008
-pages: 391
 isbn: "9780140926842"
 ---

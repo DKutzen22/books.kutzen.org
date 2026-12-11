@@ -1,18 +1,6 @@
 ---
-title: "The House of Hades (The Heroes of Olympus, #4)"
-subtitle: ""
-author: "Rick Riordan"
 status: "finished"
 rating: 5
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2c3e50"
-tags: []
-publisher: "Disney-Hyperion Books"
-year: 2013
-pages: 597
 isbn: "9781423146728"
 ---

@@ -1,17 +1,5 @@
 ---
-title: "Children of the Mind (Ender's Saga, #4)"
-subtitle: ""
-author: "Orson Scott Card"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#3e5641"
-tags: []
-publisher: "Tor Books"
-year: 1996
-pages: 370
 isbn: "9780765304742"
 ---

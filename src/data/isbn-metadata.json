@@ -1,16 +1,278 @@
 {
-  "9781629726168": {
-    "title": "Master of the Phantom Isle",
-    "author": "Brandon Mull",
-    "publisher": "Shadow Mountain",
-    "year": 2019
+  "9781664429765": {
+    "title": "A Wizard of Earthsea",
+    "author": "Ursula K. Le Guin",
+    "publisher": "Recorded Books, Inc. and Blackstone Publishing",
+    "year": 1992,
+    "pages": 1
   },
-  "9780993767661": {
-    "title": "Clash",
-    "author": "Sever Bronny",
-    "publisher": "Sever Bronny Ltd.",
+  "9780141439600": {
+    "title": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "publisher": "Penguin Books",
+    "year": 2003,
+    "pages": 489
+  },
+  "9780439925501": {
+    "title": "Alcatraz Versus the Evil Librarians",
+    "author": "Brandon Sanderson",
+    "publisher": "Scholastic Press",
+    "year": 2007
+  },
+  "9780439925532": {
+    "title": "Alcatraz versus the Scrivener's Bones",
+    "author": "Brandon Sanderson",
+    "publisher": "Scholastic Press",
+    "year": 2008,
+    "pages": 322
+  },
+  "9780765379009": {
+    "title": "The Shattered Lens",
+    "author": "Brandon Sanderson",
+    "publisher": "Starscape",
     "year": 2016,
-    "pages": 701
+    "pages": 336
+  },
+  "9780439925556": {
+    "title": "Alcatraz versus the Knights of Crystallia",
+    "author": "Brandon Sanderson",
+    "publisher": "Scholastic Press",
+    "year": 2009
+  },
+  "9780670022410": {
+    "title": "A Discovery of Witches",
+    "author": "Deborah Harkness",
+    "publisher": "Viking",
+    "year": 2011,
+    "pages": 579
+  },
+  "9781483324067": {
+    "_notFoundAt": "2026-12-11T06:51:40.455Z"
+  },
+  "9780465040742": {
+    "title": "American Covenant",
+    "subtitle": "How the Constitution Unified Our Nation--And Could Again",
+    "author": "Yuval Levin",
+    "publisher": "Basic Books",
+    "year": 2024
+  },
+  "9780448494517": {
+    "title": "A Reaper at the Gates",
+    "author": "Sabaa Tahir",
+    "publisher": "Razorbill",
+    "year": 2020,
+    "pages": 480
+  },
+  "9780448494548": {
+    "title": "A Sky Beyond the Storm",
+    "author": "Sabaa Tahir",
+    "publisher": "Razorbill",
+    "year": 2021,
+    "pages": 544
+  },
+  "110199889X": {
+    "title": "A Torch Against the Night (An Ember In The Ashes Book 2)",
+    "author": "Sabaa Tahir",
+    "publisher": "Razorbill",
+    "year": 2016,
+    "pages": 409
+  },
+  "9781595148049": {
+    "_notFoundAt": "2026-12-11T06:51:43.882Z"
+  },
+  "9780312330873": {
+    "title": "And Then There Were None",
+    "author": "Agatha Christie",
+    "publisher": "St. Martin's Griffin",
+    "year": 2004,
+    "pages": 277
+  },
+  "9780451526342": {
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "publisher": "Signet Classics",
+    "year": 1996,
+    "pages": 140
+  },
+  "9781406379242": {
+    "title": "Scythe",
+    "author": "Neal Shusterman",
+    "publisher": "Walker Books Ltd",
+    "year": 2018
+  },
+  "9781990624056": {
+    "_notFoundAt": "2026-12-11T06:51:46.125Z"
+  },
+  "9780765391162": {
+    "title": "Arcanum Unbounded: The Cosmere Collection",
+    "subtitle": "the Cosmere collection",
+    "author": "Brandon Sanderson",
+    "publisher": "Tor",
+    "year": 2016,
+    "pages": 672
+  },
+  "9781368036979": {
+    "title": "Artemis Fowl Movie Tie-In Edition (Artemis Fowl, Book 1)",
+    "author": "Eoin Colfer",
+    "publisher": "Disney-Hyperion",
+    "year": 2020,
+    "pages": 320
+  },
+  "9781417689590": {
+    "title": "Encuentro En El Artico",
+    "author": "Eoin Colfer",
+    "publisher": "Turtleback Books",
+    "year": 2005,
+    "pages": 320
+  },
+  "9781423128199": {
+    "title": "Artemis Fowl",
+    "subtitle": "The Atlantis Complex",
+    "author": "Eoin Colfer",
+    "publisher": "Disney - Hyperion Books",
+    "year": 2010
+  },
+  "9780141321318": {
+    "title": "The Eternity Code",
+    "author": "Eoin Colfer",
+    "publisher": "Puffin",
+    "year": 2006,
+    "pages": 329
+  },
+  "9781423161615": {
+    "title": "Artemis Fowl",
+    "subtitle": "The Last Guardian",
+    "author": "Eoin Colfer",
+    "publisher": "Disney - Hyperion Books",
+    "year": 2012
+  },
+  "9781432875633": {
+    "title": "The Lost Colony",
+    "author": "Eoin Colfer",
+    "publisher": "Thorndike Striving Reader",
+    "year": 2020,
+    "pages": 487
+  },
+  "9780140926842": {
+    "title": "Time Paradox",
+    "author": "Eoin Colfer",
+    "publisher": "Penguin Books, Limited",
+    "year": 2009
+  },
+  "9781423103998": {
+    "title": "Artemis Fowl",
+    "subtitle": "The Opal Deception",
+    "author": "Eoin Colfer",
+    "publisher": "Miramax Books",
+    "year": 2007,
+    "pages": 416
+  },
+  "9780063021426": {
+    "title": "Babel : Or the Necessity of Violence",
+    "subtitle": "An Arcane History of The Oxford Translators' Revolution",
+    "author": "R. F. Kuang, Michel Pagel",
+    "publisher": "Harper Voyager",
+    "year": 2022,
+    "pages": 560
+  },
+  "9781416997986": {
+    "title": "World Without Heroes",
+    "author": "Brandon Mull",
+    "publisher": "Simon & Schuster, Limited",
+    "year": 2011,
+    "pages": 464
+  },
+  "9781442482388": {
+    "title": "Brandon Mull's Beyonders Trilogy",
+    "subtitle": "A World Without Heroes; Seeds of Rebellion; Chasing the Prophecy",
+    "author": "Brandon Mull",
+    "publisher": "Simon & Schuster, Limited",
+    "year": 2013
+  },
+  "9781416997962": {
+    "title": "Chasing the Prophecy\r\n            \r\n                Beyonders",
+    "author": "Brandon Mull",
+    "publisher": "Aladdin Paperbacks",
+    "year": 2013
+  },
+  "9781416997948": {
+    "title": "Seeds of rebellion",
+    "author": "Brandon Mull",
+    "publisher": "Aladdin",
+    "year": 2012,
+    "pages": 483
+  },
+  "9781984819192": {
+    "title": "Brief answers to the big questions",
+    "author": "Stephen Hawking",
+    "publisher": "Bantam Books",
+    "year": 2018,
+    "pages": 230
+  },
+  "9781524741457": {
+    "_notFoundAt": "2026-12-11T06:51:55.348Z"
+  },
+  "9780440870814": {
+    "title": "Scorpion Mountain",
+    "author": "John Flanagan",
+    "publisher": "Corgi Yearling",
+    "year": 2014,
+    "pages": 461
+  },
+  "9780399163555": {
+    "title": "Slaves of Socorro",
+    "author": "John Flanagan",
+    "publisher": "Penguin Group (USA)",
+    "year": 2014,
+    "pages": 462
+  },
+  "9780525494058": {
+    "title": "The caldera",
+    "author": "John Flanagan",
+    "year": 2017,
+    "pages": 12
+  },
+  "9780451485823": {
+    "_notFoundAt": "2026-12-11T06:51:57.724Z"
+  },
+  "9780399256219": {
+    "title": "The Hunters",
+    "subtitle": "Brotherband Chronicles #3",
+    "author": "John Flanagan",
+    "publisher": "Philomel",
+    "year": 2012
+  },
+  "9780399256202": {
+    "title": "The Invaders",
+    "author": "John Flanagan",
+    "publisher": "Philomel",
+    "year": 2012
+  },
+  "9780399256196": {
+    "title": "The Outcasts",
+    "subtitle": "Brotherband Chronicles #1",
+    "author": "John Flanagan",
+    "publisher": "Philomel Books",
+    "year": 2011,
+    "pages": 434
+  },
+  "9781761043079": {
+    "_notFoundAt": "2026-12-11T06:51:59.820Z"
+  },
+  "9781647983789": {
+    "title": "Lion, the Witch, and the Wardrobe",
+    "author": "C. S. Lewis",
+    "publisher": "Wyatt North",
+    "year": 2020
+  },
+  "9781938570391": {
+    "title": "The Sunlit Man",
+    "author": "Brandon Sanderson",
+    "publisher": "Dragonsteel Entertainment, LLC",
+    "year": 2023
+  },
+  "9781876963439": {
+    "_notFoundAt": "2026-12-11T06:52:01.297Z"
   },
   "9781938570179": {
     "title": "Defiant",
@@ -18,12 +280,1068 @@
     "publisher": "Dragonsteel Entertainment",
     "year": 2023
   },
-  "9781664429765": {
-    "title": "A Wizard of Earthsea",
+  "9798529939277": {
+    "title": "Don Quixote Annotated",
+    "author": "Miguel de Cervantes Saavedra",
+    "publisher": "Independently Published",
+    "year": 2021
+  },
+  "9780393970128": {
+    "title": "Dracula",
+    "subtitle": "An Authoritative Text, Contexts, Reviews and Reactions, Dramatic and Film Variations, Criticism",
+    "author": "Bram Stoker",
+    "publisher": "W.W. Norton & Co.",
+    "year": 1997,
+    "pages": 492
+  },
+  "9780345484260": {
+    "title": "Dragonflight",
+    "author": "Anne McCaffrey",
+    "publisher": "Ballantine Books",
+    "year": 1978,
+    "pages": 303
+  },
+  "9781561005123": {
+    "title": "Dragonquest (Bookcassette(r) Edition)",
+    "author": "Anne McCaffrey",
+    "publisher": "Bookcassette",
+    "year": 1993
+  },
+  "9781629727882": {
+    "title": "Champion of the Titan Games",
+    "author": "Brandon Mull",
+    "publisher": "Shadow Mountain",
+    "year": 2020,
+    "pages": 535
+  },
+  "9781629722566": {
+    "title": "Dragonwatch",
+    "subtitle": "A Fablehaven Adventure",
+    "author": "Brandon Mull",
+    "publisher": "Shadow Mountain",
+    "year": 2017,
+    "pages": 376
+  },
+  "9781629728490": {
+    "title": "Legend of the Dragon Slayer",
+    "subtitle": "The Origin Story of Dragonwatch",
+    "author": "Brandon Mull",
+    "publisher": "Shadow Mountain",
+    "year": 2021,
+    "pages": 64
+  },
+  "9781629726168": {
+    "title": "Master of the Phantom Isle",
+    "author": "Brandon Mull",
+    "publisher": "Shadow Mountain",
+    "year": 2019
+  },
+  "9781629729305": {
+    "title": "Return of the Dragon Slayers, Volume 5",
+    "author": "Brandon Mull",
+    "publisher": "Shadow Mountain",
+    "year": 2021,
+    "pages": 608
+  },
+  "9781629724867": {
+    "title": "Wrath of the Dragon King",
+    "author": "Brandon Mull",
+    "publisher": "Shadow Mountain",
+    "year": 2018
+  },
+  "9780593098271": {
+    "title": "Chapterhouse: Dune",
+    "author": "Frank Herbert",
+    "publisher": "Ace",
+    "year": 2019,
+    "pages": 624
+  },
+  "9780593098240": {
+    "title": "Children of Dune",
+    "author": "Frank Herbert",
+    "publisher": "Ace",
+    "year": 2019,
+    "pages": 624
+  },
+  "9780593098233": {
+    "title": "Dune Messiah",
+    "author": "Frank Herbert",
+    "publisher": "Ace",
+    "year": 2019,
+    "pages": 352
+  },
+  "9780593099322": {
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "publisher": "Nha Nam - Hoi Nha Van",
+    "year": 2009,
+    "pages": 658
+  },
+  "9780593098257": {
+    "title": "God Emperor of Dune",
+    "author": "Frank Herbert",
+    "publisher": "Penguin Publishing Group",
+    "year": 2019,
+    "pages": 608
+  },
+  "9780593098264": {
+    "title": "Heretics of Dune",
+    "author": "Frank Herbert",
+    "publisher": "Ace",
+    "year": 2019,
+    "pages": 688
+  },
+  "9780765350374": {
+    "title": "Elantris",
+    "author": "Brandon Sanderson",
+    "publisher": "Tor Fantasy",
+    "year": 2006,
+    "pages": 638
+  },
+  "9781645419112": {
+    "title": "The Hope of Elantris",
+    "author": "Brandon Sanderson",
+    "publisher": "GraphicAudio",
+    "year": 2020
+  },
+  "9780765304742": {
+    "title": "Children of the Mind (Ender, Book 4) (Ender Quartet)",
+    "author": "Orson Scott Card",
+    "publisher": "Tor Books",
+    "year": 2002,
+    "pages": 352
+  },
+  "9780765304964": {
+    "title": "Ender in Exile",
+    "author": "Orson Scott Card",
+    "publisher": "Tor",
+    "year": 2008,
+    "pages": 377
+  },
+  "9780689845369": {
+    "title": "The Tombs of Atuan",
     "author": "Ursula K. Le Guin",
-    "publisher": "Recorded Books, Inc. and Blackstone Publishing",
-    "year": 1992,
-    "pages": 1
+    "publisher": "Aladdin Paperbacks",
+    "year": 2001,
+    "pages": 180
+  },
+  "9780812550702": {
+    "title": "Ender's Game",
+    "author": "Orson Scott Card",
+    "publisher": "Recorded Books, Inc.",
+    "year": 2004,
+    "pages": 324
+  },
+  "9780812550757": {
+    "title": "Speaker for the Dead",
+    "author": "Orson Scott Card",
+    "publisher": "FollettBound Platinum",
+    "year": 1991,
+    "pages": 382
+  },
+  "9780312861872": {
+    "title": "Xenocide",
+    "author": "Orson Scott Card",
+    "publisher": "Tor",
+    "year": 1996,
+    "pages": 394
+  },
+  "9781590385814": {
+    "title": "Fablehaven",
+    "author": "Brandon Mull",
+    "publisher": "Shadow Mountain",
+    "year": 2006,
+    "pages": 368
+  },
+  "9781590388983": {
+    "title": "Grip of the Shadow Plague",
+    "author": "Brandon Mull",
+    "publisher": "Shadow Mountain",
+    "year": 2008,
+    "pages": 464
+  },
+  "9781606412381": {
+    "title": "Keys to the Demon Prison",
+    "author": "Brandon Mull",
+    "publisher": "Shadow Mountain",
+    "year": 2010,
+    "pages": 592
+  },
+  "9781590387429": {
+    "title": "Rise of the Evening Star",
+    "author": "Brandon Mull",
+    "publisher": "Shadow Mountain",
+    "year": 2007,
+    "pages": 456
+  },
+  "9781606410424": {
+    "title": "Secrets of the Dragon Sanctuary",
+    "author": "Brandon Mull",
+    "publisher": "Shadow Mountain",
+    "year": 2009,
+    "pages": 535
+  },
+  "9785699108190": {
+    "title": "451 po Farengeĭtu",
+    "author": "Ray Bradbury",
+    "publisher": "ĖKSMO",
+    "year": 2005,
+    "pages": 253
+  },
+  "9780439321600": {
+    "title": "Fantastic Beasts and Where to Find Them",
+    "author": "J. K. Rowling",
+    "publisher": "Scholastic Press",
+    "year": 2002,
+    "pages": 42
+  },
+  "9780553573398": {
+    "title": "Assassin's Apprentice",
+    "author": "Robin Hobb",
+    "publisher": "Bantam Books",
+    "year": 1995,
+    "pages": 435
+  },
+  "9780553106404": {
+    "title": "Assassin's quest",
+    "author": "Robin Hobb",
+    "publisher": "Bantam Books",
+    "year": 1997,
+    "pages": 692
+  },
+  "9780593722831": {
+    "title": "Royal Assassin",
+    "author": "Robin Hobb",
+    "publisher": "Random House Worlds",
+    "year": 2023,
+    "pages": 704
+  },
+  "9780190673062": {
+    "title": "Fifth Sun",
+    "subtitle": "A New History of the Aztecs",
+    "author": "Camilla Townsend",
+    "publisher": "Oxford University Press",
+    "year": 2019,
+    "pages": 336
+  },
+  "9781442497085": {
+    "title": "Crystal Keepers",
+    "subtitle": "Five Kingdoms: Book 3",
+    "author": "Brandon Mull",
+    "publisher": "Aladdin",
+    "year": 2015,
+    "pages": 496
+  },
+  "9781442497115": {
+    "title": "Tejedores de Sombras",
+    "author": "Brandon Mull",
+    "publisher": "Roca Editorial",
+    "year": 2017,
+    "pages": 400
+  },
+  "9781442497023": {
+    "title": "Sky Raiders",
+    "author": "Brandon Mull",
+    "publisher": "Simon & Schuster/Paula Wiseman Books",
+    "year": 2014
+  },
+  "9781442497054": {
+    "title": "Rogue Knight",
+    "author": "Brandon Mull",
+    "publisher": "Simon & Schuster/Paula Wiseman Books",
+    "year": 2014,
+    "pages": 480
+  },
+  "9781442497122": {
+    "title": "Time jumpers",
+    "author": "Brandon Mull",
+    "publisher": "Simon & Schuster Children's Publishing",
+    "year": 2018,
+    "pages": 434
+  },
+  "9780553803716": {
+    "title": "Foundation",
+    "author": "Isaac Asimov",
+    "publisher": "Bantam Books",
+    "year": 2004,
+    "pages": 244
+  },
+  "9781250762849": {
+    "title": "To Sleep in a Sea of Stars",
+    "author": "Christopher Paolini",
+    "publisher": "Tor",
+    "year": 2020,
+    "pages": 880
+  },
+  "9781775172918": {
+    "_notFoundAt": "2026-12-11T06:52:27.097Z"
+  },
+  "9781775172970": {
+    "_notFoundAt": "2026-12-11T06:52:27.254Z"
+  },
+  "9781775172925": {
+    "_notFoundAt": "2026-12-11T06:52:28.735Z"
+  },
+  "9780553588941": {
+    "title": "The Lies of Locke Lamora",
+    "author": "Scott Lynch",
+    "publisher": "Bantam Dell",
+    "year": 2007,
+    "pages": 722
+  },
+  "9780385732550": {
+    "title": "The Giver",
+    "author": "Lois Lowry",
+    "publisher": "Delacorte Books for Young Readers",
+    "year": 2006,
+    "pages": 179
+  },
+  "9781775172956": {
+    "_notFoundAt": "2026-12-11T06:52:29.914Z"
+  },
+  "9780446365383": {
+    "title": "Gone with the Wind",
+    "author": "Margaret Mitchell",
+    "publisher": "Grand Central Publishing",
+    "year": 1993,
+    "pages": 1024
+  },
+  "9789667047344": {
+    "title": "Гаррі Поттер і таємна кімната",
+    "author": "J. K. Rowling",
+    "publisher": "A-BA-BA-GA-LA-MA-GA",
+    "year": 2014,
+    "pages": 352
+  },
+  "9780192833594": {
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "publisher": "Oxford University Press",
+    "year": 1998,
+    "pages": 530
+  },
+  "9788000022482": {
+    "title": "Harry Potter a relikvie smrti",
+    "author": "J. K. Rowling",
+    "publisher": "Albatros",
+    "year": 2008,
+    "pages": 632
+  },
+  "9780439139595": {
+    "title": "Harry Potter and the Goblet of Fire",
+    "author": "J. K. Rowling",
+    "publisher": "Arthur A. Levine Books",
+    "year": 2000,
+    "pages": 734
+  },
+  "9783551313157": {
+    "title": "Harry Potter und der Orden des Phönix",
+    "author": "J. K. Rowling",
+    "publisher": "Carlsen",
+    "year": 2013,
+    "pages": 1026
+  },
+  "9780786277452": {
+    "title": "Harry Potter and the Half-Blood Prince",
+    "author": "J. K. Rowling",
+    "publisher": "Thorndike Press",
+    "year": 2005,
+    "pages": 831
+  },
+  "9788884516107": {
+    "title": "Harry Potter e la Pietra Filosofale",
+    "author": "J. K. Rowling",
+    "publisher": "Salani",
+    "year": 2006,
+    "pages": 296
+  },
+  "9780439655484": {
+    "title": "Harry Potter and the Prisoner of Azkaban (Book 3)",
+    "author": "J. K. Rowling",
+    "publisher": "Scholastic",
+    "year": 2004,
+    "pages": 560
+  },
+  "9781982141257": {
+    "title": "The Strength of the Few",
+    "author": "James Islington",
+    "publisher": "Saga Press",
+    "year": 2025,
+    "pages": 736
+  },
+  "9781639932566": {
+    "title": "Heart Book",
+    "author": "Tba",
+    "publisher": "Deseret Book Company",
+    "year": 2023
+  },
+  "9781982141196": {
+    "title": "The Will of the Many",
+    "author": "James Islington",
+    "publisher": "Saga Press",
+    "year": 2023,
+    "pages": 640
+  },
+  "9781938570322": {
+    "title": "Tress of the Emerald Sea",
+    "author": "Brandon Sanderson",
+    "publisher": "Dragonsteel Entertainment, LLC",
+    "year": 2023,
+    "pages": 443
+  },
+  "9781938570377": {
+    "title": "Yumi and the Nightmare Painter",
+    "author": "Brandon Sanderson",
+    "publisher": "Dragonsteel Entertainment, LLC",
+    "year": 2023
+  },
+  "9781734065206": {
+    "title": "How to write compelling stories from family history",
+    "author": "Annette Gendler",
+    "year": 2019,
+    "pages": 158
+  },
+  "9780553283686": {
+    "title": "Hypérion",
+    "author": "Dan Simmons",
+    "publisher": "Bantam Books",
+    "year": 1990,
+    "pages": 481
+  },
+  "9781455802562": {
+    "title": "The Fall of Hyperion",
+    "author": "Dan Simmons",
+    "publisher": "Brilliance Audio",
+    "year": 2011
+  },
+  "9798987518267": {
+    "title": "Dragonsbane (Impervious Book 1)",
+    "author": "Brady Hunsaker",
+    "publisher": "Lightfire Publishing",
+    "year": 2024
+  },
+  "9781629728766": {
+    "title": "In the Hands of the Lord",
+    "subtitle": "The Life of Dallin H. Oaks",
+    "author": "Turley, Richard E., Jr.",
+    "publisher": "Deseret Book Company",
+    "year": 2021
+  },
+  "9781684752737": {
+    "title": "Palm Your Hand : Poet's Portable Worksh",
+    "subtitle": "In the Palm of Your Hand",
+    "author": "KOWIT",
+    "publisher": "Rowman & Littlefield Publishers, Incorporated",
+    "year": 2025
+  },
+  "9781905294718": {
+    "title": "Inkdeath",
+    "author": "Cornelia Funke",
+    "publisher": "Chicken House Ltd",
+    "year": 2008,
+    "pages": 728
+  },
+  "9781915947598": {
+    "title": "Inkheart 4",
+    "subtitle": "the Colour of Revenge",
+    "author": "Cornelia Funke",
+    "publisher": "Chicken House, The",
+    "year": 2024
+  },
+  "9780439554008": {
+    "title": "Inkspell",
+    "author": "Cornelia Funke",
+    "publisher": "Scholastic",
+    "year": 2007
+  },
+  "9781629737997": {
+    "_notFoundAt": "2026-12-11T06:52:43.655Z"
+  },
+  "9781938570506": {
+    "title": "Isles of the Emberdark",
+    "author": "Brandon Sanderson",
+    "publisher": "Dragonsteel, LLC",
+    "year": 2025,
+    "pages": 465
+  },
+  "9780142437209": {
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "publisher": "Penguin Books",
+    "year": 2003,
+    "pages": 532
+  },
+  "9781250170972": {
+    "title": "Children of Blood and Bone",
+    "author": "Tomi Adeyemi",
+    "publisher": "Henry Holt Company",
+    "year": 2018,
+    "pages": 544
+  },
+  "9781250170996": {
+    "title": "Children of Virtue and Vengeance",
+    "author": "Tomi Adeyemi, SOPHIE LAMOTTE D'ARGY",
+    "publisher": "Henry Holt and Company",
+    "year": 2019,
+    "pages": 404
+  },
+  "9798500433633": {
+    "title": "Little Women Illustrated",
+    "author": "Louisa May Alcott",
+    "publisher": "Independently Published",
+    "year": 2021
+  },
+  "9780140283334": {
+    "title": "Lord of the flies",
+    "author": "William Golding",
+    "publisher": "Viking Penguin",
+    "year": 1999,
+    "pages": 192
+  },
+  "9780998809106": {
+    "title": "Macbeth Moment by Moment",
+    "author": "William Shakespeare",
+    "publisher": "Shakespeare Moment by Moment",
+    "year": 2016,
+    "pages": 214
+  },
+  "9781423160922": {
+    "title": "Magnus Chase and the Gods of Asgard",
+    "subtitle": "The hammer of Thor",
+    "author": "Rick Riordan",
+    "publisher": "Disney - Hyperion",
+    "year": 2016
+  },
+  "9781423160939": {
+    "title": "The Ship of the Dead",
+    "author": "Rick Riordan",
+    "publisher": "Disney Hyperion",
+    "year": 2017
+  },
+  "9781423160915": {
+    "title": "Magnus Chase i Bogowie Asgardu Tom 1. Miecz Lata",
+    "publisher": "Galeria Książki",
+    "year": 2015,
+    "pages": 520
+  },
+  "9780765348784": {
+    "title": "Gardens of the moon",
+    "subtitle": "book one of the Malazan book of the fallen",
+    "author": "Steven Erikson",
+    "publisher": "Tor",
+    "year": 2005,
+    "pages": 666
+  },
+  "9780756402693": {
+    "title": "The Dragonbone Chair",
+    "author": "Tad Williams",
+    "publisher": "DAW Books",
+    "year": 2016,
+    "pages": 651
+  },
+  "9780765311788": {
+    "title": "Mistborn",
+    "subtitle": "The Final Empire",
+    "author": "Brandon Sanderson",
+    "publisher": "Tor",
+    "year": 2006,
+    "pages": 541
+  },
+  "9781938570124": {
+    "title": "Mistborn",
+    "subtitle": "Secret History",
+    "author": "Brandon Sanderson",
+    "publisher": "Dragonsteel, LLC",
+    "year": 2016
+  },
+  "9780765330420": {
+    "title": "The Alloy of Law",
+    "subtitle": "a Mistborn novel",
+    "author": "Brandon Sanderson",
+    "publisher": "Tor Books",
+    "year": 2011,
+    "pages": 332
+  },
+  "9780765378552": {
+    "title": "Shadows of Self",
+    "subtitle": "a Mistborn novel",
+    "author": "Brandon Sanderson",
+    "publisher": "Tor",
+    "year": 2015,
+    "pages": 383
+  },
+  "9781466862678": {
+    "title": "The Bands of Mourning: A Mistborn Novel",
+    "author": "Brandon Sanderson",
+    "publisher": "Tor Books",
+    "year": 2016,
+    "pages": 448
+  },
+  "9780765316899": {
+    "title": "The hero of ages",
+    "author": "Brandon Sanderson",
+    "publisher": "Tor",
+    "year": 2008,
+    "pages": 572
+  },
+  "9780765316882": {
+    "title": "The Well of Ascension",
+    "author": "Brandon Sanderson",
+    "publisher": "Tor",
+    "year": 2007,
+    "pages": 592
+  },
+  "9780765391193": {
+    "title": "The Lost Metal",
+    "author": "Brandon Sanderson",
+    "publisher": "Tor",
+    "year": 2022
+  },
+  "9780374500016": {
+    "title": "Night",
+    "author": "Elie Wiesel",
+    "publisher": "Hill and Wang, a division of Farrar, Straus and Giroux",
+    "year": 2006,
+    "pages": 120
+  },
+  "9780142000670": {
+    "title": "Of Mice and Men",
+    "author": "John Steinbeck",
+    "publisher": "Penguin Books",
+    "year": 2002,
+    "pages": 112
+  },
+  "9781423101499": {
+    "title": "The Battle of the Labyrinth",
+    "author": "Rick Riordan",
+    "publisher": "Disney Hyperion",
+    "year": 2009,
+    "pages": 400
+  },
+  "9781423101475": {
+    "title": "The Last Olympian",
+    "author": "Rick Riordan",
+    "publisher": "Disney-Hyperion",
+    "year": 2010,
+    "pages": 381
+  },
+  "9781368098168": {
+    "title": "The Lightning Thief",
+    "author": "Rick Riordan",
+    "publisher": "Disney Hyperion",
+    "year": 2023,
+    "pages": 416
+  },
+  "9780120000319": {
+    "_notFoundAt": "2026-12-11T06:52:59.085Z"
+  },
+  "9780606265010": {
+    "title": "La maldición del titán",
+    "author": "Rick Riordan",
+    "publisher": "Turtleback Books",
+    "year": 2011,
+    "pages": 280
+  },
+  "9781938570094": {
+    "title": "Perfect State",
+    "author": "Brandon Sanderson",
+    "publisher": "Dragonsteel Entertainment",
+    "year": 2025,
+    "pages": 87
+  },
+  "9780345419354": {
+    "title": "All The Weyrs Of Pern",
+    "author": "Anne McCaffrey, Mel Foster",
+    "publisher": "Del Rey",
+    "year": 1997
+  },
+  "9780345480309": {
+    "title": "Dragon Harper",
+    "author": "Anne McCaffrey, Todd McCaffrey",
+    "publisher": "Del Rey/Ballantine Books",
+    "year": 2007,
+    "pages": 298
+  },
+  "9780893662134": {
+    "title": "Dragonsdawn",
+    "author": "Anne McCaffrey",
+    "publisher": "Ultramarine Pub Co",
+    "year": 1988
+  },
+  "9780517287774": {
+    "title": "Dragonseye",
+    "author": "Anne McCaffrey, Dick Hill",
+    "publisher": "Random House Value Publishing",
+    "year": 1998
+  },
+  "9780345419576": {
+    "title": "Moreta: Dragonlady of Pern",
+    "subtitle": "(#4)",
+    "author": "Anne McCaffrey",
+    "publisher": "Del Rey",
+    "year": 1997
+  },
+  "9780345419583": {
+    "title": "Nerilka's Story",
+    "subtitle": "(#5) (Dragonriders of Pern (Paperback))",
+    "author": "Anne McCaffrey",
+    "publisher": "Del Rey",
+    "year": 1997
+  },
+  "9780552142748": {
+    "title": "The MasterHarper of Pern",
+    "author": "Anne McCaffrey",
+    "publisher": "Corgi",
+    "year": 1998,
+    "pages": 462
+  },
+  "9780345419385": {
+    "title": "The Dolphins of Pern",
+    "author": "Anne McCaffrey",
+    "publisher": "Del Rey",
+    "year": 1997,
+    "pages": 352
+  },
+  "9780345419392": {
+    "title": "The Renegades of Pern",
+    "subtitle": "(#7) (Dragonriders of Pern (Paperback))",
+    "author": "Anne McCaffrey",
+    "publisher": "Del Rey",
+    "year": 1997
+  },
+  "9780345434692": {
+    "title": "The Skies of Pern",
+    "author": "Anne McCaffrey",
+    "publisher": "Del Rey",
+    "year": 2002,
+    "pages": 480
+  },
+  "9781441341709": {
+    "_notFoundAt": "2026-12-11T06:53:06.533Z"
+  },
+  "9780593135204": {
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "publisher": "Ballantine Books",
+    "year": 2021,
+    "pages": 496
+  },
+  "9781448195695": {
+    "title": "The Battle of Hackham Heath",
+    "author": "John Flanagan",
+    "publisher": "Random House Children's Books",
+    "year": 2016
+  },
+  "9781760148409": {
+    "title": "The Royal Ranger: Ambush at Sorato",
+    "author": "John Flanagan",
+    "publisher": "Penguin Group Australia",
+    "year": 2024
+  },
+  "9781760148393": {
+    "_notFoundAt": "2026-12-11T06:53:08.764Z"
+  },
+  "9780143785934": {
+    "_notFoundAt": "2026-12-11T06:53:08.889Z"
+  },
+  "9781760890476": {
+    "title": "Escape from Falaise",
+    "author": "John Flanagan",
+    "year": 2021
+  },
+  "9781760890469": {
+    "title": "The Royal Ranger: The Missing Prince",
+    "author": "John Flanagan",
+    "publisher": "Penguin Books",
+    "year": 2020
+  },
+  "9781524741389": {
+    "title": "The Red Fox Clan",
+    "author": "John Flanagan",
+    "publisher": "Philomel Books",
+    "year": 2018,
+    "pages": 372
+  },
+  "9781101638613": {
+    "_notFoundAt": "2026-12-11T06:53:11.300Z"
+  },
+  "9781741662092": {
+    "title": "Ranger's Apprentice",
+    "subtitle": "Erak's Ransom",
+    "author": "John Flanagan",
+    "publisher": "Random House Australia",
+    "year": 2006
+  },
+  "9781741663020": {
+    "title": "Halt's peril",
+    "author": "John Flanagan",
+    "publisher": "Random House Australia",
+    "year": 2009,
+    "pages": 440
+  },
+  "9780399244575": {
+    "title": "The Battle for Skandia",
+    "subtitle": "Ranger's Apprentice #4",
+    "author": "John Flanagan",
+    "publisher": "Philomel Books",
+    "year": 2008
+  },
+  "9780399244551": {
+    "title": "The Burning Bridge",
+    "author": "John Flanagan",
+    "publisher": "Philomel Books",
+    "year": 2006
+  },
+  "9781741664485": {
+    "title": "The emperor of Nihon-Ja",
+    "author": "John Flanagan",
+    "publisher": "Random House Australia",
+    "year": 2010,
+    "pages": 489
+  },
+  "9780399244568": {
+    "title": "The Icebound Land",
+    "author": "John Flanagan",
+    "publisher": "Philomel Books",
+    "year": 2007,
+    "pages": 266
+  },
+  "9781741663013": {
+    "title": "Ranger's Apprentice #8",
+    "subtitle": "The Kings of Clonmel",
+    "author": "John Flanagan",
+    "publisher": "Random House (Australia)",
+    "year": 2008,
+    "pages": 320
+  },
+  "9780399256189": {
+    "title": "The Lost Stories",
+    "author": "John Flanagan",
+    "publisher": "Philomel",
+    "year": 2011
+  },
+  "9780142406632": {
+    "title": "Ranger's Apprentice",
+    "subtitle": "Book 1: The Ruins of Gorlan",
+    "author": "John Flanagan",
+    "publisher": "Puffin",
+    "year": 2006,
+    "pages": 249
+  },
+  "9781741661347": {
+    "title": "Ranger's Apprentice",
+    "subtitle": "The Siege of Macindaw (Ranger's Apprentice, Book 6)",
+    "author": "John Flanagan",
+    "publisher": "Random House",
+    "year": 2006
+  },
+  "9781741661286": {
+    "title": "Sorcerer in the North",
+    "author": "John Flanagan"
+  },
+  "9780399163616": {
+    "title": "Tournament at Gorlan",
+    "author": "John Flanagan",
+    "publisher": "Penguin Publishing Group",
+    "year": 2015,
+    "pages": 384
+  },
+  "9780307887436": {
+    "title": "Ready Player One",
+    "subtitle": "a novel",
+    "author": "Ernest Cline",
+    "publisher": "Crown Publishers",
+    "year": 2011,
+    "pages": 374
+  },
+  "9781524761332": {
+    "title": "Ready Player Two",
+    "subtitle": "A Novel",
+    "author": "Ernest Cline",
+    "publisher": "Ballantine Books",
+    "year": 2020,
+    "pages": 384
+  },
+  "9780385743600": {
+    "title": "Calamity",
+    "author": "Brandon Sanderson",
+    "publisher": "Delacorte Press",
+    "year": 2016,
+    "pages": 421
+  },
+  "9780425285954": {
+    "title": "Dark Age",
+    "author": "Pierce Brown",
+    "publisher": "Random House Worlds",
+    "year": 2019
+  },
+  "9780345539823": {
+    "title": "Golden Son",
+    "author": "Pierce Brown",
+    "publisher": "Random House Publishing Group",
+    "year": 2015
+  },
+  "9781473646575": {
+    "title": "Iron Gold",
+    "author": "Pierce Brown",
+    "publisher": "Hodder & Stoughton",
+    "year": 2018,
+    "pages": 624
+  },
+  "9781473646803": {
+    "title": "Light Bringer",
+    "author": "Pierce Brown",
+    "publisher": "Hodder & Stoughton",
+    "year": 2023,
+    "pages": 682
+  },
+  "9780345539861": {
+    "title": "Morning Star",
+    "author": "Pierce Brown",
+    "publisher": "Del Rey",
+    "year": 2016,
+    "pages": 544
+  },
+  "9788525058225": {
+    "title": "Fúria Vermelha",
+    "author": "Pierce Brown",
+    "publisher": "Alt",
+    "year": 2014,
+    "pages": 468
+  },
+  "9780765377104": {
+    "title": "La Mort immortelle",
+    "author": "刘慈欣",
+    "publisher": "Actes Sud",
+    "year": 2018
+  },
+  "9781784971588": {
+    "title": "Dark Forest",
+    "author": "刘慈欣",
+    "publisher": "Head of Zeus",
+    "year": 2015
+  },
+  "9780743477116": {
+    "title": "Romeo and Juliet",
+    "author": "William Shakespeare",
+    "publisher": "Simon & Schuster",
+    "year": 1595
+  },
+  "9781629726496": {
+    "_notFoundAt": "2026-12-11T06:53:25.881Z"
+  },
+  "9781629726489": {
+    "title": "Saints, V2 [English]",
+    "subtitle": "No Unhallowed Hand",
+    "author": "The Church of Jesus Christ of Latter-day Saints",
+    "publisher": "Deseret Book Company",
+    "year": 2019
+  },
+  "9781629737102": {
+    "_notFoundAt": "2026-12-11T06:53:27.147Z"
+  },
+  "9780061949050": {
+    "title": "The Screwtape Letters",
+    "author": "C. S. Lewis",
+    "publisher": "HarperCollins",
+    "year": 2009
+  },
+  "9781938570339": {
+    "title": "Frugal Wizard's Handbook for Surviving Medieval England",
+    "author": "Brandon Sanderson",
+    "publisher": "Dragonsteel Entertainment, LLC",
+    "year": 2023
+  },
+  "9781445507828": {
+    "title": "Self Control, Its Kingship and Majesty",
+    "author": "William George Jordan",
+    "publisher": "Read Books",
+    "year": 2010,
+    "pages": 192
+  },
+  "9780375866227": {
+    "title": "Seraphina",
+    "author": "Rachel Hartman",
+    "publisher": "Ember",
+    "year": 2014,
+    "pages": 528
+  },
+  "9780375866579": {
+    "title": "Shadow Scale",
+    "author": "Rachel Hartman",
+    "publisher": "Random House Children's Books",
+    "year": 2015
+  },
+  "9781978604735": {
+    "title": "Shadows for Silence in the Forests of Hell",
+    "subtitle": "A Cosmere Novella",
+    "author": "Brandon Sanderson, Kate Reading",
+    "publisher": "Audible Studios on Brilliance Audio",
+    "year": 2019
+  },
+  "9781781578346": {
+    "title": "Shooting Film",
+    "subtitle": "Everything You Need to Know about Analogue Photography",
+    "author": "Ben Hawkins, Liza Kanaeva-Hunsicker",
+    "publisher": "Octopus Publishing Group",
+    "year": 2022,
+    "pages": 192
+  },
+  "9781627792127": {
+    "title": "Six of Crows",
+    "author": "Leigh Bardugo",
+    "publisher": "Henry Holt and Company",
+    "year": 2015,
+    "pages": 465
+  },
+  "9781399602136": {
+    "title": "Skyward Flight : The Collection",
+    "subtitle": "Sunreach, Redawn, Evershore",
+    "author": "Brandon Sanderson, Janci Patterson",
+    "publisher": "Orion Publishing Group, Limited",
+    "year": 2022
+  },
+  "9780399555855": {
+    "title": "Cytonic",
+    "author": "Brandon Sanderson",
+    "publisher": "Delacorte Press",
+    "year": 2021,
+    "pages": 432
+  },
+  "9780593309711": {
+    "title": "Defiant",
+    "author": "Brandon Sanderson",
+    "publisher": "Delacorte Press",
+    "year": 2023,
+    "pages": 480
+  },
+  "9780593566633": {
+    "title": "Evershore",
+    "author": "Brandon Sanderson, Janci Patterson",
+    "publisher": "Delacorte Press",
+    "year": 2021,
+    "pages": 234
+  },
+  "9781473217850": {
+    "title": "Skyward",
+    "author": "Brandon Sanderson",
+    "publisher": "Gollancz",
+    "year": 2018,
+    "pages": 528
+  },
+  "9780593566626": {
+    "_notFoundAt": "2026-12-11T06:53:34.619Z"
+  },
+  "9781473217904": {
+    "title": "Starsight",
+    "author": "Brandon Sanderson",
+    "pages": 461
+  },
+  "9780593566619": {
+    "title": "Sunreach",
+    "author": "Brandon Sanderson, Janci Patterson",
+    "publisher": "Delacorte Press",
+    "year": 2021
   },
   "9781504650274": {
     "title": "Arcane",
@@ -32,6 +1350,20 @@
     "publisher": "Skyboat Media and Blackstone Audio",
     "year": 2015,
     "pages": 1
+  },
+  "9780061122415": {
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "publisher": "HarperCollins",
+    "year": 2006,
+    "pages": 208
+  },
+  "9780993767661": {
+    "title": "Clash",
+    "author": "Sever Bronny",
+    "publisher": "Sever Bronny Ltd.",
+    "year": 2016,
+    "pages": 701
   },
   "9781094112985": {
     "title": "Legend",
@@ -55,6 +1387,220 @@
     "year": 2018,
     "pages": 1
   },
+  "9788172345242": {
+    "title": "Art of War",
+    "author": "孙武 (Sun Tzu)",
+    "publisher": "Prakash Book Depot",
+    "year": 2014
+  },
+  "9780356514185": {
+    "title": "Untitled John Gwynne 1",
+    "author": "John Gwynne",
+    "publisher": "Little, Brown Book Group Limited",
+    "year": 2021,
+    "pages": 528
+  },
+  "9780967686561": {
+    "title": "The Book of Mormon",
+    "subtitle": "Another Testament of Jesus Christ (Official Edition)",
+    "author": "Joseph Smith, Jr.",
+    "publisher": "Church of Jesus Christ of",
+    "year": 1981,
+    "pages": 779
+  },
+  "9788310126450": {
+    "title": "Złodziejka książek",
+    "author": "Markus Zusak, Alexandra Ernst",
+    "publisher": "Nasza Księgarnia",
+    "year": 2014,
+    "pages": 494
+  },
+  "9780385751070": {
+    "title": "The boy in the striped pajamas",
+    "subtitle": "a fable",
+    "author": "John Boyne",
+    "publisher": "David Fickling Books",
+    "year": 2006,
+    "pages": 215
+  },
+  "9780316489768": {
+    "title": "The rage of Dragons",
+    "publisher": "Orbit",
+    "year": 2017
+  },
+  "9780887330582": {
+    "title": "Blood of Amber",
+    "author": "Roger Zelazny",
+    "publisher": "Brand: Arbor House",
+    "year": 1986
+  },
+  "9780316769174": {
+    "title": "The Catcher in the Rye",
+    "author": "J. D. Salinger",
+    "publisher": "Back Bay Books",
+    "year": 2010
+  },
+  "9780380755011": {
+    "title": "Knight of shadows",
+    "author": "Roger Zelazny",
+    "publisher": "Avon Books",
+    "year": 1990,
+    "pages": 251
+  },
+  "9780380014309": {
+    "title": "Nine princes in Amber",
+    "author": "Roger Zelazny",
+    "publisher": "Avon",
+    "year": 1972,
+    "pages": 175
+  },
+  "9781588071354": {
+    "title": "Prince of Chaos (Amber, 10)",
+    "author": "Roger Zelazny",
+    "publisher": "Americana Publishing",
+    "year": 2003
+  },
+  "9780380896370": {
+    "title": "Sign of chaos",
+    "author": "Roger Zelazny",
+    "publisher": "Avon",
+    "year": 1988,
+    "pages": 217
+  },
+  "9780380008315": {
+    "title": "Sign of the unicorn",
+    "author": "Roger Zelazny",
+    "publisher": "Avon",
+    "year": 1976,
+    "pages": 192
+  },
+  "9789993911555": {
+    "title": "Dvori Kaosa",
+    "author": "Roger Zelazny",
+    "publisher": "Izvori",
+    "year": 1998,
+    "pages": 206
+  },
+  "9780722194409": {
+    "title": "The Guns of Avalon",
+    "author": "Roger Zelazny",
+    "publisher": "Sphere",
+    "year": 1982,
+    "pages": 203
+  },
+  "9780571111695": {
+    "title": "The Hand of Oberon",
+    "author": "Roger Zelazny",
+    "publisher": "Faber",
+    "year": 1978,
+    "pages": 181
+  },
+  "9781531821869": {
+    "title": "Trumps of Doom",
+    "author": "Roger Zelazny",
+    "publisher": "Audible Studios on Brilliance Audio",
+    "year": 2016
+  },
+  "9780066238500": {
+    "title": "The Chronicles of Narnia",
+    "author": "C. S. Lewis",
+    "publisher": "HarperCollins",
+    "year": 2005,
+    "pages": 768
+  },
+  "9780553214826": {
+    "title": "The Declaration of Independence and the Constitution of the United States",
+    "subtitle": "with index",
+    "author": "United States",
+    "publisher": "Bantam Books",
+    "year": 1998,
+    "pages": 101
+  },
+  "9781938570070": {
+    "title": "Sixth of the Dusk",
+    "author": "Brandon Sanderson"
+  },
+  "9780609608449": {
+    "title": "The devil in the white city",
+    "subtitle": "murder, magic, and madness at the fair that changed America",
+    "author": "Erik Larson",
+    "publisher": "Crown Publishers",
+    "year": 2003,
+    "pages": 447
+  },
+  "9789352782772": {
+    "title": "The Diary of A Young Girl",
+    "author": "Anne Frank",
+    "publisher": "Diamond Books",
+    "year": 2021,
+    "pages": 242
+  },
+  "9780345341679": {
+    "title": "The White Dragon",
+    "author": "Anne McCaffrey",
+    "publisher": "Ballantine Books Inc.",
+    "year": 2003,
+    "pages": 464
+  },
+  "9781616960926": {
+    "title": "The Emperor's Soul",
+    "author": "Brandon Sanderson",
+    "publisher": "Tachyon",
+    "year": 2012,
+    "pages": 175
+  },
+  "9781455869879": {
+    "title": "The Fault in Our Stars",
+    "author": "John Green, Laia Font Mateu",
+    "publisher": "Brilliance Audio",
+    "year": 2012
+  },
+  "9780553392432": {
+    "title": "Fool's Assassin",
+    "subtitle": "Book I of the Fitz and the Fool Trilogy",
+    "author": "Robin Hobb",
+    "publisher": "Random House Publishing Group",
+    "year": 2014
+  },
+  "9780743273565": {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "publisher": "Independently Published",
+    "year": 2021,
+    "pages": 208
+  },
+  "9781484721834": {
+    "title": "The Blood Olympus",
+    "author": "Rick Riordan",
+    "publisher": "Disney-Hyperion",
+    "year": 2014
+  },
+  "9781423146728": {
+    "title": "The House of Hades",
+    "author": "Rick Riordan",
+    "publisher": "Disney - Hyperion Books",
+    "year": 2013
+  },
+  "9781423113393": {
+    "title": "The Lost Hero",
+    "author": "Rick Riordan",
+    "publisher": "Disney-Hyperion Books",
+    "year": 2010,
+    "pages": 576
+  },
+  "9781423140597": {
+    "title": "The Son of Neptune",
+    "author": "Rick Riordan",
+    "publisher": "Disney - Hyperion Books",
+    "year": 2011,
+    "pages": 544
+  },
+  "9781423140603": {
+    "title": "The Mark of Athena",
+    "author": "Rick Riordan",
+    "publisher": "Disney - Hyperion Books",
+    "year": 2012
+  },
   "9781985891906": {
     "title": "New Testament, King James Version : The Holy Bible",
     "subtitle": "King James Version",
@@ -63,11 +1609,533 @@
     "year": 2018,
     "pages": 518
   },
-  "9780380014309": {
-    "title": "Nine princes in Amber",
-    "author": "Roger Zelazny",
-    "publisher": "Avon",
-    "year": 1972,
-    "pages": 175
+  "9781519480026": {
+    "title": "Hunger Games",
+    "author": "Suzanne Collins",
+    "publisher": "CreateSpace Independent Publishing Platform",
+    "year": 2015,
+    "pages": 368
+  },
+  "9780375826726": {
+    "title": "Brisingr",
+    "author": "Christopher Paolini",
+    "publisher": "Alfred A. Knopf",
+    "year": 2008,
+    "pages": 784
+  },
+  "9781984894885": {
+    "title": "The Fork, the Witch, and the Worm",
+    "subtitle": "Tales from Alagaësia",
+    "author": "Christopher Paolini, Angela Paolini"
+  },
+  "9780375840401": {
+    "title": "Eldest",
+    "author": "Christopher Paolini",
+    "publisher": "Alfred A. Knopf",
+    "year": 2007,
+    "pages": 679
+  },
+  "9780375826696": {
+    "title": "Eragon",
+    "author": "Christopher Paolini",
+    "publisher": "Alfred A. Knopf",
+    "year": 2003,
+    "pages": 509
+  },
+  "9781774882993": {
+    "_notFoundAt": "2026-12-11T06:54:01.945Z"
+  },
+  "9780375856112": {
+    "title": "Inheritance",
+    "author": "Christopher Paolini",
+    "publisher": "Alfred A. Knopf",
+    "year": 2011
+  },
+  "9780765387561": {
+    "title": "The Invisible Life of Addie LaRue",
+    "author": "V. E. Schwab",
+    "publisher": "Tor Books",
+    "year": 2020,
+    "pages": 448
+  },
+  "9781423113386": {
+    "title": "The Red Pyramid",
+    "author": "Rick Riordan",
+    "publisher": "Disney - Hyperion Books",
+    "year": 2010,
+    "pages": 516
+  },
+  "9781423140573": {
+    "title": "The Serpent's Shadow",
+    "author": "Rick Riordan",
+    "publisher": "Disney - Hyperion Books",
+    "year": 2012
+  },
+  "9781423140566": {
+    "title": "The Throne of Fire",
+    "author": "Rick Riordan",
+    "publisher": "Disney Press",
+    "year": 2011,
+    "pages": 452
+  },
+  "9780756404079": {
+    "title": "The Name of the Wind",
+    "author": "Patrick Rothfuss, Marc Simonetti",
+    "publisher": "Penguin Group DAW",
+    "year": 2007,
+    "pages": 662
+  },
+  "9780756410438": {
+    "title": "The Slow Regard of Silent Things",
+    "author": "Patrick Rothfuss",
+    "publisher": "DAW",
+    "year": 2014,
+    "pages": 176
+  },
+  "9780756404734": {
+    "title": "The Wise Man’s Fear",
+    "author": "Patrick Rothfuss",
+    "publisher": "Daw Books",
+    "year": 2011,
+    "pages": 994
+  },
+  "9780316274111": {
+    "title": "An echo of things to come",
+    "author": "James Islington",
+    "publisher": "Orbit",
+    "year": 2017
+  },
+  "9780356507835": {
+    "_notFoundAt": "2026-12-11T06:54:07.704Z"
+  },
+  "9780992580209": {
+    "title": "The Shadow Of What Was Lost",
+    "author": "James Islington",
+    "publisher": "Aslaradis Publishing",
+    "year": 2014,
+    "pages": 602
+  },
+  "9780152023980": {
+    "title": "The Little Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "publisher": "Reynal & Hitchcock",
+    "year": 1943
+  },
+  "9781599869216": {
+    "title": "The Majesty of Calmness",
+    "author": "Jordan, William George",
+    "publisher": "FQ Classics",
+    "year": 2007,
+    "pages": 48
+  },
+  "9780393321784": {
+    "title": "The making of a poem",
+    "subtitle": "a Norton anthology of poetic forms",
+    "author": "Catherine M. Maclean",
+    "publisher": "Norton",
+    "year": 2001,
+    "pages": 366
+  },
+  "9780734417749": {
+    "title": "Beyond the Edge of the Map",
+    "author": "A. L. Tait",
+    "publisher": "Hachette Australia",
+    "year": 2017,
+    "pages": 227
+  },
+  "9780734415806": {
+    "title": "Prisoner of the Black Hawk",
+    "author": "A. L. Tait",
+    "publisher": "Hachette Australia",
+    "year": 2015
+  },
+  "9780734415813": {
+    "title": "Breath of the Dragon",
+    "subtitle": "The Mapmaker Chronicles Book 3 - the Bestselling Series for Fans of Emily Rodda and Rick Riordan",
+    "author": "A. L. Tait",
+    "publisher": "Hachette Australia",
+    "year": 2015,
+    "pages": 256
+  },
+  "9780804139021": {
+    "title": "The Martian",
+    "author": "Andy Weir",
+    "publisher": "Crown Publishers",
+    "year": 2014,
+    "pages": 369
+  },
+  "9780734415776": {
+    "title": "Race To The End Of The World",
+    "subtitle": "Mapmaker Chronicles Book 1 - a bestselling adventure for fans of Emily Rodda and Rick Riordan",
+    "author": "A L Tait",
+    "publisher": "Lothian Children s Books",
+    "year": 2014
+  },
+  "9780385738774": {
+    "title": "The Death Cure",
+    "author": "James Dashner, James Dashner",
+    "publisher": "Delacorte Press",
+    "year": 2011
+  },
+  "9780553513097": {
+    "title": "The Fever Code",
+    "subtitle": "The Maze Runner Book 5",
+    "author": "James Dashner",
+    "publisher": "Delacorte Press",
+    "year": 2016,
+    "pages": 384
+  },
+  "9780385737944": {
+    "title": "The Maze Runner",
+    "author": "James Dashner",
+    "publisher": "Delacorte Press",
+    "year": 2009,
+    "pages": 378
+  },
+  "9780385742887": {
+    "title": "The Kill Order",
+    "author": "James Dashner",
+    "publisher": "James Dashner",
+    "year": 2012
+  },
+  "9780385738750": {
+    "title": "The Scorch Trials Movie Tie-in Edition",
+    "author": "James Dashner",
+    "publisher": "Delacorte Press",
+    "year": 2015,
+    "pages": 384
+  },
+  "9780765331960": {
+    "title": "A Natural History Of Dragons A Memoir By Lady Trent",
+    "author": "Marie Brennan",
+    "publisher": "Tor Books",
+    "year": 2013,
+    "pages": 334
+  },
+  "9780385741392": {
+    "title": "The Eye of Minds",
+    "author": "James Dashner",
+    "publisher": "Delacorte Press",
+    "year": 2013,
+    "pages": 310
+  },
+  "9780385741439": {
+    "title": "The game of lives",
+    "author": "James Dashner",
+    "publisher": "Random House Publishing Group",
+    "year": 2015,
+    "pages": 337
+  },
+  "9781418541682": {
+    "title": "The new Strong's expanded exhaustive concordance of the Bible",
+    "author": "James Strong",
+    "publisher": "Thomas Nelson",
+    "year": 2010,
+    "pages": 1968
+  },
+  "9780385741415": {
+    "title": "The Rule of Thoughts",
+    "author": "James Dashner",
+    "publisher": "Delacorte Press",
+    "year": 2014,
+    "pages": 336
+  },
+  "9780143039952": {
+    "title": "The Odyssey (Penguin Classics)",
+    "author": "Ὅμηρος",
+    "publisher": "Penguin Classics",
+    "year": 2006,
+    "pages": 560
+  },
+  "9781940026015": {
+    "title": "The Atlantis Gene",
+    "subtitle": "A Thriller",
+    "author": "A. G. Riddle",
+    "publisher": "AGRiddle.com",
+    "year": 2013,
+    "pages": 445
+  },
+  "9781784970116": {
+    "title": "Atlantis Plague",
+    "author": "A.G. Riddle",
+    "publisher": "Head of Zeus",
+    "year": 2015,
+    "pages": 368
+  },
+  "9781322446653": {
+    "title": "Atlantis World",
+    "author": "A.G. Riddle",
+    "publisher": "Head of Zeus",
+    "year": 2014
+  },
+  "9780393316544": {
+    "title": "The Poet's Companion",
+    "subtitle": "A Guide to the Pleasures of Writing Poetry",
+    "author": "Kim Addonizio",
+    "publisher": "W.W. Norton",
+    "year": 1997,
+    "pages": 284
+  },
+  "9781103966943": {
+    "_notFoundAt": "2026-12-11T06:54:22.355Z"
+  },
+  "9780385743563": {
+    "title": "Steelheart",
+    "author": "Brandon Sanderson",
+    "publisher": "Delacorte Press",
+    "year": 2013
+  },
+  "9780385743587": {
+    "title": "Firefight",
+    "author": "Brandon Sanderson",
+    "publisher": "Delacorte Press",
+    "year": 2015,
+    "pages": 432
+  },
+  "9780553564938": {
+    "title": "Magician: Master",
+    "author": "Raymond E. Feist",
+    "publisher": "Spectra",
+    "year": 1993,
+    "pages": 499
+  },
+  "9780553564945": {
+    "title": "Magician: Apprentice",
+    "author": "Raymond E. Feist",
+    "publisher": "Bantam Books",
+    "year": 1994,
+    "pages": 485
+  },
+  "9780618391110": {
+    "title": "The Silmarillion",
+    "author": "J.R.R. Tolkien, Christopher Tolkien",
+    "publisher": "Houghton Mifflin",
+    "year": 2004,
+    "pages": 386
+  },
+  "9781743532805": {
+    "_notFoundAt": "2026-12-11T06:54:25.481Z"
+  },
+  "193857026X": {
+    "title": "Dawnshard",
+    "subtitle": "From the Stormlight Archive",
+    "author": "Brandon Sanderson",
+    "publisher": "Dragonsteel, LLC",
+    "year": 2020
+  },
+  "9781250166548": {
+    "title": "Edgedancer",
+    "subtitle": "From the Stormlight Archive",
+    "author": "Brandon Sanderson",
+    "publisher": "Tor",
+    "year": 2017,
+    "pages": 272
+  },
+  "9783453320901": {
+    "title": "Der Ruf der Klingen",
+    "author": "Brandon Sanderson",
+    "publisher": "Heyne",
+    "year": 2020,
+    "pages": 960
+  },
+  "9780765326386": {
+    "title": "Rhythm of War",
+    "subtitle": "Book Four of the Stormlight Archive",
+    "author": "Brandon Sanderson",
+    "publisher": "Tor Fantasy",
+    "year": 2020,
+    "pages": 1088
+  },
+  "9786589132684": {
+    "title": "O caminho dos reis",
+    "author": "Brandon Sanderson",
+    "publisher": "Trama",
+    "year": 2022,
+    "pages": 1240
+  },
+  "9781250319180": {
+    "title": "Wind and Truth",
+    "subtitle": "Book Five of the Stormlight Archive",
+    "author": "Brandon Sanderson",
+    "publisher": "Doherty Associates, LLC, Tom",
+    "year": 2024,
+    "pages": 1344
+  },
+  "9780765326362": {
+    "title": "Words of Radiance",
+    "author": "Brandon Sanderson",
+    "publisher": "Tor Books",
+    "year": 2014
+  },
+  "9780756416607": {
+    "title": "Ashes of Man",
+    "author": "Christopher Ruocchio",
+    "publisher": "DAW",
+    "year": 2022,
+    "pages": 544
+  },
+  "9780756413088": {
+    "_notFoundAt": "2026-12-11T06:54:31.069Z"
+  },
+  "9781982193324": {
+    "title": "Disquiet Gods : The Sun Eater",
+    "subtitle": "Book Six",
+    "author": "Christopher Ruocchio",
+    "publisher": "Baen Books",
+    "year": 2024
+  },
+  "9780756413026": {
+    "title": "Empire of Silence",
+    "subtitle": "The Sun Eater Book 1",
+    "author": "Christopher Ruocchio",
+    "publisher": "DAW",
+    "year": 2019,
+    "pages": 768
+  },
+  "9780756413057": {
+    "_notFoundAt": "2026-12-11T06:54:32.503Z"
+  },
+  "9780756413118": {
+    "_notFoundAt": "2026-12-11T06:54:33.441Z"
+  },
+  "9780756420017": {
+    "_notFoundAt": "2026-12-11T06:54:33.936Z"
+  },
+  "9781939126016": {
+    "_notFoundAt": "2026-12-11T06:54:34.374Z"
+  },
+  "9781368024129": {
+    "title": "The Trials of Apollo",
+    "author": "Rick Riordan",
+    "publisher": "Hyperion",
+    "year": 2018,
+    "pages": 454
+  },
+  "9781484746424": {
+    "title": "The Dark Prophecy",
+    "author": "Rick Riordan",
+    "publisher": "Disney-Hyperion",
+    "year": 2017,
+    "pages": 432
+  },
+  "9781484732748": {
+    "title": "The Hidden Oracle : Trials of Apollo",
+    "author": "Rick Riordan",
+    "publisher": "Disney-Hyperion",
+    "year": 2016,
+    "pages": 376
+  },
+  "9781368001441": {
+    "_notFoundAt": "2026-12-11T06:54:36.644Z"
+  },
+  "9780393338720": {
+    "title": "The Triggering Town",
+    "subtitle": "Lectures and Essays on Poetry and Writing",
+    "author": "Richard Hugo",
+    "publisher": "W. W. Norton",
+    "year": 2010,
+    "pages": 128
+  },
+  "9780812511819": {
+    "title": "The Eye of the World",
+    "author": "Robert Jordan",
+    "publisher": "Tor Books",
+    "year": 1990,
+    "pages": 814
+  },
+  "9781639730964": {
+    "title": "Crown of Midnight",
+    "author": "Sarah J. Maas",
+    "publisher": "Bloomsbury Publishing USA",
+    "year": 2023,
+    "pages": 448
+  },
+  "9780374275631": {
+    "title": "Thinking fast and slow",
+    "author": "Daniel Kahneman",
+    "publisher": "Farrer, Straus and Giroux",
+    "year": 2011
+  },
+  "9781639731022": {
+    "title": "Empire of Storms",
+    "author": "Sarah J. Maas",
+    "publisher": "Bloomsbury USA",
+    "year": 2023,
+    "pages": 720
+  },
+  "9786050946864": {
+    "title": "Ateşin Varisi",
+    "author": "Sarah J. Maas",
+    "publisher": "Dex Yayinevi",
+    "year": 2017,
+    "pages": 600
+  },
+  "9781639731060": {
+    "title": "Kingdom of Ash",
+    "author": "Sarah J. Maas",
+    "publisher": "Bloomsbury Publishing USA",
+    "year": 2023,
+    "pages": 992
+  },
+  "9781619636057": {
+    "title": "Queen of Shadows",
+    "author": "Sarah J. Maas",
+    "publisher": "Bloomsbury",
+    "year": 2015,
+    "pages": 656
+  },
+  "9781619632219": {
+    "title": "The Assassin's Blade",
+    "subtitle": "The Throne of Glass Novellas",
+    "author": "Sarah J. Maas",
+    "publisher": "Bloomsbury",
+    "year": 2014
+  },
+  "9781639730940": {
+    "title": "Throne of Glass",
+    "author": "Sarah J. Maas",
+    "publisher": "Bloomsbury Publishing USA",
+    "year": 2023,
+    "pages": 432
+  },
+  "9781639731046": {
+    "title": "Tower of Dawn",
+    "author": "Sarah J. Maas",
+    "publisher": "Bloomsbury",
+    "year": 2023,
+    "pages": 688
+  },
+  "9780060935467": {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "publisher": "HarperPerennial ModernClassics",
+    "year": 2016,
+    "pages": 336
+  },
+  "9781536411140": {
+    "title": "Unwind",
+    "author": "Neal Shusterman",
+    "publisher": "Simon & Schuster, Incorporated",
+    "year": 2009
+  },
+  "9780192833983": {
+    "title": "War and Peace (Oxford World's Classics)",
+    "author": "Leo Tolstoy",
+    "publisher": "Oxford University Press, USA",
+    "year": 1998,
+    "pages": 387
+  },
+  "9781429967945": {
+    "title": "Warbreaker",
+    "author": "Brandon Sanderson",
+    "publisher": "Doherty Associates, LLC, Tom",
+    "year": 2009
+  },
+  "9781573223317": {
+    "title": "Woe is I (Updated)",
+    "author": "Patricia T. O'Conner",
+    "publisher": "Riverhead Trade",
+    "year": 2010,
+    "pages": 288
   }
 }

@@ -1,17 +1,5 @@
 ---
-title: "The Fall of Hyperion (Hyperion Cantos, #2)"
-subtitle: ""
-author: "Dan Simmons"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#6b4c3b"
-tags: []
-publisher: "Spectra"
-year: 1990
-pages: 676
 isbn: "9781455802562"
 ---

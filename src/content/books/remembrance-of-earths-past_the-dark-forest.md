@@ -1,17 +1,5 @@
 ---
-title: "The Dark Forest (Remembrance of Earth\u2019s Past, #2)"
-subtitle: ""
-author: "Liu Cixin"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#6b4c3b"
-tags: []
-publisher: "Tor Books"
-year: 2008
-pages: 512
 isbn: "9781784971588"
 ---

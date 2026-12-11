@@ -1,18 +1,6 @@
 ---
-title: "Children of Dune (Dune, #3)"
-subtitle: ""
-author: "Frank Herbert"
 status: "finished"
 rating: 4
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2c3e50"
-tags: []
-publisher: "Ace"
-year: 1976
-pages: 609
 isbn: "9780593098240"
 ---

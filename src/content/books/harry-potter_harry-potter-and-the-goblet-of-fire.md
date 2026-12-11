@@ -1,17 +1,5 @@
 ---
-title: "Harry Potter and the Goblet of Fire (Harry Potter, #4)"
-subtitle: ""
-author: "J.K. Rowling"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#3e5641"
-tags: []
-publisher: "Scholastic"
-year: 2000
-pages: 734
 isbn: "9780439139595"
 ---

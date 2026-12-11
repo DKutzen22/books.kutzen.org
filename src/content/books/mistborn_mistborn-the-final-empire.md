@@ -1,18 +1,6 @@
 ---
-title: "Mistborn: The Final Empire (Mistborn, #1)"
-subtitle: ""
-author: "Brandon Sanderson"
 status: "finished"
 rating: 5
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#4a4e69"
-tags: []
-publisher: "Tor Books"
-year: 2006
-pages: 541
 isbn: "9780765311788"
 ---

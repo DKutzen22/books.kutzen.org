@@ -1,17 +1,5 @@
 ---
-title: "A Tale of Two Cities"
-subtitle: ""
-author: "Charles Dickens"
 status: "want-to-read"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#375a7f"
-tags: []
-publisher: "Penguin Books"
-year: 1859
-pages: 489
 isbn: "9780141439600"
 ---

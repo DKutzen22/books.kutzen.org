@@ -1,17 +1,5 @@
 ---
-title: "The Sorcerer in the North (Ranger's Apprentice, #5)"
-subtitle: ""
-author: "John Flanagan"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#375a7f"
-tags: []
-publisher: "Penguin Group (USA)"
-year: 2006
-pages: 304
 isbn: "9781741661286"
 ---

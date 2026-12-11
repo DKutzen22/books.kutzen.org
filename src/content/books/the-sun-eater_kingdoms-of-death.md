@@ -1,18 +1,6 @@
 ---
-title: "Kingdoms of Death (The Sun Eater, #4)"
-subtitle: ""
-author: "Christopher Ruocchio"
 status: "finished"
 rating: 4
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2d4356"
-tags: []
-publisher: "DAW"
-year: 2022
-pages: 912
 isbn: "9780756413118"
 ---

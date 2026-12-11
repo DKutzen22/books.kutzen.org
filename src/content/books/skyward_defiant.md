@@ -1,18 +1,6 @@
 ---
-title: "Defiant (Skyward, #4)"
-subtitle: ""
-author: "Brandon Sanderson"
 status: "finished"
 rating: 5
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#5c4742"
-tags: []
-publisher: "Delacorte Press"
-year: 2023
-pages: 420
 isbn: "9780593309711"
 ---

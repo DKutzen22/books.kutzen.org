@@ -1,18 +1,6 @@
 ---
-title: "The Maze Runner (The Maze Runner, #1)"
-subtitle: ""
-author: "James Dashner"
 status: "finished"
 rating: 4
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#375a7f"
-tags: []
-publisher: "Delacorte Press"
-year: 2009
-pages: 384
 isbn: "9780385737944"
 ---

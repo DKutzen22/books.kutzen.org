@@ -1,17 +1,5 @@
 ---
-title: "Speaker for the Dead (Ender's Saga, #2)"
-subtitle: ""
-author: "Orson Scott Card"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2d4356"
-tags: []
-publisher: "Tor Books"
-year: 1986
-pages: 382
 isbn: "9780812550757"
 ---

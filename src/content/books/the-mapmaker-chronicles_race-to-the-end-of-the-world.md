@@ -1,17 +1,5 @@
 ---
-title: "Race to the End of the World (The Mapmaker Chronicles, #1)"
-subtitle: ""
-author: "A.L. Tait"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2d4356"
-tags: []
-publisher: "Hachette Australia"
-year: 2014
-pages: 239
 isbn: "9780734415776"
 ---

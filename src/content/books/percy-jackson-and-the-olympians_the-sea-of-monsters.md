@@ -1,18 +1,6 @@
 ---
-title: "The Sea of Monsters (Percy Jackson and the Olympians, #2)"
-subtitle: ""
-author: "Rick Riordan"
 status: "finished"
 rating: 4
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#4a4e69"
-tags: []
-publisher: "Disney-Hyperion"
-year: 2006
-pages: 279
 isbn: "9780120000319"
 ---

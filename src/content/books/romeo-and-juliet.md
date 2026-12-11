@@ -1,17 +1,5 @@
 ---
-title: "Romeo and Juliet"
-subtitle: ""
-author: "William Shakespeare"
 status: "want-to-read"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#4a4e69"
-tags: []
-publisher: "Washington Square Press"
-year: 1590
-pages: 281
 isbn: "9780743477116"
 ---

@@ -1,17 +1,5 @@
 ---
-title: "Erak's Ransom (Ranger's Apprentice, #7)"
-subtitle: ""
-author: "John Flanagan"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2d4356"
-tags: []
-publisher: "Random House Australia"
-year: 2007
-pages: 441
 isbn: "9781741662092"
 ---

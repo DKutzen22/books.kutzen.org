@@ -1,18 +1,6 @@
 ---
-title: "Harry Potter and the Philosopher's Stone (Harry Potter, #1)"
-subtitle: ""
-author: "J.K. Rowling"
 status: "finished"
 rating: 4
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#5c4742"
-tags: []
-publisher: "Pottermore Publishing"
-year: 1997
-pages: 333
 isbn: "9788884516107"
 ---

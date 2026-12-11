@@ -1,17 +1,5 @@
 ---
-title: "The Alchemist"
-subtitle: ""
-author: "Paulo Coelho"
 status: "want-to-read"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#2c3e50"
-tags: []
-publisher: "HarperCollins"
-year: 1988
-pages: 197
 isbn: "9780061122415"
 ---

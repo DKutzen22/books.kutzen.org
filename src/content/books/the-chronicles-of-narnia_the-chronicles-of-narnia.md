@@ -1,17 +1,5 @@
 ---
-title: "The Chronicles of Narnia (The Chronicles of Narnia, #1-7)"
-subtitle: ""
-author: "C.S. Lewis"
 status: "want-to-read"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#375a7f"
-tags: []
-publisher: "HarperCollins"
-year: 1956
-pages: 767
 isbn: "9780066238500"
 ---

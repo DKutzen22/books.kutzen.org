@@ -1,18 +1,6 @@
 ---
-title: "The Strength of the Few (Hierarchy, #2)"
-subtitle: ""
-author: "James Islington"
 status: "finished"
 rating: 5
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#375a7f"
-tags: []
-publisher: "Text Publishing"
-year: 2025
-pages: 736
 isbn: "9781982141257"
 ---

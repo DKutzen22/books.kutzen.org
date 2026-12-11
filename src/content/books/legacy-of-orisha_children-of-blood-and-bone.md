@@ -1,17 +1,5 @@
 ---
-title: "Children of Blood and Bone (Legacy of Or\u00efsha, #1)"
-subtitle: ""
-author: "Tomi Adeyemi"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#087c65"
-tags: []
-publisher: "Henry Holt Company"
-year: 2018
-pages: 544
 isbn: "9781250170972"
 ---

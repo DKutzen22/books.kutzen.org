@@ -1,17 +1,5 @@
 ---
-title: "Perfect State"
-subtitle: ""
-author: "Brandon Sanderson"
 status: "finished"
-favorite: false
-publish: false
-growth: "seedling"
-tldr: ""
-cover: ""
 coverColor: "#087c65"
-tags: []
-publisher: "Dragonsteel Entertainment"
-year: 2015
-pages: 87
 isbn: "9781938570094"
 ---
