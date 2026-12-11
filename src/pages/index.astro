@@ -55,7 +55,7 @@ const allTags = Array.from(
         </div>
         <div class="compact-grid">
           {currentlyReading.map((book) => (
-            <BookCard book={book} compact />
+            <BookCard book={book} compact eager />
           ))}
         </div>
       </section>
@@ -68,8 +68,8 @@ const allTags = Array.from(
           <span class="section-note">Books that stayed with me</span>
         </div>
         <div class="book-grid">
-          {favorites.map((book) => (
-            <BookCard book={book} />
+          {favorites.map((book, idx) => (
+            <BookCard book={book} eager={idx < 4} />
           ))}
         </div>
       </section>
@@ -84,8 +84,8 @@ const allTags = Array.from(
       <FilterBar tags={allTags} totalCount={sortedBooks.length} />
 
       <div class="book-grid" data-filterable-shelf>
-        {sortedBooks.map((book) => (
-          <BookCard book={book} />
+        {sortedBooks.map((book, idx) => (
+          <BookCard book={book} eager={idx < 4} />
         ))}
       </div>
 

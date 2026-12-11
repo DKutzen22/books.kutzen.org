@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import { Image } from 'astro:assets';
 import GrowthBadge from './GrowthBadge.astro';
 import { resolveBookCover } from '../utils/covers';
 import { resolveBookMeta, STATUS_LABELS } from '../utils/bookMeta';
@@ -7,9 +8,10 @@ import { resolveBookMeta, STATUS_LABELS } from '../utils/bookMeta';
 export interface Props {
   book: CollectionEntry<'books'>;
   compact?: boolean;
+  eager?: boolean;
 }
 
-const { book, compact = false } = Astro.props;
+const { book, compact = false, eager = false } = Astro.props;
 const {
   status,
   rating,
@@ -42,11 +44,14 @@ const hasHalf = rating ? rating - fullStars >= 0.5 : false;
   <a href={`/${book.id}/`} class="card-link">
     <div class="cover-stage">
       {resolvedCover ? (
-        <img
+        <Image
           src={resolvedCover}
           alt={`Cover of ${title}`}
+          width={compact ? 78 : 180}
+          height={compact ? 117 : 240}
           class="cover-image"
-          loading="lazy"
+          loading={eager ? 'eager' : 'lazy'}
+          fetchpriority={eager ? 'high' : undefined}
           decoding="async"
         />
       ) : (
