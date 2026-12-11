@@ -93,7 +93,7 @@ const hasHalf = rating ? rating - fullStars >= 0.5 : false;
 
       {tags.length > 0 && !compact && (
         <ul class="card-tags" aria-label="Tags">
-          {tags.slice(0, 3).map((tag) => (
+          {tags.map((tag) => (
             <li class="tag-chip">#{tag}</li>
           ))}
         </ul>
