@@ -2,56 +2,67 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import BookCard from '../components/BookCard.astro';
-import FilterBar from '../components/FilterBar.astro';
 import { sortBooksByRating } from '../utils/bookMeta';
 
-const allBooks = await getCollection('books', ({ data }) => data.publish);
-const sortedBooks = [...allBooks].sort(sortBooksByRating);
-const currentlyReading = sortedBooks.filter((b) => b.data.status === 'reading');
-const favorites = sortedBooks.filter((b) => b.data.favorite);
-const finishedCount = sortedBooks.filter((b) => b.data.status === 'finished').length;
+const books = (await getCollection('books', ({ data }) => data.publish)).sort(sortBooksByRating);
+const shows = await getCollection('shows', ({ data }) => data.publish);
+const music = await getCollection('music', ({ data }) => data.publish);
 
-const allTags = Array.from(
-  new Set(sortedBooks.flatMap((book) => book.data.tags))
-).sort((a, b) => a.localeCompare(b));
+const currentlyReading = books.filter((b) => b.data.status === 'reading');
+const currentlyWatching = shows.filter((s) => s.data.status === 'watching');
+const currentlyListening = music.filter((m) => m.data.status === 'listening');
+
+const sections = [
+  {
+    href: '/books/',
+    title: 'Books',
+    count: books.length,
+    unit: books.length === 1 ? 'entry' : 'entries',
+  },
+  {
+    href: '/shows/',
+    title: 'Shows',
+    count: shows.length,
+    unit: shows.length === 1 ? 'entry' : 'entries',
+  },
+  {
+    href: '/music/',
+    title: 'Music',
+    count: music.length,
+    unit: music.length === 1 ? 'entry' : 'entries',
+  },
+];
 ---
 
 <BaseLayout
-  title="Bookshelf"
-  description="A personal digital-garden bookshelf with reviews, highlights, and evergreen notes on books."
+  title="Shelf — shelf.kutzen.org"
+  description="Books, shows, and music."
 >
   <div class="container">
     <section class="hero">
-      <p class="hero-eyebrow">Personal Library &amp; Reading Notes</p>
-      <h1 class="hero-title">The Bookshelf</h1>
-      <p class="hero-subtitle">
-        A quiet corner for books I am reading, enduring favorites, and notes tended over time.
-      </p>
-      <dl class="hero-stats">
-        <div class="stat-item">
-          <dt>On the shelf</dt>
-          <dd>{sortedBooks.length}</dd>
-        </div>
-        <div class="stat-item">
-          <dt>Finished</dt>
-          <dd>{finishedCount}</dd>
-        </div>
-        <div class="stat-item">
-          <dt>Reading now</dt>
-          <dd>{currentlyReading.length}</dd>
-        </div>
-        <div class="stat-item">
-          <dt>Favorites</dt>
-          <dd>{favorites.length}</dd>
-        </div>
-      </dl>
+      <h1 class="hero-title">Shelf</h1>
+    </section>
+
+    <section class="shelf-section" aria-label="Collections">
+      <div class="section-grid">
+        {sections.map((section) => (
+          <a href={section.href} class="section-card">
+            <div class="section-card-top">
+              <h2 class="section-card-title">{section.title}</h2>
+              <span class="section-count">
+                {section.count} {section.unit}
+              </span>
+            </div>
+          </a>
+        ))}
+      </div>
     </section>
 
     {currentlyReading.length > 0 && (
-      <section class="shelf-section" aria-labelledby="heading-reading">
+      <section class="shelf-section" aria-labelledby="heading-reading-now">
         <div class="section-header">
-          <h2 id="heading-reading" class="section-title">Currently Reading</h2>
-          <span class="section-note">On the nightstand</span>
+          <h2 id="heading-reading-now" class="section-title">Currently Reading</h2>
+          <a href="/books/" class="section-note">All books →</a>
         </div>
         <div class="compact-grid">
           {currentlyReading.map((book, idx) => (
@@ -61,48 +72,34 @@ const allTags = Array.from(
       </section>
     )}
 
-    {favorites.length > 0 && (
-      <section class="shelf-section" aria-labelledby="heading-favorites">
+    {(currentlyWatching.length > 0 || currentlyListening.length > 0) && (
+      <section class="shelf-section" aria-labelledby="heading-active-media">
         <div class="section-header">
-          <h2 id="heading-favorites" class="section-title">Favorites</h2>
-          <span class="section-note">Books that stayed with me</span>
+          <h2 id="heading-active-media" class="section-title">In Rotation</h2>
         </div>
-        <div class="book-grid">
-          {favorites.map((book, idx) => (
-            <BookCard book={book} eager={currentlyReading.length === 0 && idx < 4} />
+        <div class="active-list">
+          {currentlyWatching.map((item) => (
+            <a href={`/shows/${item.id}/`} class="active-pill">
+              <span class="active-kind">Show</span>
+              <span>{item.data.title}</span>
+            </a>
+          ))}
+          {currentlyListening.map((item) => (
+            <a href={`/music/${item.id}/`} class="active-pill">
+              <span class="active-kind">Music</span>
+              <span>{item.data.title} — {item.data.artist}</span>
+            </a>
           ))}
         </div>
       </section>
     )}
-
-    <section class="shelf-section" aria-labelledby="heading-full-shelf">
-      <div class="section-header">
-        <h2 id="heading-full-shelf" class="section-title">Full Shelf</h2>
-        <span class="section-note">Filter by status, rating, or topic</span>
-      </div>
-
-      <FilterBar tags={allTags} totalCount={sortedBooks.length} />
-
-      <div class="book-grid" data-filterable-shelf>
-        {sortedBooks.map((book, idx) => (
-          <BookCard
-            book={book}
-            eager={currentlyReading.length === 0 && favorites.length === 0 && idx < 4}
-          />
-        ))}
-      </div>
-
-      <p id="shelf-empty-state" class="empty-state" hidden>
-        No books match the current filters. Try clearing a filter to see more of the shelf.
-      </p>
-    </section>
   </div>
 </BaseLayout>
 
 <style>
   .hero {
-    padding-bottom: 2.5rem;
-    margin-bottom: 2.75rem;
+    padding-bottom: 2.25rem;
+    margin-bottom: 2.5rem;
     border-bottom: 1px solid var(--border-subtle);
   }
 
@@ -119,68 +116,34 @@ const allTags = Array.from(
   .hero-title {
     font-family: var(--font-heading);
     font-size: var(--text-3xl);
-    font-weight: 500;
+    font-weight: 600;
+    margin: 0 0 0.75rem;
     letter-spacing: -0.02em;
-    line-height: 1.15;
-    margin: 0 0 0.85rem;
   }
 
   .hero-subtitle {
-    font-family: var(--font-body);
     font-size: var(--text-lg);
     color: var(--text-secondary);
-    max-width: 56ch;
-    margin: 0 0 1.75rem;
-    line-height: 1.55;
-  }
-
-  .hero-stats {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1.25rem 2.25rem;
+    max-width: 60ch;
     margin: 0;
   }
 
-  .stat-item {
-    display: flex;
-    flex-direction: column-reverse;
-  }
-
-  .stat-item dt {
-    font-family: var(--font-sans);
-    font-size: var(--text-xs);
-    color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-  }
-
-  .stat-item dd {
-    margin: 0;
-    font-family: var(--font-heading);
-    font-size: 1.6rem;
-    font-weight: 600;
-    color: var(--text-primary);
-    line-height: 1.15;
-  }
-
-  .shelf-section + .shelf-section {
-    margin-top: 3.25rem;
+  .shelf-section {
+    margin-bottom: 3rem;
   }
 
   .section-header {
     display: flex;
     align-items: baseline;
     justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 0.5rem 1rem;
-    margin-bottom: 1.35rem;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
   }
 
   .section-title {
     font-family: var(--font-heading);
-    font-size: var(--text-2xl);
-    font-weight: 500;
-    letter-spacing: -0.015em;
+    font-size: var(--text-xl);
+    font-weight: 600;
     margin: 0;
   }
 
@@ -190,26 +153,108 @@ const allTags = Array.from(
     color: var(--text-muted);
   }
 
+  .section-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+  }
+
+  .section-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    padding: 1.35rem 1.4rem;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+    color: var(--text-primary);
+    text-decoration: none;
+    transition:
+      transform var(--transition-tactile),
+      box-shadow var(--transition-tactile),
+      border-color var(--transition-tactile);
+  }
+
+  .section-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card-hover);
+    border-color: var(--accent);
+    text-decoration: none;
+  }
+
+  .section-card-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .section-card-title {
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    font-weight: 600;
+    margin: 0;
+    color: var(--text-primary);
+  }
+
+  .section-count {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    color: var(--accent-text);
+    background-color: var(--accent-soft);
+    padding: 0.15rem 0.55rem;
+    border-radius: var(--radius-pill);
+  }
+
+  .section-card-desc {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+    line-height: 1.55;
+    flex: 1;
+  }
+
+  .section-card-cta {
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    color: var(--accent-text);
+  }
+
   .compact-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 1.15rem;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 1rem;
   }
 
-  .book-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
-    gap: 1.5rem;
+  .active-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
   }
 
-  .empty-state {
-    text-align: center;
-    padding: 3rem 1rem;
-    font-family: var(--font-body);
-    font-size: var(--text-lg);
-    color: var(--text-muted);
-    background-color: var(--bg-surface);
-    border: 1px dashed var(--border-strong);
-    border-radius: var(--radius-lg);
+  .active-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.45rem 0.85rem;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-pill);
+    color: var(--text-primary);
+    font-size: var(--text-sm);
+    text-decoration: none;
+  }
+
+  .active-pill:hover {
+    border-color: var(--accent);
+    text-decoration: none;
+  }
+
+  .active-kind {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    color: var(--accent-text);
   }
 </style>

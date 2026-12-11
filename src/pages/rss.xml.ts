@@ -14,7 +14,7 @@ export async function GET(context: APIContext) {
   });
 
   return rss({
-    title: 'books.kutzen.org — Finished Book Reviews',
+    title: 'shelf.kutzen.org — Finished Book Reviews',
     description: 'Reviews, highlights, and evergreen notes on finished books.',
     site: context.site!,
     items: sorted.map((book) => {
@@ -28,7 +28,7 @@ export async function GET(context: APIContext) {
         title: `${title} — ${author}`,
         ...(pubDate ? { pubDate } : {}),
         description,
-        link: `/${book.id}/`,
+        link: `/books/${book.id}/`,
         categories: book.data.tags,
       };
     }),

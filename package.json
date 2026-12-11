@@ -1,7 +1,7 @@
 {
-  "name": "books.kutzen.org",
+  "name": "shelf.kutzen.org",
   "version": "1.0.0",
-  "description": "Personal editorial bookshelf and reading notes hub for books.kutzen.org",
+  "description": "Personal media shelf (books, shows, music) and notes hub for shelf.kutzen.org",
   "type": "module",
   "engines": {
     "node": ">=22.0.0"

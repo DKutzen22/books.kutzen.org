@@ -1,10 +1,23 @@
 ---
+export interface StatusOption {
+  value: string;
+  label: string;
+}
+
 export interface Props {
   tags: string[];
   totalCount: number;
+  statusOptions?: StatusOption[];
 }
 
-const { tags, totalCount } = Astro.props;
+const DEFAULT_STATUS_OPTIONS: StatusOption[] = [
+  { value: 'reading', label: 'Reading' },
+  { value: 'finished', label: 'Finished' },
+  { value: 'want-to-read', label: 'Want to Read' },
+  { value: 'abandoned', label: 'Abandoned' },
+];
+
+const { tags, totalCount, statusOptions = DEFAULT_STATUS_OPTIONS } = Astro.props;
 const MAX_VISIBLE_TAGS = 20;
 const hasOverflowTags = tags.length > MAX_VISIBLE_TAGS;
 ---
@@ -15,10 +28,9 @@ const hasOverflowTags = tags.length > MAX_VISIBLE_TAGS;
       <label for="filter-status" class="filter-label">Status</label>
       <select id="filter-status" class="filter-select" data-filter="status">
         <option value="all">All statuses</option>
-        <option value="reading">Reading</option>
-        <option value="finished">Finished</option>
-        <option value="want-to-read">Want to Read</option>
-        <option value="abandoned">Abandoned</option>
+        {statusOptions.map((opt) => (
+          <option value={opt.value}>{opt.label}</option>
+        ))}
       </select>
     </div>
 
@@ -90,7 +102,7 @@ const hasOverflowTags = tags.length > MAX_VISIBLE_TAGS;
     const grid = document.querySelector<HTMLElement>('[data-filterable-shelf]');
     if (!grid) return;
 
-    const cardEntries = Array.from(grid.querySelectorAll<HTMLElement>('.book-card')).map((el) => {
+    const cardEntries = Array.from(grid.querySelectorAll<HTMLElement>('[data-status]')).map((el) => {
       let tags: string[] = [];
       try {
         tags = JSON.parse(el.dataset.tags ?? '[]');

@@ -10,14 +10,21 @@ export interface Props {
 
 const {
   title,
-  description = 'Bookshelf, reading log, and evergreen book notes by Dalton Kutzen.',
+  description = 'Personal media shelf, reading log, shows, and music notes by Dalton Kutzen.',
   ogImage,
   ogType = 'website',
 } = Astro.props;
 
-const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const pathname = Astro.url.pathname;
+const canonicalURL = new URL(pathname, Astro.site);
 const resolvedOgImage = ogImage ? new URL(ogImage, Astro.site).toString() : undefined;
 const currentYear = new Date().getFullYear();
+
+const navItems = [
+  { href: '/books/', label: 'Books', match: '/books' },
+  { href: '/shows/', label: 'Shows', match: '/shows' },
+  { href: '/music/', label: 'Music', match: '/music' },
+];
 ---
 
 <!doctype html>
@@ -36,7 +43,7 @@ const currentYear = new Date().getFullYear();
     <link
       rel="alternate"
       type="application/rss+xml"
-      title="books.kutzen.org — Finished Book Reviews"
+      title="shelf.kutzen.org — Finished Books & Notes"
       href={new URL('rss.xml', Astro.site)}
     />
     <link rel="sitemap" href="/sitemap-index.xml" />
@@ -46,7 +53,7 @@ const currentYear = new Date().getFullYear();
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:site_name" content="books.kutzen.org" />
+    <meta property="og:site_name" content="shelf.kutzen.org" />
     {resolvedOgImage && <meta property="og:image" content={resolvedOgImage} />}
 
     <meta name="twitter:card" content={resolvedOgImage ? 'summary_large_image' : 'summary'} />
@@ -58,88 +65,107 @@ const currentYear = new Date().getFullYear();
     <script is:inline>
       (() => {
         try {
+          const match = document.cookie.match(/(?:^|; )kutzen-theme=([^;]*)/);
+          const cookieTheme = match ? decodeURIComponent(match[1]) : null;
           const saved = localStorage.getItem('theme');
           const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-          const theme = saved === 'dark' || saved === 'light' ? saved : prefersDark ? 'dark' : 'light';
+          const theme =
+            cookieTheme === 'dark' || cookieTheme === 'light'
+              ? cookieTheme
+              : saved === 'dark' || saved === 'light'
+                ? saved
+                : prefersDark
+                  ? 'dark'
+                  : 'light';
           document.documentElement.setAttribute('data-theme', theme);
+          localStorage.setItem('theme', theme);
         } catch {
           // Ignore storage errors
         }
       })();
     </script>
 
-    <!-- Exact kutzen.org Typography: Raleway, Nunito, Lato, IBM Plex Mono -->
+    <!-- Shared kutzen.org Typography & Branding CSS -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Lato:ital,wght@0,400;0,700;1,400&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="https://www.kutzen.org/assets/kutzen-brand.css?v=20261211-2" />
   </head>
   <body>
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header class="site-header">
-      <nav class="navbar navbar-container" aria-label="Site navigation">
-        <div class="navbar-brand-group">
-          <a href="https://kutzen.org" class="navbar-brand" aria-label="Dalton Kutzen home">
-            <img src="/logo-light.svg" alt="" class="navbar-logo logo-light" width="28" height="20" />
-            <img src="/logo-dark.svg" alt="" class="navbar-logo logo-dark" width="28" height="20" />
-            <span class="navbar-title">Dalton Kutzen</span>
-          </a>
-          <span class="brand-sep" aria-hidden="true">/</span>
-          <a
-            href="/"
-            class="subdomain-pill"
-            aria-current={Astro.url.pathname === '/' ? 'page' : undefined}
-          >
-            books
-          </a>
-        </div>
+      <nav class="navbar" aria-label="Site navigation">
+        <div class="navbar-container">
+          <div class="navbar-brand-group">
+            <a href="https://www.kutzen.org" class="navbar-brand navbar-brand-logo" aria-label="Dalton Kutzen home">
+              <img src="/logo-light.svg" alt="" class="navbar-logo logo-light" />
+              <img src="/logo-dark.svg" alt="" class="navbar-logo logo-dark" />
+            </a>
+            <a href="https://www.kutzen.org" class="navbar-brand">
+              <span class="navbar-title">Dalton Kutzen</span>
+            </a>
+          </div>
 
-        <div class="navbar-tools">
-            <a href="/rss.xml" class="tool-btn" title="RSS Feed" aria-label="RSS Feed">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M4 11a9 9 0 0 1 9 9" />
-                <path d="M4 4a16 16 0 0 1 16 16" />
-                <circle cx="5" cy="19" r="1" />
-              </svg>
-            </a>
-            <a
-              href="https://github.com/DKutzen22/books.kutzen.org"
-              class="tool-btn"
-              title="Source Code"
-              aria-label="Source Code"
-              target="_blank"
-              rel="noopener"
-            >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
-              </svg>
-            </a>
-            <button
-              type="button"
-              id="theme-toggle"
-              class="tool-btn"
-              role="switch"
-              aria-checked="false"
-              title="Toggle dark mode"
-              aria-label="Toggle dark mode"
-            >
-              <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="4" />
-                <path d="M12 2v2" />
-                <path d="M12 20v2" />
-                <path d="m4.93 4.93 1.41 1.41" />
-                <path d="m17.66 17.66 1.41 1.41" />
-                <path d="M2 12h2" />
-                <path d="M20 12h2" />
-                <path d="m6.34 17.66-1.41 1.41" />
-                <path d="m19.07 4.93-1.41 1.41" />
-              </svg>
-              <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
-              </svg>
-            </button>
+          <div class="navbar-right">
+            <ul class="navbar-nav">
+              {navItems.map((item) => (
+                <li>
+                  <a
+                    href={item.href}
+                    class="navbar-nav-link"
+                    aria-current={pathname.startsWith(item.match) ? 'page' : undefined}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+
+            <div class="navbar-tools">
+              <a
+                href="https://github.com/DKutzen22/books.kutzen.org"
+                class="tool-btn"
+                title="Source Code"
+                aria-label="Source Code"
+                target="_blank"
+                rel="noopener"
+              >
+                <svg width="17" height="17" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+                </svg>
+              </a>
+              <button
+                type="button"
+                id="theme-toggle"
+                class="tool-btn"
+                role="switch"
+                aria-checked="false"
+                title="Toggle dark mode"
+                aria-label="Toggle dark mode"
+              >
+                <svg class="icon-moon" width="17" height="17" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path d="M11 4a4 4 0 0 1 0 8H8a5 5 0 0 0 2-4 5 5 0 0 0-2-4zm-6 8a4 4 0 1 1 0-8 4 4 0 0 1 0 8M0 8a5 5 0 0 0 5 5h6a5 5 0 0 0 0-10H5a5 5 0 0 0-5 5" />
+                </svg>
+                <svg class="icon-sun" width="17" height="17" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path d="M5 3a5 5 0 0 0 0 10h6a5 5 0 0 0 0-10zm6 9a4 4 0 1 1 0-8 4 4 0 0 1 0 8" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                id="search-open"
+                class="tool-btn"
+                title="Search"
+                aria-label="Search"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M16.041 15.856c-0.034 0.026-0.067 0.055-0.099 0.087s-0.060 0.064-0.087 0.099c-1.258 1.213-2.969 1.958-4.855 1.958-1.933 0-3.682-0.782-4.95-2.050s-2.050-3.017-2.050-4.95 0.782-3.682 2.050-4.95 3.017-2.050 4.95-2.050 3.682 0.782 4.95 2.050 2.050 3.017 2.050 4.95c0 1.886-0.745 3.597-1.959 4.856zM21.707 20.293l-3.675-3.675c1.231-1.54 1.968-3.493 1.968-5.618 0-2.485-1.008-4.736-2.636-6.364s-3.879-2.636-6.364-2.636-4.736 1.008-6.364 2.636-2.636 3.879-2.636 6.364 1.008 4.736 2.636 6.364 3.879 2.636 6.364 2.636c2.125 0 4.078-0.737 5.618-1.968l3.675 3.675c0.391 0.391 1.024 0.391 1.414 0s0.391-1.024 0-1.414z" />
+                </svg>
+              </button>
+            </div>
+          </div>
         </div>
       </nav>
     </header>
@@ -149,7 +175,7 @@ const currentYear = new Date().getFullYear();
     </main>
 
     <footer class="site-footer">
-      <div class="container nav-footer">
+      <div class="nav-footer">
         <div class="nav-footer-left">
           <p>© {currentYear} Dalton Kutzen ∙ Made with <a href="https://astro.build" target="_blank" rel="noopener">Astro</a></p>
         </div>
@@ -157,9 +183,11 @@ const currentYear = new Date().getFullYear();
         <div class="nav-footer-center">
           <a
             class="footer-icon"
-            href="https://kutzen.org/accessibility.html"
+            href="https://www.kutzen.org/accessibility.html"
             title="Accessibility commitment"
             aria-label="Accessibility commitment"
+            target="_blank"
+            rel="noopener"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="5" r="2" />
@@ -204,13 +232,25 @@ const currentYear = new Date().getFullYear();
               <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm-3.65 6.12a.95.95 0 1 1-.95.95.95.95 0 0 1 .95-.95ZM7.6 10.7h1.5v6.4H7.6Zm3.4 0h2.85c2.45 0 3.75 1.42 3.75 3.2 0 1.85-1.35 3.2-3.75 3.2H11Zm1.5 1.25v3.9h1.28c1.55 0 2.27-.8 2.27-1.95s-.72-1.95-2.27-1.95Z" />
             </svg>
           </a>
+          <a
+            class="footer-icon"
+            href="https://scholar.google.com/citations?user=CIkLbu4AAAAJ"
+            title="Google Scholar"
+            aria-label="Google Scholar"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z" />
+            </svg>
+          </a>
         </div>
 
         <div class="nav-footer-right">
           <ul class="footer-items">
-            <li><a href="https://kutzen.org/accessibility.html">Accessibility</a></li>
-            <li><a href="https://kutzen.org/contact.html">Contact</a></li>
-            <li><a href="https://kutzen.org/license.html">License</a></li>
+            <li><a href="https://www.kutzen.org/accessibility.html">Accessibility</a></li>
+            <li><a href="https://www.kutzen.org/contact.html">Contact</a></li>
+            <li><a href="https://www.kutzen.org/license.html">License</a></li>
             <li>
               <a href="/rss.xml" title="RSS Feed" aria-label="RSS Feed">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -224,6 +264,19 @@ const currentYear = new Date().getFullYear();
         </div>
       </div>
     </footer>
+
+    <dialog id="shelf-search-dialog" class="shelf-search-dialog" aria-label="Search shelf">
+      <div class="search-box">
+        <input
+          type="search"
+          id="shelf-search-input"
+          class="search-input"
+          placeholder="Search books, shows, music..."
+          autocomplete="off"
+        />
+        <ul id="shelf-search-results" class="search-results"></ul>
+      </div>
+    </dialog>
 
     <script>
       const toggleBtn = document.getElementById('theme-toggle');
@@ -242,227 +295,133 @@ const currentYear = new Date().getFullYear();
         syncToggleState(next);
         try {
           localStorage.setItem('theme', next);
+          const domain = location.hostname.endsWith('kutzen.org') ? '; domain=.kutzen.org' : '';
+          document.cookie = `kutzen-theme=${next}; path=/; max-age=31536000; SameSite=Lax${domain}`;
         } catch {
           // Ignore storage errors
         }
       });
+
+      const searchBtn = document.getElementById('search-open');
+      const searchDialog = document.getElementById('shelf-search-dialog') as HTMLDialogElement | null;
+      const searchInput = document.getElementById('shelf-search-input') as HTMLInputElement | null;
+      const searchResults = document.getElementById('shelf-search-results');
+      type SearchItem = { kind: string; title: string; subtitle: string; href: string; tags: string[] };
+      let cachedItems: SearchItem[] | null = null;
+
+      async function loadSearchItems() {
+        if (cachedItems) return cachedItems;
+        try {
+          const res = await fetch('/search.json');
+          cachedItems = (await res.json()) as SearchItem[];
+        } catch {
+          cachedItems = [];
+        }
+        return cachedItems;
+      }
+
+      function renderResults(items: SearchItem[], query: string) {
+        if (!searchResults) return;
+        const q = query.trim().toLowerCase();
+        const matches = q
+          ? items.filter(
+              (i) =>
+                i.title.toLowerCase().includes(q) ||
+                i.subtitle.toLowerCase().includes(q) ||
+                i.tags.some((t) => t.toLowerCase().includes(q))
+            )
+          : items.slice(0, 8);
+        searchResults.replaceChildren(
+          ...matches.slice(0, 12).map((item) => {
+            const li = document.createElement('li');
+            const a = document.createElement('a');
+            a.href = item.href;
+            a.className = 'search-result-link';
+            const kind = document.createElement('span');
+            kind.className = 'search-result-kind';
+            kind.textContent = item.kind;
+            const title = document.createElement('span');
+            title.textContent = item.subtitle ? `${item.title} — ${item.subtitle}` : item.title;
+            a.append(kind, title);
+            li.appendChild(a);
+            return li;
+          })
+        );
+      }
+
+      searchBtn?.addEventListener('click', async () => {
+        searchDialog?.showModal();
+        const items = await loadSearchItems();
+        renderResults(items, searchInput?.value ?? '');
+        searchInput?.focus();
+      });
+
+      searchInput?.addEventListener('input', async () => {
+        const items = await loadSearchItems();
+        renderResults(items, searchInput.value);
+      });
+
+      searchDialog?.addEventListener('click', (e) => {
+        if (e.target === searchDialog) searchDialog.close();
+      });
     </script>
+
+    <style>
+      .shelf-search-dialog {
+        margin: 10vh auto auto;
+        padding: 0;
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-lg);
+        background-color: var(--bg-card);
+        color: var(--text-primary);
+        width: min(92vw, 540px);
+        box-shadow: var(--shadow-card-hover);
+      }
+      .shelf-search-dialog::backdrop {
+        background: rgba(0, 0, 0, 0.55);
+      }
+      .search-box {
+        padding: 1rem;
+      }
+      .search-input {
+        width: 100%;
+        padding: 0.6rem 0.85rem;
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-md);
+        background-color: var(--bg-page);
+        color: var(--text-primary);
+        font-family: var(--font-body);
+        font-size: var(--text-base);
+      }
+      .search-results {
+        list-style: none;
+        padding: 0;
+        margin: 0.75rem 0 0;
+        max-height: 55vh;
+        overflow-y: auto;
+      }
+      .search-result-link {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        padding: 0.55rem 0.65rem;
+        border-radius: var(--radius-md);
+        color: var(--text-primary);
+        text-decoration: none;
+      }
+      .search-result-link:hover {
+        background-color: var(--bg-surface);
+        text-decoration: none;
+      }
+      .search-result-kind {
+        font-family: var(--font-mono);
+        font-size: var(--text-xs);
+        color: var(--accent-text);
+        background-color: var(--accent-soft);
+        padding: 0.1rem 0.45rem;
+        border-radius: var(--radius-pill);
+        flex-shrink: 0;
+      }
+    </style>
   </body>
 </html>
-
-<style>
-  .site-header {
-    background-color: var(--navbar-bg);
-    color: var(--navbar-text);
-    position: sticky;
-    top: 0;
-    z-index: 40;
-    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
-    min-height: var(--navbar-height); /* 60px — standard Quarto/Bootstrap navbar height */
-    padding-block: 0.5rem;
-    display: flex;
-    align-items: center;
-  }
-
-  .navbar {
-    width: 100%;
-    padding-inline: 1rem;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    font-family: var(--font-sans);
-  }
-
-  .navbar-brand-group {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    min-width: 0;
-  }
-
-  .navbar-brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.55rem;
-    color: var(--navbar-text);
-    text-decoration: none;
-    font-family: var(--font-heading);
-    font-size: 1.25rem;
-    font-weight: 500;
-    line-height: 1.5;
-    padding-block: 0.3125rem;
-    white-space: nowrap;
-    letter-spacing: -0.01em;
-  }
-
-  .navbar-brand:hover {
-    color: var(--navbar-hover);
-    text-decoration: none;
-  }
-
-  .navbar-logo {
-    max-height: 28px;
-    width: auto;
-  }
-
-  :global([data-theme='light']) .logo-dark {
-    display: none;
-  }
-
-  :global([data-theme='dark']) .logo-light {
-    display: none;
-  }
-
-  .brand-sep {
-    color: var(--navbar-text);
-    opacity: 0.5;
-    font-size: 0.95rem;
-  }
-
-  .subdomain-pill {
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
-    font-weight: 500;
-    color: var(--navbar-hover);
-    background-color: rgba(255, 255, 255, 0.1);
-    padding: 0.16rem 0.55rem;
-    border-radius: var(--radius-pill);
-    text-decoration: none;
-    transition: background-color var(--transition-tactile), color var(--transition-tactile);
-  }
-
-  .subdomain-pill:hover {
-    background-color: rgba(255, 255, 255, 0.18);
-    color: var(--navbar-active);
-    text-decoration: none;
-  }
-
-  .navbar-tools {
-    display: flex;
-    align-items: center;
-    gap: 0.35rem;
-  }
-
-  .tool-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 2rem;
-    height: 2rem;
-    background: transparent;
-    border: none;
-    border-radius: var(--radius-md);
-    color: var(--navbar-text);
-    cursor: pointer;
-    text-decoration: none;
-    transition: color var(--transition-tactile), background-color var(--transition-tactile);
-  }
-
-  .tool-btn:hover {
-    color: var(--navbar-hover);
-    background-color: rgba(255, 255, 255, 0.08);
-  }
-
-  :global([data-theme='light']) .icon-sun {
-    display: none;
-  }
-
-  :global([data-theme='dark']) .icon-moon {
-    display: none;
-  }
-
-  .site-main {
-    flex: 1;
-    padding-block: clamp(1.75rem, 4vw, 3rem);
-  }
-
-  /* Footer aligned with kutzen.org .nav-footer */
-  .site-footer {
-    background-color: var(--footer-bg);
-    border-top: 1px solid var(--border-subtle);
-    color: var(--footer-text);
-    font-family: var(--font-sans);
-    font-size: var(--text-sm);
-    margin-top: 3rem;
-  }
-
-  .nav-footer {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1rem;
-    min-height: 3.75rem;
-    padding-block: 1rem;
-  }
-
-  .nav-footer-left p {
-    margin: 0;
-  }
-
-  .nav-footer-left a {
-    color: var(--accent-text);
-  }
-
-  .nav-footer-center {
-    display: flex;
-    align-items: center;
-    gap: 0.35rem;
-  }
-
-  .footer-icon {
-    color: var(--footer-icon);
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0.35rem;
-    text-decoration: none;
-    border-radius: var(--radius-md);
-    transition: color var(--transition-tactile);
-  }
-
-  .footer-icon:hover {
-    color: var(--footer-icon-hover);
-    text-decoration: none;
-  }
-
-  .footer-items {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    gap: 1rem;
-  }
-
-  .footer-items a {
-    color: var(--footer-text);
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-  }
-
-  .footer-items a:hover {
-    color: var(--footer-icon-hover);
-    text-decoration: none;
-  }
-
-  @media (max-width: 767.98px) {
-    .site-header {
-      padding-block: 0.5rem;
-    }
-
-    .navbar {
-      flex-wrap: wrap;
-      gap: 0.5rem 1rem;
-    }
-
-    .nav-footer {
-      flex-direction: column;
-      text-align: center;
-    }
-  }
-</style>

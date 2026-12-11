@@ -1,0 +1,228 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import MediaCard from '../../components/MediaCard.astro';
+import FilterBar from '../../components/FilterBar.astro';
+
+const items = await getCollection('shows', ({ data }) => data.publish);
+const sorted = [...items].sort((a, b) => (b.data.rating ?? 0) - (a.data.rating ?? 0));
+const currentlyWatching = sorted.filter((s) => s.data.status === 'watching');
+const favorites = sorted.filter((s) => s.data.favorite);
+const completedCount = sorted.filter((s) => s.data.status === 'completed').length;
+
+const allTags = Array.from(
+  new Set(sorted.flatMap((item) => item.data.tags))
+).sort((a, b) => a.localeCompare(b));
+
+const STATUS_LABELS: Record<string, string> = {
+  watching: 'Watching',
+  completed: 'Completed',
+  'plan-to-watch': 'Plan to Watch',
+  dropped: 'Dropped',
+};
+
+const statusOptions = [
+  { value: 'watching', label: 'Watching' },
+  { value: 'completed', label: 'Completed' },
+  { value: 'plan-to-watch', label: 'Plan to Watch' },
+  { value: 'dropped', label: 'Dropped' },
+];
+---
+
+<BaseLayout
+  title="Shows — shelf.kutzen.org"
+  description="Shows watched and notes."
+>
+  <div class="container">
+    <section class="hero">
+      <h1 class="hero-title">Shows</h1>
+      <dl class="hero-stats">
+        <div class="stat-item">
+          <dt>On the shelf</dt>
+          <dd>{sorted.length}</dd>
+        </div>
+        <div class="stat-item">
+          <dt>Completed</dt>
+          <dd>{completedCount}</dd>
+        </div>
+        <div class="stat-item">
+          <dt>Watching</dt>
+          <dd>{currentlyWatching.length}</dd>
+        </div>
+        <div class="stat-item">
+          <dt>Favorites</dt>
+          <dd>{favorites.length}</dd>
+        </div>
+      </dl>
+    </section>
+
+    {currentlyWatching.length > 0 && (
+      <section class="shelf-section" aria-labelledby="heading-watching">
+        <div class="section-header">
+          <h2 id="heading-watching" class="section-title">Currently Watching</h2>
+        </div>
+        <div class="compact-grid">
+          {currentlyWatching.map((item, idx) => (
+            <MediaCard
+              href={`/shows/${item.id}/`}
+              title={item.data.title}
+              subtitle={item.data.studio}
+              status={item.data.status}
+              statusLabel={STATUS_LABELS[item.data.status] ?? item.data.status}
+              rating={item.data.rating}
+              favorite={item.data.favorite}
+              growth={item.data.growth}
+              tldr={item.data.tldr}
+              cover={item.data.cover}
+              coverColor={item.data.coverColor}
+              tags={item.data.tags}
+              aspect="poster"
+              compact
+              eager={idx < 3}
+            />
+          ))}
+        </div>
+      </section>
+    )}
+
+    {favorites.length > 0 && (
+      <section class="shelf-section" aria-labelledby="heading-favorites">
+        <div class="section-header">
+          <h2 id="heading-favorites" class="section-title">Favorites</h2>
+        </div>
+        <div class="media-grid">
+          {favorites.map((item, idx) => (
+            <MediaCard
+              href={`/shows/${item.id}/`}
+              title={item.data.title}
+              subtitle={item.data.studio}
+              status={item.data.status}
+              statusLabel={STATUS_LABELS[item.data.status] ?? item.data.status}
+              rating={item.data.rating}
+              favorite={item.data.favorite}
+              growth={item.data.growth}
+              tldr={item.data.tldr}
+              cover={item.data.cover}
+              coverColor={item.data.coverColor}
+              tags={item.data.tags}
+              aspect="poster"
+              eager={currentlyWatching.length === 0 && idx < 4}
+            />
+          ))}
+        </div>
+      </section>
+    )}
+
+    <section class="shelf-section" aria-labelledby="heading-full-shelf">
+      <div class="section-header">
+        <h2 id="heading-full-shelf" class="section-title">Full Shelf</h2>
+      </div>
+
+      {sorted.length === 0 ? (
+        <p class="empty-state">No show entries yet.</p>
+      ) : (
+        <>
+          <FilterBar tags={allTags} totalCount={sorted.length} statusOptions={statusOptions} />
+
+          <div class="media-grid" data-filterable-shelf>
+            {sorted.map((item, idx) => (
+              <MediaCard
+                href={`/shows/${item.id}/`}
+                title={item.data.title}
+                subtitle={item.data.studio}
+                status={item.data.status}
+                statusLabel={STATUS_LABELS[item.data.status] ?? item.data.status}
+                rating={item.data.rating}
+                favorite={item.data.favorite}
+                growth={item.data.growth}
+                tldr={item.data.tldr}
+                cover={item.data.cover}
+                coverColor={item.data.coverColor}
+                tags={item.data.tags}
+                aspect="poster"
+                eager={currentlyWatching.length === 0 && favorites.length === 0 && idx < 4}
+              />
+            ))}
+          </div>
+
+          <p id="shelf-empty-state" class="empty-state" hidden>
+            No matching shows.
+          </p>
+        </>
+      )}
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .hero {
+    padding-bottom: 2.25rem;
+    margin-bottom: 2.5rem;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .hero-title {
+    font-family: var(--font-heading);
+    font-size: var(--text-3xl);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    margin: 0 0 1.25rem;
+  }
+  .hero-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem 2.5rem;
+    margin: 0;
+  }
+  .stat-item {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .stat-item dt {
+    font-family: var(--font-sans);
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+  }
+  .stat-item dd {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: var(--text-2xl);
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+  .shelf-section {
+    margin-bottom: 3rem;
+  }
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+  }
+  .section-title {
+    font-family: var(--font-heading);
+    font-size: var(--text-xl);
+    font-weight: 600;
+    margin: 0;
+  }
+  .compact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 1rem;
+  }
+  .media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+    gap: 1.5rem;
+  }
+  .empty-state {
+    padding: 2rem;
+    background-color: var(--bg-surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius-lg);
+    color: var(--text-secondary);
+  }
+</style>

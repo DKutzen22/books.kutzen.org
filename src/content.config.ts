@@ -44,4 +44,56 @@ const books = defineCollection({
     }),
 });
 
-export const collections = { books };
+const shows = defineCollection({
+  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/shows' }),
+  schema: z.object({
+    title: z.string(),
+    studio: emptyToUndefined(z.string().optional()),
+    episodes: emptyToUndefined(z.number().int().positive().optional()),
+    year: emptyToUndefined(z.number().int().optional()),
+    status: z.enum(['watching', 'completed', 'plan-to-watch', 'dropped']).default('completed'),
+    rating: emptyToUndefined(z.number().min(1).max(5).optional()),
+    favorite: z.boolean().default(false),
+    publish: z.boolean().default(false),
+    growth: z.enum(['seedling', 'budding', 'evergreen']).default('seedling'),
+    dateStarted: emptyToUndefined(z.coerce.date().optional()),
+    dateFinished: emptyToUndefined(z.coerce.date().optional()),
+    tldr: emptyToUndefined(z.string().optional()),
+    cover: emptyToUndefined(z.string().optional()),
+    coverColor: emptyToUndefined(
+      z
+        .string()
+        .regex(/^#[0-9a-fA-F]{3,8}$/, 'coverColor must be a hex color')
+        .optional()
+    ),
+    tags: z.array(z.string()).default([]),
+  }),
+});
+
+const music = defineCollection({
+  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/music' }),
+  schema: z.object({
+    title: z.string(),
+    artist: z.string(),
+    album: emptyToUndefined(z.string().optional()),
+    releaseType: z.enum(['album', 'ep', 'single', 'song', 'soundtrack', 'live']).default('album'),
+    year: emptyToUndefined(z.number().int().optional()),
+    status: z.enum(['listening', 'completed', 'want-to-listen']).default('completed'),
+    rating: emptyToUndefined(z.number().min(1).max(5).optional()),
+    favorite: z.boolean().default(false),
+    publish: z.boolean().default(false),
+    growth: z.enum(['seedling', 'budding', 'evergreen']).default('seedling'),
+    dateListened: emptyToUndefined(z.coerce.date().optional()),
+    tldr: emptyToUndefined(z.string().optional()),
+    cover: emptyToUndefined(z.string().optional()),
+    coverColor: emptyToUndefined(
+      z
+        .string()
+        .regex(/^#[0-9a-fA-F]{3,8}$/, 'coverColor must be a hex color')
+        .optional()
+    ),
+    tags: z.array(z.string()).default([]),
+  }),
+});
+
+export const collections = { books, shows, music };

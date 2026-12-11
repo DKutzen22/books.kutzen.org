@@ -1,9 +1,9 @@
 ---
 import { getCollection, render, type CollectionEntry } from 'astro:content';
-import BaseLayout from '../layouts/BaseLayout.astro';
-import GrowthBadge from '../components/GrowthBadge.astro';
-import { resolveBookCover } from '../utils/covers';
-import { resolveBookMeta, STATUS_LABELS } from '../utils/bookMeta';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import GrowthBadge from '../../components/GrowthBadge.astro';
+import { resolveBookCover } from '../../utils/covers';
+import { resolveBookMeta, STATUS_LABELS } from '../../utils/bookMeta';
 
 export async function getStaticPaths() {
   const books = await getCollection('books', ({ data }) => data.publish);
@@ -89,14 +89,14 @@ const pageDescription = cleanTldr || `Reading notes and review for ${title} by $
 ---
 
 <BaseLayout
-  title={`${title} by ${author} — books.kutzen.org`}
+  title={`${title} by ${author} — shelf.kutzen.org`}
   description={pageDescription}
   ogImage={resolvedCover}
   ogType="article"
 >
   <article class="container book-page">
     <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="/" class="back-link">← Back to Bookshelf</a>
+      <a href="/books/" class="back-link">← Back to Bookshelf</a>
     </nav>
 
     <header class="book-header">
@@ -218,7 +218,7 @@ const pageDescription = cleanTldr || `Reading notes and review for ${title} by $
         <div class="series-nav-header">More in {series}</div>
         <div class="series-nav-links">
           {prevBook ? (
-            <a href={`/${prevBook.id}/`} class="series-nav-link series-prev">
+            <a href={`/books/${prevBook.id}/`} class="series-nav-link series-prev">
               <span class="series-nav-dir">
                 ← Previous{prevBook.seriesNumber !== undefined ? ` (#${prevBook.seriesNumber})` : ''}
               </span>
@@ -228,7 +228,7 @@ const pageDescription = cleanTldr || `Reading notes and review for ${title} by $
             <span />
           )}
           {nextBook && (
-            <a href={`/${nextBook.id}/`} class="series-nav-link series-next">
+            <a href={`/books/${nextBook.id}/`} class="series-nav-link series-next">
               <span class="series-nav-dir">
                 Next{nextBook.seriesNumber !== undefined ? ` (#${nextBook.seriesNumber})` : ''} →
               </span>

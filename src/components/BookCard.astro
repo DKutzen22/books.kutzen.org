@@ -43,7 +43,7 @@ const hasHalf = rating ? rating - fullStars >= 0.5 : false;
   data-favorite={favorite ? 'true' : 'false'}
   data-tags={JSON.stringify(tags)}
 >
-  <a href={`/${book.id}/`} class="card-link">
+  <a href={`/books/${book.id}/`} class="card-link">
     <div class="cover-stage">
       {resolvedCover ? (
         <Image

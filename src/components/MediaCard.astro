@@ -1,0 +1,295 @@
+---
+import GrowthBadge from './GrowthBadge.astro';
+
+export interface Props {
+  href: string;
+  title: string;
+  subtitle?: string;
+  status: string;
+  statusLabel?: string;
+  rating?: number;
+  favorite?: boolean;
+  growth?: 'seedling' | 'budding' | 'evergreen';
+  tldr?: string;
+  cover?: string;
+  coverColor?: string;
+  tags?: string[];
+  aspect?: 'poster' | 'square';
+  compact?: boolean;
+  eager?: boolean;
+}
+
+const {
+  href,
+  title,
+  subtitle,
+  status,
+  statusLabel = status,
+  rating,
+  favorite = false,
+  growth,
+  tldr,
+  cover,
+  coverColor = '#2c3e50',
+  tags = [],
+  aspect = 'poster',
+  compact = false,
+  eager = false,
+} = Astro.props;
+
+const resolvedCover = cover?.trim();
+const fullStars = rating ? Math.floor(rating) : 0;
+const hasHalf = rating ? rating - fullStars >= 0.5 : false;
+---
+
+<article
+  class:list={['media-card', { 'media-card--compact': compact }]}
+  data-status={status}
+  data-rating={rating ?? 0}
+  data-favorite={favorite ? 'true' : 'false'}
+  data-tags={JSON.stringify(tags)}
+>
+  <a href={href} class="media-link">
+    <div class:list={['cover-stage', `cover-stage--${aspect}`]}>
+      {resolvedCover ? (
+        <img
+          src={resolvedCover}
+          alt={`Cover of ${title}`}
+          class="cover-image"
+          loading={eager ? 'eager' : 'lazy'}
+          fetchpriority={eager ? 'high' : undefined}
+          decoding="async"
+        />
+      ) : (
+        <div class="cover-fallback" style={`--cover-color: ${coverColor};`} aria-hidden="true" />
+      )}
+      {favorite && (
+        <span class="favorite-ribbon" title="Favorite" aria-label="Favorite">
+          ★
+        </span>
+      )}
+    </div>
+
+    <div class="media-body">
+      <div class="media-top">
+        <span class="status-pill">{statusLabel}</span>
+        {growth && <GrowthBadge stage={growth} />}
+      </div>
+
+      <h3 class="media-title">{title}</h3>
+      {subtitle && <p class="media-sub">{subtitle}</p>}
+
+      {rating !== undefined && (
+        <div class="media-rating" aria-label={`Rated ${rating} out of 5`}>
+          <span class="stars" aria-hidden="true">
+            {Array.from({ length: 5 }).map((_, i) => {
+              if (i < fullStars) return <span class="star filled">★</span>;
+              if (i === fullStars && hasHalf) return <span class="star half">★</span>;
+              return <span class="star empty">★</span>;
+            })}
+          </span>
+          <span class="rating-num">{rating}/5</span>
+        </div>
+      )}
+
+      {tldr && !compact && <p class="media-tldr">{tldr}</p>}
+
+      {tags.length > 0 && !compact && (
+        <ul class="media-tags" aria-label="Tags">
+          {tags.map((tag) => (
+            <li class="tag-chip">#{tag}</li>
+          ))}
+        </ul>
+      )}
+    </div>
+  </a>
+</article>
+
+<style>
+  .media-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+    overflow: hidden;
+    transition:
+      transform var(--transition-tactile),
+      box-shadow var(--transition-tactile),
+      border-color var(--transition-tactile);
+  }
+
+  .media-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card-hover);
+    border-color: var(--accent);
+  }
+
+  .media-card[hidden] {
+    display: none;
+  }
+
+  .media-link {
+    display: flex;
+    flex-direction: column;
+    color: inherit;
+    text-decoration: none;
+    height: 100%;
+  }
+
+  .media-card--compact .media-link {
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .cover-stage {
+    position: relative;
+    background-color: var(--bg-surface);
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+
+  .cover-stage--poster {
+    aspect-ratio: 2 / 3;
+  }
+
+  .cover-stage--square {
+    aspect-ratio: 1 / 1;
+  }
+
+  .media-card--compact .cover-stage {
+    width: 84px;
+    aspect-ratio: auto;
+    min-height: 112px;
+  }
+
+  .cover-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .cover-fallback {
+    width: 100%;
+    height: 100%;
+    background-color: var(--cover-color, #2c3e50);
+  }
+
+  .favorite-ribbon {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    width: 1.55rem;
+    height: 1.55rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-pill);
+    background-color: var(--accent-ochre);
+    color: #1b1b1b;
+    font-size: 0.8rem;
+    line-height: 1;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  }
+
+  .media-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    padding: 1.05rem 1.15rem;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .media-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .status-pill {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    color: var(--accent-text);
+    background-color: var(--accent-soft);
+    padding: 0.12rem 0.5rem;
+    border-radius: var(--radius-pill);
+  }
+
+  .media-title {
+    font-family: var(--font-heading);
+    font-size: 1.18rem;
+    font-weight: 600;
+    line-height: 1.25;
+    margin: 0.15rem 0 0;
+    color: var(--text-primary);
+  }
+
+  .media-card--compact .media-title {
+    font-size: 1.05rem;
+  }
+
+  .media-sub {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+  }
+
+  .media-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: var(--text-sm);
+  }
+
+  .stars {
+    display: inline-flex;
+    letter-spacing: 0.04em;
+  }
+
+  .star.filled {
+    color: var(--accent-ochre);
+  }
+
+  .star.half {
+    color: var(--accent-ochre);
+    opacity: 0.6;
+  }
+
+  .star.empty {
+    color: var(--border-strong);
+  }
+
+  .rating-num {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+  }
+
+  .media-tldr {
+    margin: 0.15rem 0 0;
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+    line-height: 1.5;
+  }
+
+  .media-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    list-style: none;
+    padding: 0;
+    margin: auto 0 0;
+    padding-top: 0.35rem;
+  }
+
+  .tag-chip {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-pill);
+    padding: 0.1rem 0.45rem;
+  }
+</style>

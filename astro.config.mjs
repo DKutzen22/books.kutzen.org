@@ -4,6 +4,6 @@ import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://books.kutzen.org',
+  site: 'https://shelf.kutzen.org',
   integrations: [mdx(), sitemap()],
 });

@@ -1,0 +1,158 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import GrowthBadge from '../../components/GrowthBadge.astro';
+
+export async function getStaticPaths() {
+  const items = await getCollection('shows', ({ data }) => data.publish);
+  return items.map((item) => ({
+    params: { slug: item.id },
+    props: { item },
+  }));
+}
+
+export interface Props {
+  item: CollectionEntry<'shows'>;
+}
+
+const { item } = Astro.props;
+const { Content } = await render(item);
+const { title, studio, episodes, year, status, rating, growth, tldr, cover, coverColor = '#1b263b', tags } = item.data;
+const resolvedCover = cover?.trim() || undefined;
+---
+
+<BaseLayout
+  title={`${title} — Shows — shelf.kutzen.org`}
+  description={tldr || `Notes on ${title}.`}
+  ogImage={resolvedCover}
+  ogType="article"
+>
+  <article class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/shows/">← Back to Shows</a>
+    </nav>
+
+    <header class="entry-header">
+      <div class="cover-column">
+        {resolvedCover ? (
+          <img
+            src={resolvedCover}
+            alt={`Cover of ${title}`}
+            class="cover-image"
+            decoding="async"
+          />
+        ) : (
+          <div class="cover-fallback" style={`--cover-color: ${coverColor};`} aria-hidden="true" />
+        )}
+      </div>
+
+      <div class="entry-info">
+        <div class="entry-meta">
+          <span class="status-pill">{status}</span>
+          {growth && <GrowthBadge stage={growth} />}
+          {rating !== undefined && <span class="rating-pill">★ {rating}/5</span>}
+        </div>
+        <h1 class="entry-title">{title}</h1>
+        <p class="entry-sub">
+          {[studio, year, episodes ? `${episodes} eps` : null].filter(Boolean).join(' · ')}
+        </p>
+        {tldr && <p class="entry-tldr">{tldr}</p>}
+        {tags.length > 0 && (
+          <ul class="tag-list">
+            {tags.map((tag) => (
+              <li>#{tag}</li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </header>
+
+    <div class="prose">
+      <Content />
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .breadcrumb {
+    margin-bottom: 1.5rem;
+  }
+  .entry-header {
+    display: grid;
+    grid-template-columns: minmax(0, 210px) minmax(0, 1fr);
+    gap: 1.75rem;
+    align-items: start;
+    padding-bottom: 1.75rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .cover-column {
+    aspect-ratio: 2 / 3;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-cover);
+    background-color: var(--bg-surface);
+  }
+  .cover-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .cover-fallback {
+    width: 100%;
+    height: 100%;
+    background-color: var(--cover-color, #1b263b);
+  }
+  @media (max-width: 640px) {
+    .entry-header {
+      grid-template-columns: 1fr;
+    }
+    .cover-column {
+      max-width: 210px;
+    }
+  }
+  .entry-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+  .status-pill,
+  .rating-pill {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    color: var(--accent-text);
+    background-color: var(--accent-soft);
+    padding: 0.15rem 0.55rem;
+    border-radius: var(--radius-pill);
+  }
+  .entry-title {
+    font-family: var(--font-heading);
+    font-size: var(--text-3xl);
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin: 0;
+  }
+  .entry-sub {
+    color: var(--text-secondary);
+    margin: 0.35rem 0 0;
+  }
+  .entry-tldr {
+    color: var(--text-secondary);
+    font-size: var(--text-lg);
+    margin: 0.75rem 0 0;
+  }
+  .tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    list-style: none;
+    padding: 0;
+    margin: 0.85rem 0 0;
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+  }
+</style>
