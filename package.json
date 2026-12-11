@@ -1,12 +1,15 @@
 {
   "name": "books.kutzen.org",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Personal editorial bookshelf and reading notes hub for books.kutzen.org",
   "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "fetch-covers": "node scripts/fetch-covers.mjs",
     "fetch-metadata": "node scripts/fetch-metadata.mjs",
+    "predev": "npm run fetch-covers && npm run fetch-metadata",
     "prebuild": "npm run fetch-covers && npm run fetch-metadata",
     "dev": "astro dev",
     "start": "astro dev",

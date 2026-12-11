@@ -2,28 +2,40 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
+// Coerce blank/null YAML values (e.g., `year:` or `pages:`) to undefined so
+// optional fields don't fail validation or coerce `null` dates to 1970-01-01.
+const emptyToUndefined = <T extends z.ZodType>(schema: T) =>
+  z.preprocess((val) => (val === null || val === '' ? undefined : val), schema);
+
 const books = defineCollection({
   loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/books' }),
   schema: z
     .object({
-      title: z.string().optional(),
-      subtitle: z.string().optional(),
-      author: z.string().optional(),
+      // Either `isbn` (which auto-populates title/author via prebuild/predev)
+      // or both `title` and `author` must be provided (enforced by `.refine` below).
+      title: emptyToUndefined(z.string().optional()),
+      subtitle: emptyToUndefined(z.string().optional()),
+      author: emptyToUndefined(z.string().optional()),
       status: z.enum(['reading', 'finished', 'want-to-read', 'abandoned']).default('finished'),
-      rating: z.number().min(1).max(5).optional(),
+      rating: emptyToUndefined(z.number().min(1).max(5).optional()),
       favorite: z.boolean().default(false),
       publish: z.boolean().default(false),
       growth: z.enum(['seedling', 'budding', 'evergreen']).default('seedling'),
-      dateStarted: z.coerce.date().optional(),
-      dateFinished: z.coerce.date().optional(),
-      tldr: z.string().optional(),
-      cover: z.string().optional(),
-      coverColor: z.string().optional(),
+      dateStarted: emptyToUndefined(z.coerce.date().optional()),
+      dateFinished: emptyToUndefined(z.coerce.date().optional()),
+      tldr: emptyToUndefined(z.string().optional()),
+      cover: emptyToUndefined(z.string().optional()),
+      coverColor: emptyToUndefined(
+        z
+          .string()
+          .regex(/^#[0-9a-fA-F]{3,8}$/, 'coverColor must be a hex color')
+          .optional()
+      ),
       tags: z.array(z.string()).default([]),
-      isbn: z.string().optional(),
-      publisher: z.string().optional(),
-      year: z.number().int().optional(),
-      pages: z.number().int().optional(),
+      isbn: emptyToUndefined(z.string().optional()),
+      publisher: emptyToUndefined(z.string().optional()),
+      year: emptyToUndefined(z.number().int().optional()),
+      pages: emptyToUndefined(z.number().int().optional()),
     })
     .refine((data) => Boolean(data.isbn?.trim() || (data.title?.trim() && data.author?.trim())), {
       message: 'Provide either an isbn or both title and author.',

@@ -2,7 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import GrowthBadge from './GrowthBadge.astro';
 import { resolveBookCover } from '../utils/covers';
-import { resolveBookMeta } from '../utils/bookMeta';
+import { resolveBookMeta, STATUS_LABELS } from '../utils/bookMeta';
 
 export interface Props {
   book: CollectionEntry<'books'>;
@@ -26,12 +26,7 @@ const { title, author } = resolveBookMeta(book);
 
 const resolvedCover = resolveBookCover(cover, isbn);
 
-const statusLabels: Record<string, string> = {
-  reading: 'Reading',
-  finished: 'Finished',
-  'want-to-read': 'Want to Read',
-  abandoned: 'Abandoned',
-};
+const statusLabel = status === 'reading' ? 'Reading' : (STATUS_LABELS[status] ?? status);
 
 const fullStars = rating ? Math.floor(rating) : 0;
 const hasHalf = rating ? rating - fullStars >= 0.5 : false;
@@ -42,9 +37,9 @@ const hasHalf = rating ? rating - fullStars >= 0.5 : false;
   data-status={status}
   data-rating={rating ?? 0}
   data-favorite={favorite ? 'true' : 'false'}
-  data-tags={tags.join(',')}
+  data-tags={JSON.stringify(tags)}
 >
-  <a href={`/${book.id}/`} class="card-link" aria-label={`${title} by ${author}`}>
+  <a href={`/${book.id}/`} class="card-link">
     <div class="cover-stage">
       {resolvedCover ? (
         <img
@@ -52,6 +47,7 @@ const hasHalf = rating ? rating - fullStars >= 0.5 : false;
           alt={`Cover of ${title}`}
           class="cover-image"
           loading="lazy"
+          decoding="async"
         />
       ) : (
         <div class="cover-cloth" style={`--cloth-color: ${coverColor};`} aria-hidden="true">
@@ -68,7 +64,7 @@ const hasHalf = rating ? rating - fullStars >= 0.5 : false;
 
     <div class="card-body">
       <div class="card-meta-top">
-        <span class={`status-pill status-${status}`}>{statusLabels[status] ?? status}</span>
+        <span class={`status-pill status-${status}`}>{statusLabel}</span>
         {growth && <GrowthBadge stage={growth} />}
       </div>
 

@@ -54,7 +54,7 @@ const currentYear = new Date().getFullYear();
     <meta name="twitter:description" content={description} />
     {resolvedOgImage && <meta name="twitter:image" content={resolvedOgImage} />}
 
-    <!-- Prevent light/dark flash before paint -->
+    <!-- Inline so theme is applied synchronously before first paint (prevents light/dark flash) -->
     <script is:inline>
       (() => {
         try {
@@ -77,6 +77,7 @@ const currentYear = new Date().getFullYear();
     />
   </head>
   <body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
     <header class="site-header">
       <nav class="navbar navbar-container" aria-label="Site navigation">
         <div class="navbar-brand-group">
@@ -86,7 +87,13 @@ const currentYear = new Date().getFullYear();
             <span class="navbar-title">Dalton Kutzen</span>
           </a>
           <span class="brand-sep" aria-hidden="true">/</span>
-          <a href="/" class="subdomain-pill" aria-current="page">books</a>
+          <a
+            href="/"
+            class="subdomain-pill"
+            aria-current={Astro.url.pathname === '/' ? 'page' : undefined}
+          >
+            books
+          </a>
         </div>
 
         <div class="navbar-tools">
@@ -137,7 +144,7 @@ const currentYear = new Date().getFullYear();
       </nav>
     </header>
 
-    <main class="site-main">
+    <main id="main-content" class="site-main">
       <slot />
     </main>
 
@@ -274,8 +281,7 @@ const currentYear = new Date().getFullYear();
     min-width: 0;
   }
 
-  .navbar-brand,
-  .site-brand {
+  .navbar-brand {
     display: inline-flex;
     align-items: center;
     gap: 0.55rem;
@@ -290,13 +296,7 @@ const currentYear = new Date().getFullYear();
     letter-spacing: -0.01em;
   }
 
-  .site-nav a {
-    padding: 0.5rem 0.75rem;
-    line-height: 1.5;
-  }
-
-  .navbar-brand:hover,
-  .site-brand:hover {
+  .navbar-brand:hover {
     color: var(--navbar-hover);
     text-decoration: none;
   }

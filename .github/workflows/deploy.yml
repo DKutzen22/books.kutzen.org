@@ -4,7 +4,14 @@ on:
   push:
     branches:
       - main
+  pull_request:
+    branches:
+      - main
   workflow_dispatch:
+
+concurrency:
+  group: pages-deploy-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build-and-deploy:
@@ -20,19 +27,33 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version-file: ".nvmrc"
           cache: "npm"
 
       - name: Install dependencies
         run: npm ci
 
+      - name: Restore ISBN cover and metadata cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            public/covers
+            src/data/isbn-metadata.json
+          key: isbn-cache-${{ hashFiles('src/content/books/**') }}
+          restore-keys: |
+            isbn-cache-
+
+      - name: Fetch missing ISBN covers & metadata
+        run: npm run fetch-covers && npm run fetch-metadata
+
       - name: Typecheck
         run: npm run check
 
       - name: Build static site
-        run: npm run build
+        run: npx astro build
 
       - name: Deploy to Cloudflare Pages
+        if: github.event_name != 'pull_request'
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}

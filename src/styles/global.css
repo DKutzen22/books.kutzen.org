@@ -15,7 +15,7 @@
   /* Text & Ink */
   --text-primary: #212529;
   --text-secondary: #495057;
-  --text-muted: rgba(33, 37, 41, 0.72);
+  --text-muted: #596068;
 
   /* Borders */
   --border-subtle: #dee2e6;
@@ -25,6 +25,8 @@
   --accent: #18bc9c;
   --accent-hover: #087c65;
   --accent-text: #087c65;
+  --accent-pill-bg: #087c65;
+  --accent-pill-text: #ffffff;
   --accent-soft: rgba(24, 188, 156, 0.12);
   --accent-ochre: #d9b86c;
   --accent-ochre-text: #856404;
@@ -36,7 +38,7 @@
   --navbar-hover: #8cdece;
   --navbar-active: #ffffff;
   --footer-bg: #ffffff;
-  --footer-text: #757575;
+  --footer-text: #596068;
   --footer-icon: #263746;
   --footer-icon-hover: #087c65;
 
@@ -58,7 +60,7 @@
   /* Text & Ink */
   --text-primary: #ffffff;
   --text-secondary: #dee2e6;
-  --text-muted: rgba(255, 255, 255, 0.72);
+  --text-muted: #b0b0b0;
 
   /* Borders */
   --border-subtle: #3b3b3b;
@@ -68,6 +70,8 @@
   --accent: #00bc8c;
   --accent-hover: #7ee2c0;
   --accent-text: #7ee2c0;
+  --accent-pill-bg: #7ee2c0;
+  --accent-pill-text: #1b1b1b;
   --accent-soft: rgba(0, 188, 140, 0.16);
   --accent-ochre: #d9b86c;
   --accent-ochre-text: #ebd18d;
@@ -79,7 +83,7 @@
   --navbar-hover: #7ee2c0;
   --navbar-active: #ffffff;
   --footer-bg: #222222;
-  --footer-text: #8a8a8a;
+  --footer-text: #a3a3a3;
   --footer-icon: #eeeeee;
   --footer-icon-hover: #7ee2c0;
 
@@ -200,6 +204,25 @@ a:hover {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0.5rem;
+  z-index: 100;
+  padding: 0.5rem 0.9rem;
+  background-color: var(--accent-pill-bg);
+  color: var(--accent-pill-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 0.75rem;
 }
 
 /* Prose Styles (Long-form Book Notes & Reviews) */

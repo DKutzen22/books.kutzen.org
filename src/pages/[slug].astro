@@ -3,7 +3,7 @@ import { getCollection, render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GrowthBadge from '../components/GrowthBadge.astro';
 import { resolveBookCover } from '../utils/covers';
-import { resolveBookMeta } from '../utils/bookMeta';
+import { resolveBookMeta, STATUS_LABELS } from '../utils/bookMeta';
 
 export async function getStaticPaths() {
   const books = await getCollection('books', ({ data }) => data.publish);
@@ -36,6 +36,7 @@ const {
 
 const { title, subtitle, author, publisher, year, pages } = resolveBookMeta(book);
 
+// Use UTC so YYYY-MM-DD frontmatter dates (parsed at UTC midnight) don't shift by a day in local timezones.
 const formatDate = (d?: Date) =>
   d
     ? d.toLocaleDateString('en-US', {
@@ -46,18 +47,14 @@ const formatDate = (d?: Date) =>
       })
     : null;
 
-const statusLabels: Record<string, string> = {
-  reading: 'Currently Reading',
-  finished: 'Finished',
-  'want-to-read': 'Want to Read',
-  abandoned: 'Abandoned',
-};
 const resolvedCover = resolveBookCover(cover, isbn);
+const cleanTldr = tldr?.trim();
+const pageDescription = cleanTldr || `Reading notes and review for ${title} by ${author}.`;
 ---
 
 <BaseLayout
   title={`${title} by ${author} — books.kutzen.org`}
-  description={tldr ?? `Reading notes and review for ${title} by ${author}.`}
+  description={pageDescription}
   ogImage={resolvedCover}
   ogType="article"
 >
@@ -74,6 +71,7 @@ const resolvedCover = resolveBookCover(cover, isbn);
               src={resolvedCover}
               alt={`Cover of ${title}`}
               class="cover-image"
+              decoding="async"
             />
           ) : (
             <div class="cover-cloth" style={`--cloth-color: ${coverColor};`}>
@@ -89,7 +87,7 @@ const resolvedCover = resolveBookCover(cover, isbn);
 
       <div class="meta-column">
         <div class="badges-row">
-          <span class={`status-pill status-${status}`}>{statusLabels[status] ?? status}</span>
+          <span class={`status-pill status-${status}`}>{STATUS_LABELS[status] ?? status}</span>
           {growth && <GrowthBadge stage={growth} />}
           {favorite && <span class="fav-pill">★ Favorite</span>}
         </div>
@@ -108,10 +106,10 @@ const resolvedCover = resolveBookCover(cover, isbn);
           </div>
         )}
 
-        {tldr && (
+        {cleanTldr && (
           <aside class="tldr-box">
             <span class="tldr-label">TL;DR</span>
-            <p class="tldr-text">{tldr}</p>
+            <p class="tldr-text">{cleanTldr}</p>
           </aside>
         )}
 
