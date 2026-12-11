@@ -11,6 +11,8 @@ coverColor: "#375a7f"
 publisher: "Orbit"
 year: 2015
 pages: 693
+tldr: "A story about love and the inevitability of loss."
+tags: [epic-fantasy, hard-magic, free-will-vs-determinism, time-travel, political-intrigue, coming-of-age]
 isbn: "9780316274074"
 ---
 
