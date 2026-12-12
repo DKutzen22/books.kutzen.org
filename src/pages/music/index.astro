@@ -56,6 +56,11 @@ const statusOptions = [
           <dd>{favorites.length}</dd>
         </div>
       </dl>
+      <p class="hero-link">
+        <a href="https://concerts.kutzen.org" target="_blank" rel="noopener noreferrer">
+          upcoming concerts from my favorite artists →
+        </a>
+      </p>
     </section>
 
     {currentlyListening.length > 0 && (
@@ -181,6 +186,18 @@ const statusOptions = [
     flex-wrap: wrap;
     gap: 1.25rem 2.5rem;
     margin: 0;
+  }
+  .hero-link {
+    margin: 1.1rem 0 0;
+    font-size: var(--text-sm);
+  }
+  .hero-link a {
+    color: var(--accent-text);
+    font-weight: 500;
+    text-decoration: none;
+  }
+  .hero-link a:hover {
+    text-decoration: underline;
   }
   .stat-item {
     display: flex;
