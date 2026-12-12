@@ -33,18 +33,20 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Restore ISBN cover and metadata cache
+      - name: Restore cover and metadata cache
         uses: actions/cache@v4
         with:
           path: |
             public/covers
+            src/data/cover-cache.json
             src/data/isbn-metadata.json
-          key: isbn-cache-${{ hashFiles('src/content/books/**') }}
+          key: cover-cache-${{ hashFiles('src/content/**') }}
           restore-keys: |
+            cover-cache-
             isbn-cache-
 
-      - name: Fetch missing ISBN covers & metadata
-        run: npm run fetch-covers && npm run fetch-metadata
+      - name: Fetch covers & metadata
+        run: npm run fetch-covers && npm run cache-covers && npm run fetch-metadata
 
       - name: Typecheck
         run: npm run check

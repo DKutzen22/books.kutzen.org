@@ -83,7 +83,7 @@ const formatDate = (d?: Date) =>
       })
     : null;
 
-const resolvedCover = resolveBookCover(cover, isbn);
+const resolvedCover = resolveBookCover(cover, isbn, book.id);
 const cleanTldr = tldr?.trim();
 const pageDescription = cleanTldr || `Reading notes and review for ${title} by ${author}.`;
 ---

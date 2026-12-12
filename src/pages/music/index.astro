@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import MediaCard from '../../components/MediaCard.astro';
 import FilterBar from '../../components/FilterBar.astro';
+import { resolveCachedCover } from '../../utils/covers';
 
 const items = await getCollection('music', ({ data }) => data.publish);
 const sorted = [...items].sort((a, b) => (b.data.rating ?? 0) - (a.data.rating ?? 0));
@@ -74,7 +75,7 @@ const statusOptions = [
               favorite={item.data.favorite}
               growth={item.data.growth}
               tldr={item.data.tldr}
-              cover={item.data.cover}
+              cover={resolveCachedCover('music', item.id, item.data.cover)}
               coverColor={item.data.coverColor}
               tags={item.data.tags}
               aspect="square"
@@ -103,7 +104,7 @@ const statusOptions = [
               favorite={item.data.favorite}
               growth={item.data.growth}
               tldr={item.data.tldr}
-              cover={item.data.cover}
+              cover={resolveCachedCover('music', item.id, item.data.cover)}
               coverColor={item.data.coverColor}
               tags={item.data.tags}
               aspect="square"
@@ -137,7 +138,7 @@ const statusOptions = [
                 favorite={item.data.favorite}
                 growth={item.data.growth}
                 tldr={item.data.tldr}
-                cover={item.data.cover}
+                cover={resolveCachedCover('music', item.id, item.data.cover)}
                 coverColor={item.data.coverColor}
                 tags={item.data.tags}
                 aspect="square"

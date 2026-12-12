@@ -1,0 +1,832 @@
+{
+  "books/1984": {
+    "sourceUrl": "https://images.isbndb.com/covers/121633482349.jpg",
+    "localPath": "/covers/books/1984.jpg",
+    "updatedAt": "2026-12-12T02:07:40.485Z"
+  },
+  "books/the-licanius-trilogy_the-shadow-of-what-was-lost": {
+    "sourceUrl": "https://images.isbndb.com/covers/16223743482300.jpg",
+    "localPath": "/covers/books/the-licanius-trilogy_the-shadow-of-what-was-lost.jpg",
+    "updatedAt": "2026-12-12T02:07:40.483Z"
+  },
+  "music/1994": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273b56a01f6457ce88ccae1af2e",
+    "localPath": "/covers/music/1994.jpg",
+    "updatedAt": "2026-12-12T02:07:40.544Z"
+  },
+  "music/a-great-work": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2734ab0aa75d0daebd84cadb2e6",
+    "localPath": "/covers/music/a-great-work.jpg",
+    "updatedAt": "2026-12-12T02:07:40.537Z"
+  },
+  "music/a-leith-ross-song": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27322647d82f0f4fb4886bb7f15",
+    "localPath": "/covers/music/a-leith-ross-song.jpg",
+    "updatedAt": "2026-12-12T02:07:40.535Z"
+  },
+  "music/a-little-bit-yours": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273cb61cd04bf6088663d261944",
+    "localPath": "/covers/music/a-little-bit-yours.jpg",
+    "updatedAt": "2026-12-12T02:07:40.524Z"
+  },
+  "music/a-minute": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273b4494fd7b33d68f2173622e8",
+    "localPath": "/covers/music/a-minute.jpg",
+    "updatedAt": "2026-12-12T02:07:40.616Z"
+  },
+  "music/a-thousand-years": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2737f578d3fdfad86ae99447118",
+    "localPath": "/covers/music/a-thousand-years.jpg",
+    "updatedAt": "2026-12-12T02:07:40.626Z"
+  },
+  "music/all-eyes-on-me-song-only": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2737c12adabcf521bea8fdd819f",
+    "localPath": "/covers/music/all-eyes-on-me-song-only.jpg",
+    "updatedAt": "2026-12-12T02:07:40.569Z"
+  },
+  "music/all-in-a-lifetime": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273747635844cbcabc54f4629bf",
+    "localPath": "/covers/music/all-in-a-lifetime.jpg",
+    "updatedAt": "2026-12-12T02:07:40.578Z"
+  },
+  "music/andromeda": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2737a8c734b35a20083ca785799",
+    "localPath": "/covers/music/andromeda.jpg",
+    "updatedAt": "2026-12-12T02:07:40.570Z"
+  },
+  "music/appaloosa-bones": {
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/ef/Gregory_Alan_Isakov_-_Appaloosa_Bones.png/250px-Gregory_Alan_Isakov_-_Appaloosa_Bones.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "localPath": "/covers/music/appaloosa-bones.png",
+    "updatedAt": "2026-12-12T02:07:40.657Z"
+  },
+  "music/at-the-beach-in-every-life": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27349c26270052e1671add569c1",
+    "localPath": "/covers/music/at-the-beach-in-every-life.jpg",
+    "updatedAt": "2026-12-12T02:07:40.612Z"
+  },
+  "music/atlas-i": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273c761387d83c7c615da7008a8",
+    "localPath": "/covers/music/atlas-i.jpg",
+    "updatedAt": "2026-12-12T02:07:40.615Z"
+  },
+  "music/back-from-the-edge": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2738d34e1fc21441df43571faaa",
+    "localPath": "/covers/music/back-from-the-edge.jpg",
+    "updatedAt": "2026-12-12T02:07:40.614Z"
+  },
+  "music/based-on-a-true-story": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273aacd27a096e6e59ff555b46c",
+    "localPath": "/covers/music/based-on-a-true-story.jpg",
+    "updatedAt": "2026-12-12T02:07:40.654Z"
+  },
+  "music/be-here-with-me-now": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273ee167bccdf5c263214b0b2bb",
+    "localPath": "/covers/music/be-here-with-me-now.jpg",
+    "updatedAt": "2026-12-12T02:07:40.660Z"
+  },
+  "music/beautiful-as-you": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273303219360339794b1a7b3bcc",
+    "localPath": "/covers/music/beautiful-as-you.jpg",
+    "updatedAt": "2026-12-12T02:07:40.653Z"
+  },
+  "music/believe": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27300bc5375f3d2eba250026e0b",
+    "localPath": "/covers/music/believe.jpg",
+    "updatedAt": "2026-12-12T02:07:40.654Z"
+  },
+  "music/black-dress": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273c8cc208e9593d19bd762d8a4",
+    "localPath": "/covers/music/black-dress.jpg",
+    "updatedAt": "2026-12-12T02:07:40.682Z"
+  },
+  "music/blame-the-moon": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27362d5a6ac24f90a6d10a65b80",
+    "localPath": "/covers/music/blame-the-moon.jpg",
+    "updatedAt": "2026-12-12T02:07:40.700Z"
+  },
+  "music/blood-harmony-deluxe": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2733e21a8c14f533edf876be407",
+    "localPath": "/covers/music/blood-harmony-deluxe.jpg",
+    "updatedAt": "2026-12-12T02:07:40.694Z"
+  },
+  "music/blue": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273e3c060bdd41fed06a866c494",
+    "localPath": "/covers/music/blue.jpg",
+    "updatedAt": "2026-12-12T02:07:40.705Z"
+  },
+  "music/breathe": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273ab3c1c763b22af14de2e9308",
+    "localPath": "/covers/music/breathe.jpg",
+    "updatedAt": "2026-12-12T02:07:40.713Z"
+  },
+  "music/build": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2733023ee7e42b93bb4feec3d10",
+    "localPath": "/covers/music/build.jpg",
+    "updatedAt": "2026-12-12T02:07:40.699Z"
+  },
+  "music/buried": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273b22c2692000278e53a024382",
+    "localPath": "/covers/music/buried.jpg",
+    "updatedAt": "2026-12-12T02:07:40.714Z"
+  },
+  "music/busyhead": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273a82b6363eb1895f2e9aae530",
+    "localPath": "/covers/music/busyhead.jpg",
+    "updatedAt": "2026-12-12T02:07:40.746Z"
+  },
+  "music/call-me-when-you-re-home": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273e8078f179a4a2839ac8568eb",
+    "localPath": "/covers/music/call-me-when-you-re-home.jpg",
+    "updatedAt": "2026-12-12T02:07:40.734Z"
+  },
+  "music/cape-elizabeth": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273d58150d162c1f700ab02a1c3",
+    "localPath": "/covers/music/cape-elizabeth.jpg",
+    "updatedAt": "2026-12-12T02:07:40.755Z"
+  },
+  "music/carpool-etiquette": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273a00e57d2231d08890d2517af",
+    "localPath": "/covers/music/carpool-etiquette.jpg",
+    "updatedAt": "2026-12-12T02:07:40.749Z"
+  },
+  "music/carry": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273cc7f145dd9dcbe9455033a65",
+    "localPath": "/covers/music/carry.jpg",
+    "updatedAt": "2026-12-12T02:07:40.746Z"
+  },
+  "music/cast-the-bronze": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273b62b253fbf73c28fdebd1cdd",
+    "localPath": "/covers/music/cast-the-bronze.jpg",
+    "updatedAt": "2026-12-12T02:07:40.747Z"
+  },
+  "music/chasing-a-simple-feeling": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273db7bd47b9926fce6bd182699",
+    "localPath": "/covers/music/chasing-a-simple-feeling.jpg",
+    "updatedAt": "2026-12-12T02:07:40.778Z"
+  },
+  "music/collapse": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27349eb511dbf1a12623253f5d1",
+    "localPath": "/covers/music/collapse.jpg",
+    "updatedAt": "2026-12-12T02:07:40.781Z"
+  },
+  "music/comatose": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2731a812a9fbe8858fe7fa7da4f",
+    "localPath": "/covers/music/comatose.jpg",
+    "updatedAt": "2026-12-12T02:07:40.779Z"
+  },
+  "music/come-thou-fount": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273ee94b4af2da2a94568fbbe04",
+    "localPath": "/covers/music/come-thou-fount.jpg",
+    "updatedAt": "2026-12-12T02:07:40.780Z"
+  },
+  "music/curse-of-the-dreamer": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273368cc89ea91e56ff6350642a",
+    "localPath": "/covers/music/curse-of-the-dreamer.jpg",
+    "updatedAt": "2026-12-12T02:07:40.789Z"
+  },
+  "music/dangerous-levels-of-introspection": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2735b392159c3f4e4a62783cc96",
+    "localPath": "/covers/music/dangerous-levels-of-introspection.jpg",
+    "updatedAt": "2026-12-12T02:07:40.790Z"
+  },
+  "music/dawn": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27348e2aad2fa03cc28fa0a0820",
+    "localPath": "/covers/music/dawn.jpg",
+    "updatedAt": "2026-12-12T02:07:40.816Z"
+  },
+  "music/dear-wormwood": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27339521e60d8d11783d9f5e3b1",
+    "localPath": "/covers/music/dear-wormwood.jpg",
+    "updatedAt": "2026-12-12T02:07:40.820Z"
+  },
+  "music/denver-colorado": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2737e388c11c27a37958591c963",
+    "localPath": "/covers/music/denver-colorado.jpg",
+    "updatedAt": "2026-12-12T02:07:40.814Z"
+  },
+  "music/don-t-bother-calling": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2738d02033fd7766ad7ba3190a7",
+    "localPath": "/covers/music/don-t-bother-calling.jpg",
+    "updatedAt": "2026-12-12T02:07:40.812Z"
+  },
+  "music/easier": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2734e9ac1203e51cbfc35c65d14",
+    "localPath": "/covers/music/easier.jpg",
+    "updatedAt": "2026-12-12T02:07:40.826Z"
+  },
+  "music/easy-on-my-eyes": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2739522042f86d0bb0d4e9e3783",
+    "localPath": "/covers/music/easy-on-my-eyes.jpg",
+    "updatedAt": "2026-12-12T02:07:40.824Z"
+  },
+  "music/emancipation": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27344aca505e53eb514a673b87d",
+    "localPath": "/covers/music/emancipation.jpg",
+    "updatedAt": "2026-12-12T02:07:40.857Z"
+  },
+  "music/epic-the-troy-saga-official-concept-album": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273b1603c82eefee317a412d36b",
+    "localPath": "/covers/music/epic-the-troy-saga-official-concept-album.jpg",
+    "updatedAt": "2026-12-12T02:07:40.858Z"
+  },
+  "music/eurydice": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27337e08e3adbee4404a6a2069b",
+    "localPath": "/covers/music/eurydice.jpg",
+    "updatedAt": "2026-12-12T02:07:40.855Z"
+  },
+  "music/evergreen-feat-caamp": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273001db2275f98a6b6d069af7c",
+    "localPath": "/covers/music/evergreen-feat-caamp.jpg",
+    "updatedAt": "2026-12-12T02:07:40.850Z"
+  },
+  "music/evermore": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273ab5bfeb9052daad7a89a4607",
+    "localPath": "/covers/music/evermore.jpg",
+    "updatedAt": "2026-12-12T02:07:40.855Z"
+  },
+  "music/every-thought": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273bdfaa33b39475e15d8b27267",
+    "localPath": "/covers/music/every-thought.jpg",
+    "updatedAt": "2026-12-12T02:07:40.946Z"
+  },
+  "music/faces": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273b489c6b670009bfbb185cd7b",
+    "localPath": "/covers/music/faces.jpg",
+    "updatedAt": "2026-12-12T02:07:40.890Z"
+  },
+  "music/fair-to-you": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27314ccd0ed5071f20aeb49ba73",
+    "localPath": "/covers/music/fair-to-you.jpg",
+    "updatedAt": "2026-12-12T02:07:40.891Z"
+  },
+  "music/fine-place-to-die": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273a94d7a2a1c02b7c061ef4207",
+    "localPath": "/covers/music/fine-place-to-die.jpg",
+    "updatedAt": "2026-12-12T02:07:40.892Z"
+  },
+  "music/five-seconds-flat": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273d370fdc4dbc47778b9b667c3",
+    "localPath": "/covers/music/five-seconds-flat.jpg",
+    "updatedAt": "2026-12-12T02:07:40.890Z"
+  },
+  "music/fool-s-gold": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273153f313d30213facca893340",
+    "localPath": "/covers/music/fool-s-gold.jpg",
+    "updatedAt": "2026-12-12T02:07:40.893Z"
+  },
+  "music/for-amanda": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2730adcb7ac9493e0a4468f0e79",
+    "localPath": "/covers/music/for-amanda.jpg",
+    "updatedAt": "2026-12-12T02:07:40.920Z"
+  },
+  "music/friend": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273202fd8259e481eb261320e36",
+    "localPath": "/covers/music/friend.jpg",
+    "updatedAt": "2026-12-12T02:07:40.929Z"
+  },
+  "music/going-going-gone": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273924b580e33fe909d74994b82",
+    "localPath": "/covers/music/going-going-gone.jpg",
+    "updatedAt": "2026-12-12T02:07:40.927Z"
+  },
+  "music/good-girls": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2731e8a2836d72743ded1e93d8e",
+    "localPath": "/covers/music/good-girls.jpg",
+    "updatedAt": "2026-12-12T02:07:40.926Z"
+  },
+  "music/goodbye-to-the-valley-low-side-b": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273c0d1b0b0f4a986a8b648249d",
+    "localPath": "/covers/music/goodbye-to-the-valley-low-side-b.jpg",
+    "updatedAt": "2026-12-12T02:07:40.930Z"
+  },
+  "music/grateful-praise": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273b70c88c00170e4283fc32afe",
+    "localPath": "/covers/music/grateful-praise.jpg",
+    "updatedAt": "2026-12-12T02:07:40.962Z"
+  },
+  "music/grow-up": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273fa43518972e0450763ffc326",
+    "localPath": "/covers/music/grow-up.jpg",
+    "updatedAt": "2026-12-12T02:07:40.960Z"
+  },
+  "music/hand-me-down": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27387d859e0cd72d4b70ae38a65",
+    "localPath": "/covers/music/hand-me-down.jpg",
+    "updatedAt": "2026-12-12T02:07:40.965Z"
+  },
+  "music/heather-on-the-hill": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273327b2a89b6e462b58aca4d86",
+    "localPath": "/covers/music/heather-on-the-hill.jpg",
+    "updatedAt": "2026-12-12T02:07:40.969Z"
+  },
+  "music/helen": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273286caf189047eda17196aac6",
+    "localPath": "/covers/music/helen.jpg",
+    "updatedAt": "2026-12-12T02:07:40.967Z"
+  },
+  "music/her-feat-annika-wells-kaden-hawke": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27359f364a8d1cf41a8458fc8ea",
+    "localPath": "/covers/music/her-feat-annika-wells-kaden-hawke.jpg",
+    "updatedAt": "2026-12-12T02:07:40.988Z"
+  },
+  "music/hills-on-fire": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2732215ea860c703a1631ec5da6",
+    "localPath": "/covers/music/hills-on-fire.jpg",
+    "updatedAt": "2026-12-12T02:07:40.993Z"
+  },
+  "music/home": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27381c80d7f24d4aea29ed7467a",
+    "localPath": "/covers/music/home.jpg",
+    "updatedAt": "2026-12-12T02:07:41.004Z"
+  },
+  "music/home-run": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27344725266bc562bd8932b52bf",
+    "localPath": "/covers/music/home-run.jpg",
+    "updatedAt": "2026-12-12T02:07:40.998Z"
+  },
+  "music/home-run-pt-2": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27392d97d680e7250df21bb7375",
+    "localPath": "/covers/music/home-run-pt-2.jpg",
+    "updatedAt": "2026-12-12T02:07:40.995Z"
+  },
+  "music/hope": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273ff8a4276b3be31c839557439",
+    "localPath": "/covers/music/hope.jpg",
+    "updatedAt": "2026-12-12T02:07:41.000Z"
+  },
+  "music/how-beautiful-this-life-is": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273d561a24cd15782e599d79f02",
+    "localPath": "/covers/music/how-beautiful-this-life-is.jpg",
+    "updatedAt": "2026-12-12T02:07:41.024Z"
+  },
+  "music/i-don-t-wanna-move-on": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27338b809f88dd308f75aacf343",
+    "localPath": "/covers/music/i-don-t-wanna-move-on.jpg",
+    "updatedAt": "2026-12-12T02:07:41.037Z"
+  },
+  "music/i-don-t-want-your-garden": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273fcad5e913fff2eaf576dc1e1",
+    "localPath": "/covers/music/i-don-t-want-your-garden.jpg",
+    "updatedAt": "2026-12-12T02:07:41.040Z"
+  },
+  "music/i-was-i-am": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2735282d57c8563f28262bf0905",
+    "localPath": "/covers/music/i-was-i-am.jpg",
+    "updatedAt": "2026-12-12T02:07:41.031Z"
+  },
+  "music/i-was-there-vol-2": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27377de28150c22de498ce4868a",
+    "localPath": "/covers/music/i-was-there-vol-2.jpg",
+    "updatedAt": "2026-12-12T02:07:41.040Z"
+  },
+  "music/illuminate-deluxe": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273ea3ef7697cfd5705b8f47521",
+    "localPath": "/covers/music/illuminate-deluxe.jpg",
+    "updatedAt": "2026-12-12T02:07:41.045Z"
+  },
+  "music/iloveitiloveitiloveit": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273e74e15fe75e80ea69f38a680",
+    "localPath": "/covers/music/iloveitiloveitiloveit.jpg",
+    "updatedAt": "2026-12-12T02:07:41.064Z"
+  },
+  "music/in-the-water": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2737069eda3038684deaa5e5906",
+    "localPath": "/covers/music/in-the-water.jpg",
+    "updatedAt": "2026-12-12T02:07:41.065Z"
+  },
+  "music/isaac": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2731db740d0c8b434b51941f1e8",
+    "localPath": "/covers/music/isaac.jpg",
+    "updatedAt": "2026-12-12T02:07:41.069Z"
+  },
+  "music/kpop-demon-hunters-soundtrack-from-the-netflix-film": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
+    "localPath": "/covers/music/kpop-demon-hunters-soundtrack-from-the-netflix-film.jpg",
+    "updatedAt": "2026-12-12T02:07:41.075Z"
+  },
+  "music/lady": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273b922d1fbadff72b4b58b24ee",
+    "localPath": "/covers/music/lady.jpg",
+    "updatedAt": "2026-12-12T02:07:41.076Z"
+  },
+  "music/last-night-you-said-you-missed-me": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273403906926a4bb7f3aec4748a",
+    "localPath": "/covers/music/last-night-you-said-you-missed-me.jpg",
+    "updatedAt": "2026-12-12T02:07:41.075Z"
+  },
+  "music/lay-your-head": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273519619498d7f930f3f1c160a",
+    "localPath": "/covers/music/lay-your-head.jpg",
+    "updatedAt": "2026-12-12T02:07:41.102Z"
+  },
+  "music/lead-thou-me-on-hymns-and-inspiration": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273028ae8db967f3e674f3274e3",
+    "localPath": "/covers/music/lead-thou-me-on-hymns-and-inspiration.jpg",
+    "updatedAt": "2026-12-12T02:07:41.103Z"
+  },
+  "music/lean-in-kiss-me": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273f42ab03f4c737ad6d6af78bd",
+    "localPath": "/covers/music/lean-in-kiss-me.jpg",
+    "updatedAt": "2026-12-12T02:07:41.106Z"
+  },
+  "music/life-jacket": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2732d264fd7f462dcdefdef9623",
+    "localPath": "/covers/music/life-jacket.jpg",
+    "updatedAt": "2026-12-12T02:07:41.111Z"
+  },
+  "music/long-road-ep": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273a4700fa1b5533bd80612fb49",
+    "localPath": "/covers/music/long-road-ep.jpg",
+    "updatedAt": "2026-12-12T02:07:41.114Z"
+  },
+  "music/lost-at-sea": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273ff639bc78598f81fd4de6d18",
+    "localPath": "/covers/music/lost-at-sea.jpg",
+    "updatedAt": "2026-12-12T02:07:41.110Z"
+  },
+  "music/lost-in-love": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27300c5ee8b0730ce6d3e6d530f",
+    "localPath": "/covers/music/lost-in-love.jpg",
+    "updatedAt": "2026-12-12T02:07:41.136Z"
+  },
+  "music/ma-fleur": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273c78b3b999b220fae18483091",
+    "localPath": "/covers/music/ma-fleur.jpg",
+    "updatedAt": "2026-12-12T02:07:41.137Z"
+  },
+  "music/made-for-me": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273ec3ed009c732d338df45238e",
+    "localPath": "/covers/music/made-for-me.jpg",
+    "updatedAt": "2026-12-12T02:07:41.151Z"
+  },
+  "music/maps-single-version": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273722a8a54c919fe6ad48ed4b6",
+    "localPath": "/covers/music/maps-single-version.jpg",
+    "updatedAt": "2026-12-12T02:07:41.153Z"
+  },
+  "music/melodrama": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27334b24bc065105d1fa5df4fa6",
+    "localPath": "/covers/music/melodrama.jpg",
+    "updatedAt": "2026-12-12T02:07:41.153Z"
+  },
+  "music/mirror-mirror": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273da004e530a74febd9d3ad1e2",
+    "localPath": "/covers/music/mirror-mirror.jpg",
+    "updatedAt": "2026-12-12T02:07:41.149Z"
+  },
+  "music/music-video-hits-vol-1": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27315ee83e0420932b2f5f487ac",
+    "localPath": "/covers/music/music-video-hits-vol-1.jpg",
+    "updatedAt": "2026-12-12T02:07:41.176Z"
+  },
+  "music/my-body-isn-t-ready": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27355615e9242bd96706c68a743",
+    "localPath": "/covers/music/my-body-isn-t-ready.jpg",
+    "updatedAt": "2026-12-12T02:07:41.170Z"
+  },
+  "music/my-father-s-son": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273f2642f10e263e283cac834f9",
+    "localPath": "/covers/music/my-father-s-son.jpg",
+    "updatedAt": "2026-12-12T02:07:41.187Z"
+  },
+  "music/na-ve": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273987ddb8888412821d3e822df",
+    "localPath": "/covers/music/na-ve.jpg",
+    "updatedAt": "2026-12-12T02:07:41.185Z"
+  },
+  "music/new-religion-acoustic": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273880de8a09145029569d350af",
+    "localPath": "/covers/music/new-religion-acoustic.jpg",
+    "updatedAt": "2026-12-12T02:07:41.202Z"
+  },
+  "music/norway": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2734d831dc8fe84258efb4bdcd9",
+    "localPath": "/covers/music/norway.jpg",
+    "updatedAt": "2026-12-12T02:07:41.201Z"
+  },
+  "music/now-that-i-found-her": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273342c298af498ab1775fc91cd",
+    "localPath": "/covers/music/now-that-i-found-her.jpg",
+    "updatedAt": "2026-12-12T02:07:41.247Z"
+  },
+  "music/oceanchild": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273f49300bee2f474b7d8dc62f0",
+    "localPath": "/covers/music/oceanchild.jpg",
+    "updatedAt": "2026-12-12T02:07:41.211Z"
+  },
+  "music/one-more-i-love-you": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273973f02451a49794c74ab40c2",
+    "localPath": "/covers/music/one-more-i-love-you.jpg",
+    "updatedAt": "2026-12-12T02:07:41.224Z"
+  },
+  "music/one-more-light": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273145e1cf12538f5666511237d",
+    "localPath": "/covers/music/one-more-light.jpg",
+    "updatedAt": "2026-12-12T02:07:41.222Z"
+  },
+  "music/oxygen": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2734a1e22c3c34b90c2fdae83e6",
+    "localPath": "/covers/music/oxygen.jpg",
+    "updatedAt": "2026-12-12T02:07:41.236Z"
+  },
+  "music/perception": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273cd733919ee57d0cc466e152f",
+    "localPath": "/covers/music/perception.jpg",
+    "updatedAt": "2026-12-12T02:07:41.233Z"
+  },
+  "music/perfect-to-me-leave-the-sand": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273ed44394c1426406675a5c37b",
+    "localPath": "/covers/music/perfect-to-me-leave-the-sand.jpg",
+    "updatedAt": "2026-12-12T02:07:41.246Z"
+  },
+  "music/place-in-time": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273ade9b1aedcbb9540bb1d3ab6",
+    "localPath": "/covers/music/place-in-time.jpg",
+    "updatedAt": "2026-12-12T02:07:41.255Z"
+  },
+  "music/pompeii-mmxxiii": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273c3bec046f1f6cb86d4b12d89",
+    "localPath": "/covers/music/pompeii-mmxxiii.jpg",
+    "updatedAt": "2026-12-12T02:07:41.266Z"
+  },
+  "music/porch-light": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273def99d3db1ba61bb9ceba5d6",
+    "localPath": "/covers/music/porch-light.jpg",
+    "updatedAt": "2026-12-12T02:07:41.268Z"
+  },
+  "music/pretty": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27376e2f00b72f7d66501a8419e",
+    "localPath": "/covers/music/pretty.jpg",
+    "updatedAt": "2026-12-12T02:07:41.277Z"
+  },
+  "music/queen-poet": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2739ab1e2931db92d2fb6a293a8",
+    "localPath": "/covers/music/queen-poet.jpg",
+    "updatedAt": "2026-12-12T02:07:41.286Z"
+  },
+  "music/refuge": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273399a8eed00d5f10acd38a1e2",
+    "localPath": "/covers/music/refuge.jpg",
+    "updatedAt": "2026-12-12T02:07:41.281Z"
+  },
+  "music/renegades-on-borrowed-time": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273416810d4430ccde57c8301b2",
+    "localPath": "/covers/music/renegades-on-borrowed-time.jpg",
+    "updatedAt": "2026-12-12T02:07:41.293Z"
+  },
+  "music/rockwood": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273da33127f62acdb0aca585e92",
+    "localPath": "/covers/music/rockwood.jpg",
+    "updatedAt": "2026-12-12T02:07:41.297Z"
+  },
+  "music/sailor-song": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273e6065f209e0a01986206bd53",
+    "localPath": "/covers/music/sailor-song.jpg",
+    "updatedAt": "2026-12-12T02:07:41.299Z"
+  },
+  "music/sand-drawing": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273bb8a8adccd91204a17f97aca",
+    "localPath": "/covers/music/sand-drawing.jpg",
+    "updatedAt": "2026-12-12T02:07:41.305Z"
+  },
+  "music/satellite": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273c776bdc1c5bb425a86c0b7ef",
+    "localPath": "/covers/music/satellite.jpg",
+    "updatedAt": "2026-12-12T02:07:41.314Z"
+  },
+  "music/songs-from-the-road-vol-2": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273d967a3309cf99a0256c56b40",
+    "localPath": "/covers/music/songs-from-the-road-vol-2.jpg",
+    "updatedAt": "2026-12-12T02:07:41.333Z"
+  },
+  "music/songs-of-devotion": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273b4f425042461bca9ac1c9f6a",
+    "localPath": "/covers/music/songs-of-devotion.jpg",
+    "updatedAt": "2026-12-12T02:07:41.335Z"
+  },
+  "music/source": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273664bbbe01566432dd4c36c57",
+    "localPath": "/covers/music/source.jpg",
+    "updatedAt": "2026-12-12T02:07:41.456Z"
+  },
+  "music/stand-by-me": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273cef54b3051fa989eb2e957c9",
+    "localPath": "/covers/music/stand-by-me.jpg",
+    "updatedAt": "2026-12-12T02:07:41.343Z"
+  },
+  "music/stars-the-shack-film-version": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27383bce7412733180e430dcc4a",
+    "localPath": "/covers/music/stars-the-shack-film-version.jpg",
+    "updatedAt": "2026-12-12T02:07:41.344Z"
+  },
+  "music/stellaria": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273edeac0244efefa48557d224c",
+    "localPath": "/covers/music/stellaria.jpg",
+    "updatedAt": "2026-12-12T02:07:41.348Z"
+  },
+  "music/stick-season-we-ll-all-be-here-forever": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27365a472d8326d4571bf725422",
+    "localPath": "/covers/music/stick-season-we-ll-all-be-here-forever.jpg",
+    "updatedAt": "2026-12-12T02:07:41.374Z"
+  },
+  "music/story-of-a-warrior": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273f44706e1b5447ceaa56b4dc8",
+    "localPath": "/covers/music/story-of-a-warrior.jpg",
+    "updatedAt": "2026-12-12T02:07:41.373Z"
+  },
+  "music/strange-trails": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273b4916183f769aca218acb85f",
+    "localPath": "/covers/music/strange-trails.jpg",
+    "updatedAt": "2026-12-12T02:07:41.381Z"
+  },
+  "music/take-me-home": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27331ea4ff4f7e5fcf52033c3b0",
+    "localPath": "/covers/music/take-me-home.jpg",
+    "updatedAt": "2026-12-12T02:07:41.378Z"
+  },
+  "music/tell-me-it-s-real-expanded-edition": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273e11e851e3e7e9b09f2fe79be",
+    "localPath": "/covers/music/tell-me-it-s-real-expanded-edition.jpg",
+    "updatedAt": "2026-12-12T02:07:41.382Z"
+  },
+  "music/tell-you-when-you-re-older": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273ae45cacb224ec36f7888bf50",
+    "localPath": "/covers/music/tell-you-when-you-re-older.jpg",
+    "updatedAt": "2026-12-12T02:07:41.413Z"
+  },
+  "music/the-bird-song-with-em-beihold": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27303a2ba8d7b60f5dd2b5976d6",
+    "localPath": "/covers/music/the-bird-song-with-em-beihold.jpg",
+    "updatedAt": "2026-12-12T02:07:41.404Z"
+  },
+  "music/the-closet-studio": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2736e79adeb35903a33bd6c2799",
+    "localPath": "/covers/music/the-closet-studio.jpg",
+    "updatedAt": "2026-12-12T02:07:41.416Z"
+  },
+  "music/the-great-divide": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273d2590f6cd7288d6af8ae98a5",
+    "localPath": "/covers/music/the-great-divide.jpg",
+    "updatedAt": "2026-12-12T02:07:41.417Z"
+  },
+  "music/the-great-divide-the-last-of-the-bugs": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273c39789e2dbdad5af5736e07a",
+    "localPath": "/covers/music/the-great-divide-the-last-of-the-bugs.jpg",
+    "updatedAt": "2026-12-12T02:07:41.415Z"
+  },
+  "music/the-lumineers": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273f350c13195ce048876b5fea4",
+    "localPath": "/covers/music/the-lumineers.jpg",
+    "updatedAt": "2026-12-12T02:07:41.434Z"
+  },
+  "music/the-middle": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273749b39e922cb18bb3bd09b38",
+    "localPath": "/covers/music/the-middle.jpg",
+    "updatedAt": "2026-12-12T02:07:41.450Z"
+  },
+  "music/the-night-we-met": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273785b527a70849d3b8606342a",
+    "localPath": "/covers/music/the-night-we-met.jpg",
+    "updatedAt": "2026-12-12T02:07:41.446Z"
+  },
+  "music/the-prodigal-deluxe-edition": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2733a25b35f2c6097c1772f7601",
+    "localPath": "/covers/music/the-prodigal-deluxe-edition.jpg",
+    "updatedAt": "2026-12-12T02:07:41.447Z"
+  },
+  "music/the-river": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273675e6aa653bd125aa54705a6",
+    "localPath": "/covers/music/the-river.jpg",
+    "updatedAt": "2026-12-12T02:07:41.463Z"
+  },
+  "music/the-unknown": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27350c20333f700673f45911eb0",
+    "localPath": "/covers/music/the-unknown.jpg",
+    "updatedAt": "2026-12-12T02:07:41.470Z"
+  },
+  "music/the-work-a-nashville-tribute-to-the-missionaries": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2735fdae3ee89e811749871dd35",
+    "localPath": "/covers/music/the-work-a-nashville-tribute-to-the-missionaries.jpg",
+    "updatedAt": "2026-12-12T02:07:41.490Z"
+  },
+  "music/tie-me-up": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2739a6937a7b737302184e2e5e4",
+    "localPath": "/covers/music/tie-me-up.jpg",
+    "updatedAt": "2026-12-12T02:07:41.483Z"
+  },
+  "music/to-love-a-thing-that-fades": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273ac0c6e179ec76f12b8778a13",
+    "localPath": "/covers/music/to-love-a-thing-that-fades.jpg",
+    "updatedAt": "2026-12-12T02:07:41.481Z"
+  },
+  "music/trust-in-the-lord": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273dac890d05ffedd635605de30",
+    "localPath": "/covers/music/trust-in-the-lord.jpg",
+    "updatedAt": "2026-12-12T02:07:41.486Z"
+  },
+  "music/trust-with-all-thine-heart-especially-for-youth-2019": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273abaf7ed9d5e702d58aec45ca",
+    "localPath": "/covers/music/trust-with-all-thine-heart-especially-for-youth-2019.jpg",
+    "updatedAt": "2026-12-12T02:07:41.497Z"
+  },
+  "music/unethical": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273144d2b69317e926031436c78",
+    "localPath": "/covers/music/unethical.jpg",
+    "updatedAt": "2026-12-12T02:07:41.503Z"
+  },
+  "music/unfinished-business-acoustic": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273d2662221836d66a60eac7a0f",
+    "localPath": "/covers/music/unfinished-business-acoustic.jpg",
+    "updatedAt": "2026-12-12T02:07:41.519Z"
+  },
+  "music/up-from-below-10th-anniversary-edition": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273b135a1451936b0d93cd8c988",
+    "localPath": "/covers/music/up-from-below-10th-anniversary-edition.jpg",
+    "updatedAt": "2026-12-12T02:07:41.514Z"
+  },
+  "music/versions-of-uncertainty": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27306f07932098f4c8a2313af00",
+    "localPath": "/covers/music/versions-of-uncertainty.jpg",
+    "updatedAt": "2026-12-12T02:07:41.611Z"
+  },
+  "music/viva-la-vida": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2733a7524a5c98a600218aeb3c4",
+    "localPath": "/covers/music/viva-la-vida.jpg",
+    "updatedAt": "2026-12-12T02:07:41.526Z"
+  },
+  "music/wait-for-you": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273aa42c14488d5404e18993fdb",
+    "localPath": "/covers/music/wait-for-you.jpg",
+    "updatedAt": "2026-12-12T02:07:41.531Z"
+  },
+  "music/wanderlust": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2732735fa941859fad0e5cc7460",
+    "localPath": "/covers/music/wanderlust.jpg",
+    "updatedAt": "2026-12-12T02:07:41.536Z"
+  },
+  "music/water-my-soul": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2733251843ec4866e4ed524db45",
+    "localPath": "/covers/music/water-my-soul.jpg",
+    "updatedAt": "2026-12-12T02:07:41.549Z"
+  },
+  "music/what-if": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2737387d93d533cd350042f411b",
+    "localPath": "/covers/music/what-if.jpg",
+    "updatedAt": "2026-12-12T02:07:41.552Z"
+  },
+  "music/what-it-s-like-believing": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27388d0671cc27894c472a2f08f",
+    "localPath": "/covers/music/what-it-s-like-believing.jpg",
+    "updatedAt": "2026-12-12T02:07:41.574Z"
+  },
+  "music/when-i-change-my-mind-i-don-t-mean-it": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2736cbcbbd9dd4346f847591d7e",
+    "localPath": "/covers/music/when-i-change-my-mind-i-don-t-mean-it.jpg",
+    "updatedAt": "2026-12-12T02:07:41.564Z"
+  },
+  "music/where-are-you-tonight": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273594d6512cef016c831dbf76c",
+    "localPath": "/covers/music/where-are-you-tonight.jpg",
+    "updatedAt": "2026-12-12T02:07:41.565Z"
+  },
+  "music/where-our-blue-is-english": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273faf2285d81d3f937c745f09f",
+    "localPath": "/covers/music/where-our-blue-is-english.jpg",
+    "updatedAt": "2026-12-12T02:07:41.582Z"
+  },
+  "music/whisper": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273b678f9264447123fd7b9f06e",
+    "localPath": "/covers/music/whisper.jpg",
+    "updatedAt": "2026-12-12T02:07:41.588Z"
+  },
+  "music/who-made-you-this-sweet": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b27397a56c4401fdb6586db84883",
+    "localPath": "/covers/music/who-made-you-this-sweet.jpg",
+    "updatedAt": "2026-12-12T02:07:41.774Z"
+  },
+  "music/yesterday-today": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2735d58e969a8c74203810f8ce7",
+    "localPath": "/covers/music/yesterday-today.jpg",
+    "updatedAt": "2026-12-12T02:07:41.607Z"
+  },
+  "music/you-ll-be-alright-kid": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273d6371b93dc556ff52b4cd945",
+    "localPath": "/covers/music/you-ll-be-alright-kid.jpg",
+    "updatedAt": "2026-12-12T02:07:41.618Z"
+  },
+  "music/your-love-is-my-home": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b273fd8f610a095dc6cb6628f24f",
+    "localPath": "/covers/music/your-love-is-my-home.jpg",
+    "updatedAt": "2026-12-12T02:07:41.618Z"
+  },
+  "music/zion-deluxe-edition": {
+    "sourceUrl": "https://i.scdn.co/image/ab67616d0000b2736a9cc9dcb6be1801fe3f59d9",
+    "localPath": "/covers/music/zion-deluxe-edition.jpg",
+    "updatedAt": "2026-12-12T02:07:41.628Z"
+  },
+  "shows/jujutsu-kaisen": {
+    "sourceUrl": "https://m.media-amazon.com/images/M/MV5BMjBlNTExMDAtMWZjZi00MDc5LWFkMjgtZDU0ZWQ5ODk3YWY5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "localPath": "/covers/shows/jujutsu-kaisen.jpg",
+    "updatedAt": "2026-12-12T02:07:41.707Z"
+  }
+}

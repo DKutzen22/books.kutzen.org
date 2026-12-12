@@ -2,6 +2,7 @@
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import GrowthBadge from '../../components/GrowthBadge.astro';
+import { resolveCachedCover } from '../../utils/covers';
 
 export async function getStaticPaths() {
   const items = await getCollection('music', ({ data }) => data.publish);
@@ -50,7 +51,7 @@ export interface Props {
 const { item, prevRelease, nextRelease } = Astro.props;
 const { Content } = await render(item);
 const { title, artist, album, releaseType, year, status, rating, growth, tldr, cover, coverColor = '#2c3e50', tags } = item.data;
-const resolvedCover = cover?.trim() || undefined;
+const resolvedCover = resolveCachedCover('music', item.id, cover);
 ---
 
 <BaseLayout
