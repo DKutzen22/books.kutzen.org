@@ -34,6 +34,9 @@ const statusOptions = [
   <div class="container">
     <section class="hero">
       <h1 class="hero-title">Music</h1>
+      <p class="hero-subtitle">
+        Albums, EPs, and singles from my rotation, with full tracklists and standout songs marked.
+      </p>
       <dl class="hero-stats">
         <div class="stat-item">
           <dt>On the shelf</dt>
@@ -164,6 +167,12 @@ const statusOptions = [
     font-weight: 500;
     letter-spacing: -0.02em;
     line-height: 1.15;
+    margin: 0 0 0.75rem;
+  }
+  .hero-subtitle {
+    font-size: var(--text-lg);
+    color: var(--text-secondary);
+    max-width: 60ch;
     margin: 0 0 1.25rem;
   }
   .hero-stats {
